@@ -1,2 +1,0 @@
-Jürgen Hermann Python MoinMoin moin
-Debian GNU
