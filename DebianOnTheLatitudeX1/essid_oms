@@ -1,0 +1,4 @@
+#!/bin/bash
+ifdown eth1
+ifup eth1=wifi-home
+

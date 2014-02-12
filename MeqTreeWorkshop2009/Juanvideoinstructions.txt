@@ -1,0 +1,21 @@
+
+
+To play
+
+Juan Uson
+Squint, pointing, peeling and all that jazz
+
+oxford-december08-JUson.ppt
+
+you need
+ic2233ngc2537movie.gif.bz2
+
+Download and then
+
+bunzip2 ic2233ngc2537movie.gif.bz2
+
+mv ic2233ngc2537movie.gif ic2233+ngc2537movie.gif
+
+(sorry, this was the only way to get round the
+wiki 10-MB limit).
+/scratch/hecate_1/amsr/RADIONET/ALGO/ReadMeforUson

@@ -1,0 +1,5 @@
+#!/bin/bash
+date >>/tmp/waproamd.log
+echo "WAP-ASTRON found" >>/tmp/waproamd.log
+ifdown eth1
+ifup eth1=wifi-astron

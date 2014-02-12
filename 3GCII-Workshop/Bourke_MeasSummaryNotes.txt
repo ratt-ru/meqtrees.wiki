@@ -1,0 +1,55 @@
+With the upcoming facilities we are entering the wide field era.  The old
+system of calibration, with a single complex gain per field will not allow
+us to reach the noise limits of the instruments.  Direction dependent
+effects must be accounted for. DDEs are a combination of the primary beams
+of the stations, pointing errors and atmospheric effects. By constraining
+these as much as possible we should come to a better understanding of
+our instruments which should lead to better treatment of current issues
+and allow us to design better instruments in the future.
+
+Two systems for measuring the beam were discussed, Jan Noordam defines
+them as open loop and closed loop. Open loop involves using holography
+or scanning over a bright source to determine the beam. The problem with
+this is that the beam will vary dependent on many factors; elevation,
+wind, sun.  Closed loop is determining the beam during the observation
+in a manner analogous to self-cal. This intermingles other effects and
+is quite resource intensive. Tony Willis commented that this will not
+be possible for an ska scale instrument.
+
+Oleg Smirnov has done extensive work on direction dependent effects
+and is using the results of differential gains to infer properties of
+the WSRT beams, this is currently providing information on the pointing
+characteristic of WSRT.
+
+Direction dependent effects can most naively be accommodated by solving
+and subtracting independently in many directions, aka peeling. The
+bulk of the effects should be common, so a better solution is to
+accommodate one station gain which can vary reasonably fast in time
+and frequency. This accounts for instrumental effects and a first
+order atmospheric effect. Differential gains can them be introduced
+in various directions to account for the relative atmosphere and beam
+in that direction.  Makes for great maps Does not distinguish between
+source structure, atmosphere, beam Does not incorporate the expected
+smoothness of solutions across the maps Limit on degrees of freedom
+
+Pointing self-cal Given a beam model, solve for pointing errors. This
+greatly reduces the number of solvables, (2 reals per antenna vs 1
+complex per source) Does not account for atmosphere, models are poor
+approximations, leading to a non-significant improvement.  Adding an extra
+scale parameter improves things somewhat but the unphysical scales suggest
+the it is absorbing other inadequacies.  Does work but not adequate.
+
+Without a good sky model, we can't decouple the source fluxes from the
+beam gain. Walter Brisken suggested a system of scanning around the
+field so that we can trace and link source flux through out the beam.
+
+Solving for pointing can show up systematic instrument effects as showing
+by the WSRT wobble. Fourier analysis show it is quite periodic.
+
+From Peter William's talk we see that the measured beams are more complex
+than our models would suggest and its difficult to imagine that a simple
+parametric beam would do much good.
+
+Peter also showed results from beam squint measurements. Beam squint
+is the term for offset beams for the to polarized feeds.  Squint can be
+off by up to 100's of arc-seconds.

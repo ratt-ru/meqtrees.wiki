@@ -1,0 +1,20 @@
+#!/bin/sh
+
+set -e
+
+if [ "$1" != "eth0" ]; then
+  exit 0
+fi
+
+case "$2" in
+up)
+	/etc/init.d/waproamd stop 2>&1 >/dev/console
+	sleep 1  # small pause, otherwise ifdown below is not always reliable
+	/sbin/ifdown eth1 2>&1 >/dev/console
+	echo "Switching to wired interface" >/dev/console
+	;;
+down)
+	/etc/init.d/waproamd start 2>&1 >/dev/console
+	echo "Switching to wireless interface" >/dev/console
+	;;
+esac

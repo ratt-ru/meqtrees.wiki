@@ -1,0 +1,11 @@
+msin = in.MS
+msout = out/out.MS
+msout.writefullresflag = False
+msout.tilesize = 128
+
+steps = [avg]
+
+avg.type = average
+avg.timestep = 3
+avg.freqstep = 1
+

@@ -1,0 +1,70 @@
+This is based on Rob Reid's guide on the NRAO wiki:
+https://safe.nrao.edu/wiki/bin/view/Software/CasaDevUbuntu
+The main differences being, it doesn't require root permission
+and the packages are installed modularly. 
+
+sudo apt-get install ant antlr libantlr-dev libantlr-java pgplot5 libxml2-dev \
+libcfitsio3-dev libdbus-1-dev libdbus-c++-dev tix tix-dev libxerces-c2-dev qt4-dev-tools \
+libqwt5-qt4-dev libjdom1-java libjfreechart-java libblas-dev scons cmake \
+libhdf5-serial-dev openjdk-6-jdk flex liblapack-dev libfftw3-dev libreadline-dev \
+libboost-all-dev python-foolscap xvfb subversion bison gfortran \
+python-matplotlib ipython python-nose libxslt1-dev
+
+mkdir casa_source
+cd casa_source
+CASAINST=/opt/casa
+
+# WCSLIB
+wget ftp://ftp.atnf.csiro.au/pub/software/wcslib/wcslib.tar.bz2
+tar xfj wcslib.tar.bz2
+cd wcslib-4.8
+./configure --prefix=${CASAINST}/wcslib-4.8
+make
+make install
+cd ..
+
+# CCMTOOLS
+svn checkout https://svn.cv.nrao.edu/svn/ccmtools/trunk ccmtools
+cd ccmtools
+make DESTROOT=${CASAINST}/ccmtools
+# edit ${CASAINST}/ccmtools/bin/ccmtools  In the CLASSPATH line, change xerces.jar to xercesImpl.jar
+cd ..
+
+# AATM
+sudo apt-get install autoconf libtool # for 10.10
+svn checkout https://svn.cv.nrao.edu/svn/casa/active/aatm aatm
+cd aatm
+autoreconf # for 10.10
+./configure --prefix=${CASAINST}/aatm --with-boost-program-options=boost_program_options-mt
+make
+make install
+cd ..
+
+# RPFITS
+wget ftp://ftp.atnf.csiro.au/pub/software/rpfits/rpfits-2.23.tar.gz
+tar zxf rpfits-2.23.tar.gz 
+cd rpfits/linux
+make FC=gfortran FFLAGS="-g -O -fno-automatic -Wall" CFLAGS="" RANLIB=""
+make PREFIX=${CASAINST}/rpfits-2.23 install
+cd ../..
+
+# DATA
+svn checkout https://svn.cv.nrao.edu/svn/casa-data/distro ${CASAINST}/data
+
+# CASACORE
+svn checkout https://svn.cv.nrao.edu/svn/casa/active/casacore casacore
+mkdir casacore_build
+cd casacore_build
+cmake -DCMAKE_INSTALL_PREFIX=${CASAINST}/casacore -DCMAKE_BUILD_TYPE=Debug -DWCSLIB_ROOT_DIR=${CASAINST}/wcslib-4.8 -DDATA_DIR=${CASAINST}/data -DCMAKE_CPP_FLAGS="-O3 -g -DCASACORE_NEEDS_RETHROW" ../casacore
+make -j 2
+make install
+cd ..
+
+# CASA
+svn checkout https://svn.cv.nrao.edu/svn/casa/active/code casa
+# edit casa/CMakeLists.txt  In the QWT section, change qwt to qwt-qt4
+mkdir casa_build
+cd casa_build
+cmake -DCMAKE_INSTALL_PREFIX=${CASAINST}/casa -DCMAKE_BUILD_TYPE=Debug -DWCSLIB_ROOT_DIR=${CASAINST}/wcslib-4.8 -DCCMTOOLS_ROOT_DIR=${CASAINST}/ccmtools -DATM_ROOT_DIR=${CASAINST}/aatm -DRPFITS_ROOT_DIR=${CASAINST}/rpfits-2.23 -DCASACORE_ROOT_DIR=${CASAINST}/casacore ../casa
+make -j 2
+ln -s casa ${CASAINST}/linux_gnu
