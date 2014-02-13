@@ -11,7 +11,7 @@ This page lists a number of critical issues, in rough order of priority, which m
 
 * [[Script Exchange Mechanism (SEM)|SEM]] ...Chris suggested Taverna this week... 
 
-* [[QuickRef|QuickRef]] Quick Reference Documentation:] About available [[MeqNodes|MeqNodes]] and moderately stable subtrees. In the form of working trees, that can be played with. 
+* [[Quick Reference Documentation|QuickRef]] About available [[MeqNodes|MeqNodes]] and moderately stable subtrees. In the form of working trees, that can be played with. 
 
 
 # Medium-term: Things we need before the end of the year (2009)
