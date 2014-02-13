@@ -2,7 +2,7 @@
 
 ## Introduction
 
-MeqTrees is a software package for implementing [[Measurement Equations|RadioAstronomyMeasurementEquations]]. This makes it uniquely suited for simulation and calibration of radioastronomical data, especially that involving new radiotelescopes and observational regimes. For more information, read our [:ReferencePapers:reference papers]. Check out the [:MeqTreeProjects:Projects Page] for some past and ongoing success stories. You can also take a look at the [:OldFrontPage:old front page of this wiki], which is quite confusing but informative. 
+MeqTrees is a software package for implementing [[Measurement Equations|RadioAstronomyMeasurementEquations]]. This makes it uniquely suited for simulation and calibration of radioastronomical data, especially that involving new radiotelescopes and observational regimes. For more information, read our [[reference papers|ReferencePapers]]. Check out the [[Projects Page|MeqTreeProjects]] for some past and ongoing success stories. You can also take a look at the [[old front page of this wiki|OldFrontPage]], which is quite confusing but informative. 
 
 MeqTrees includes a highly capable FITS viewer and sky model manager called ["Tigger"], which can also work as a standalone tool. 
 
