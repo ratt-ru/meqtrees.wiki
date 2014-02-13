@@ -33,7 +33,7 @@ A node can be tagged with an arbitrary set of strings. This is done by specifyin
 Tag search can be combined with name and class_name, as a logical-AND: 
 
 * `ns.Search(tags='gain',class_name='MeqParm')` finds all MeqParms with a "gain" tag. 
-For some example searches, see [[[http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2FWH%2Fcontrib%2FOMS%2Fionosphere%2Fdemo-iono-cal.py&rev=0&sc=1|http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2FWH%2Fcontrib%2FOMS%2Fionosphere%2Fdemo-iono-cal.py&rev=0&sc=1]]  WH/contrib/OMS/demo-iono-cal.py]. 
+For some example searches, see [[ WH/contrib/OMS/demo-iono-cal.py|http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2FWH%2Fcontrib%2FOMS%2Fionosphere%2Fdemo-iono-cal.py&rev=0&sc=1]]. 
 
 
 #### Search options
