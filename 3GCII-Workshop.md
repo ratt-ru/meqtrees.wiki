@@ -30,7 +30,7 @@ The meeting is being broadcast via [[EVO|http://evo.caltech.edu]]. If you do not
 
 [[[Smirnov_MeasuringTheBeam.pdf]] Oleg Smirnov: Measuring The Beam] 
 
-[[[http://www.ast.uct.ac.za/~bradley/home/Work/Entries/2011/9/13_MY_CASA_TUTORIAL.html|http://www.ast.uct.ac.za/~bradley/home/Work/Entries/2011/9/13_MY_CASA_TUTORIAL.html]] Bradley Frank: CASA Tutorial] [[[http://www.ast.uct.ac.za/~bradley/data/casatutorial/frank_casatutorial_UCT.pdf|http://www.ast.uct.ac.za/~bradley/data/casatutorial/frank_casatutorial_UCT.pdf]] (in PDF format)] 
+[[Bradley Frank: CASA Tutorial|http://www.ast.uct.ac.za/~bradley/home/Work/Entries/2011/9/13_MY_CASA_TUTORIAL.html]] [[(in PDF format)|http://www.ast.uct.ac.za/~bradley/data/casatutorial/frank_casatutorial_UCT.pdf]] 
 
 
 ### Tuesday Sep 20 (Software Tutorials Day)
@@ -44,7 +44,7 @@ The meeting is being broadcast via [[EVO|http://evo.caltech.edu]]. If you do not
 
 [[Benjamin Mort: The OSKAR Simulator (PPT format, with animations)|Mort_OSKAR.pptx]] [[(PDF format, no animations)|Mort_OSKAR.pdf]] 
 
-[[[http://www.jive.nl/~bourke/mkant/|http://www.jive.nl/~bourke/mkant/]] Stephen Bourke: mkant Tutorial (webpage with download)] 
+[[Stephen Bourke: mkant Tutorial (webpage with download)|http://www.jive.nl/~bourke/mkant/]] 
 
 [[Tony Willis: Antenna Beams and the SKA: How to select a dish design?|agw_portugal.pdf]] 
 
