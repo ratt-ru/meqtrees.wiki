@@ -2,7 +2,7 @@
 
 ## Final Program
 
-The final program can be accessed as a [[[https://www.google.com/calendar/embed?src=t96gkrlsfj5r4hdqof9s30g14c%40group.calendar.google.com&ctz=Europe/Lisbon&pvttk=56b25969f3cc96d1b660b85dae40414f|https://www.google.com/calendar/embed?src=t96gkrlsfj5r4hdqof9s30g14c%40group.calendar.google.com&ctz=Europe/Lisbon&pvttk=56b25969f3cc96d1b660b85dae40414f]] Google calendar]. Use the "Week" view button at the top of the page. 
+The final program can be accessed as a [[Google calendar|https://www.google.com/calendar/embed?src=t96gkrlsfj5r4hdqof9s30g14c%40group.calendar.google.com&ctz=Europe/Lisbon&pvttk=56b25969f3cc96d1b660b85dae40414f]]. Use the "Week" view button at the top of the page. 
 
 
 ## Official Workshop Photo

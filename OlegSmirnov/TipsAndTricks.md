@@ -26,7 +26,7 @@ Replace nchan=8 with however many channels you have in your MS. Note that the fr
 
 Oprofile docs here: [[http://oprofile.sourceforge.net/docs/|http://oprofile.sourceforge.net/docs/]] 
 
-To profile kernel calls, an image of the kernel with debug info (vmlinux) needs to be installed. (You can also skip this step and pass `--no-vmlinux` to opcontrol instead, but then kernel profiling will not be available.) On Ubuntu, you can get this by [[[https://wiki.ubuntu.com/DebuggingProgramCrash|https://wiki.ubuntu.com/DebuggingProgramCrash]] adding the ddebs repository], then  
+To profile kernel calls, an image of the kernel with debug info (vmlinux) needs to be installed. (You can also skip this step and pass `--no-vmlinux` to opcontrol instead, but then kernel profiling will not be available.) On Ubuntu, you can get this by [[adding the ddebs repository|https://wiki.ubuntu.com/DebuggingProgramCrash]], then  
 
 * {{{$ sudo apt-get install linux-image-$(uname -r)-dbgsym 
 }}} 

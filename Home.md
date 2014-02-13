@@ -6,7 +6,7 @@ MeqTrees is a software package for implementing [[Measurement Equations|RadioAst
 
 MeqTrees includes a highly capable FITS viewer and sky model manager called [[Tigger]], which can also work as a standalone tool. 
 
-To get involved, or simply to ask us a question, please visit the [[[https://great08.projects.phys.ucl.ac.uk/meqtrees/index.php|https://great08.projects.phys.ucl.ac.uk/meqtrees/index.php]] MeqTrees Forum] (you may see an "expired certificate" warning when you follow this link, please ignore it and click through.) Everybody's welcome, and no question is too silly! Note that we won't be answering technical questions by e-mail anymore -- we want all technical discussion on the forum, so everybody can benefit. 
+To get involved, or simply to ask us a question, please visit the [[MeqTrees Forum|https://great08.projects.phys.ucl.ac.uk/meqtrees/index.php]] (you may see an "expired certificate" warning when you follow this link, please ignore it and click through.) Everybody's welcome, and no question is too silly! Note that we won't be answering technical questions by e-mail anymore -- we want all technical discussion on the forum, so everybody can benefit. 
 
 
 ## Downloading
