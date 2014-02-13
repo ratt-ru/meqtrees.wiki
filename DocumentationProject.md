@@ -1,5 +1,4 @@
 
-
 # MeqTrees Documentation & How-tos
 
 
@@ -18,7 +17,7 @@
 
 * [[AllNodes|AllNodes]] 
 
-[[include:NodeReference]] 
+[[NodeReference]] 
 
 * [[FlagManagement|FlagManagement]]: how dataflags are treated by various nodes. 
 
