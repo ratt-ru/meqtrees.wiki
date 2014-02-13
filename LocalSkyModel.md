@@ -12,7 +12,7 @@ Two documents describing the LSM have been produced: a functional description do
 The [[ParmTable|ParmTable]] consists of data for some Calibrator sources. 
 
 
-[[!format txt """
+```
 # A MEPTable with CPS parameters using the Baars flux scale (Baars et al., A&A 61, 99-106, 1977)
 #
 # Available sources: 
@@ -31,13 +31,13 @@ The [[ParmTable|ParmTable]] consists of data for some Calibrator sources.
 #
 # StokesV is zero for all sources.
 #
-"""]]
+```
 [[ISIF.gif]] 
 
 Below is some preliminary decription of the protolsm object. 
 
 
-[[!format txt """
+```
 #   the protolsm always contains
 #
 #      self.mep       : A meptable object that is linked to an AIPS++ Table containing LSM parameters.
@@ -79,4 +79,4 @@ Below is some preliminary decription of the protolsm object.
 #       public.qnames()          : returns a list of source names
 #       public.defrec('treename'): returning the defrec of the Tree asked for, e.g. 'StokesI[q=RJN1]'
 #       public.go()              : build and execute all 6 LSM trees for all sources
-"""]]
+```

@@ -19,10 +19,10 @@ Cache policy is now selectable via forest and node state. The `cache_policy` fie
 
 * **-10 ("never")**: no caching at all, result is recalculated for every request and every parent. **-1 ("minimal")**: cache is held temporarily until all parents have collected the result. **0 or 1 ("smart")**: smart caching, the two rules above are followed to hold cache only where needed. This is the default setting. **20 ("always")**: cache always held. 
 
-[[!format txt """
+```
 # glish example
 mqs.meq('Set.Forest.State',[state=[cache_policy=20]]);
-"""]]
+```
 The caching policy may be overridden on a node-by-node basis, by setting the `cache_policy` field of node state (or the node init-record). A value of 0 (the default) causes the node to follow the forest policy, while one of the values above overrides the forest policy. Note that "smart-caching" nodes will automatically adjust to parents or children whose caching policy has been overridden, and will continue to cache in an optimal way. 
 
 _NB: the default caching policy of the Spigot node is "never", since it effectively has its own internal cache of tiles._ 

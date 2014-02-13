@@ -9,6 +9,6 @@ There's one situation when wait=True may be desirable --- if you really need the
 * exiting a batch-mode or pipelined script 
 I recommend using the following pattern. Give all your TDL jobs an optional `wait=False` argument, and pass it on to `mqs.execute()`: 
 
-* <div>[[!format python """
-   def _tdl_job_do_something (mqs,parent,wait=False,**kwargs)     # ...     mqs.execute(node,request,wait=wait);"""]]</div>
+* ```python
+   def _tdl_job_do_something (mqs,parent,wait=False,**kwargs)     # ...     mqs.execute(node,request,wait=wait);```
 When called from the browser, wait will be False (since the browser does not pass any extra arguments). If you later need to call your script in batch mode, you can supply wait=True as needed. 

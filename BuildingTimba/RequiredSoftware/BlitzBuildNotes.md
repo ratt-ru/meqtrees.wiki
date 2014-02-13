@@ -22,7 +22,7 @@ Ubuntu 10.04 seems to have a very slow version of blitz. However, to build 0.9 y
    * ` $ make && sudo make install` 
 Note that if you're rebuilding Timba which was previously configured for the standard Ubuntu blitz package, you'll need to clear out your build/release directory and redo cmake as follows: 
 
-   * [[!format txt """
+   * ```
 $ cd Timba/build/release
 $ rm -fr *
 $ cd ../..

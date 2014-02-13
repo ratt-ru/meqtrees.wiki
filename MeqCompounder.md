@@ -5,7 +5,7 @@
 The compounder implements an implicit function. The first child should give the grid points and the second child should give the higher dimensional function. Here is a diagram on what it does [[compounder.pdf|compounder.pdf]] 
 
 Here is how you can use it: 
-[[!format txt """
+```
   # create a 4D funklet
   x_node=create_4d_beam(....)
   ns.x<<x_node
@@ -21,7 +21,7 @@ Here is how you can use it:
 
   # finally use the compounder to get a t,f result for the grid points on the RA,Dec values from the funklet
   ns.y<<Meq.Compounder(children=[ns.RADec.name,ns.x.name],common_axes=[hiid('a'),hiid('b')])
-"""]]
+```
 The arguments are: 
 
 * children: the two children grid, and funklet in that order 

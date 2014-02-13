@@ -49,7 +49,7 @@ Further steps: three things to explore.
 
 1: Try a global install of the new qscintilla: 
 
-* [[!format txt """
+* ```
 ### build qscintilla
 # export QTDIR=/usr/share/qt3
 # cd /usr/local/src/qscintilla-1.65/qt

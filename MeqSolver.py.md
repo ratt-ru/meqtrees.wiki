@@ -1,6 +1,6 @@
 
 
-[[!format txt """
+```
 # demo_template.py:
 
 # Demonstrates the following MeqTree features:
@@ -87,4 +87,4 @@ def _tdl_job_execute (mqs, parent):
 
 
 
-"""]]
+```

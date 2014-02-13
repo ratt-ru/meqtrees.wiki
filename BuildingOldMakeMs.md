@@ -9,23 +9,23 @@ If you've built casacore, pyrap, and Timba, then you already have almost everyth
 
 makems resides in a separate directory on our Subversion server. Check out as follows: 
 
-* [[!format txt """
+* ```
 $ svn co svn://lofar9.astron.nl/var/svn/repos/trunk/MakeMS
-"""]]
+```
 or (if you have a lofar9 account): 
 
-* [[!format txt """
+* ```
 $ svn co svn+ssh://lofar9.astron.nl/var/svn/repos/trunk/MakeMS
-"""]]
+```
 
 # Building
 
 Building makems is just a standard round of configure/make/make install through several packages. There is a shell script provided that will do this for you: 
 
-* [[!format txt """
+* ```
  $ cd MakeMS
  $ ./build.sh
-"""]]
+```
 Note that this requires casacore and wcslib (which you would already have installed for casacore), by default it will look in `/usr/local`, but you can always change this by rerunning the build script with different `--with-casacore=` and `--with-wcs=` arguments.  
 
 The final result is a `makems` executable installed in `/usr/local/bin` (or whatever other `--prefix` you supplied.) 

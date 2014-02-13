@@ -8,13 +8,13 @@ Up to now, to read an MS we would call `mqs.init(inputrec,outputrec,...)` and th
 
 A [[MeqVisDataMux|MeqVisDataMux]] (or VDM for short) node connects to a set of sinks and spigots. When you give it a specially-formed request --- one that contains `input` and `output` fields that are similar to the input and output record of the former `mqs.init()` command --- it begins reading/writing a visibility stream and activating the sinks. Once the stream is finished it returns an (empty) result. Here's an example (from an updated !MeqServer/test/matrix343.py): 
 
-* <div>[[!format python """
-def create_inputrec(msname, tile_size=1500):    inputrec=record()    inputrec.ms_name          = msname    inputrec.data_column_name = 'DATA'    inputrec.snippet_size        = tile_size    # renamed at Jan's request    inputrec.selection = record(channel_start_index=25,                                channel_end_index=40,                                channel_increment=1,                                selection_string='');    return inputrecdef create_outputrec(output_column='CORRECTED_DATA'):    outputrec=record()    outputrec.write_flags=False    outputrec.predict_column=output_column    return outputrecdef _tdl_job_source_flux_fit_no_calibration (mqs, parent):    # (... skipped ...)    inputrec = create_inputrec();    req = meq.request();    req.input  = record(ms=inputrec,python_init='MAB_read_msvis_header.py');    req.output = record(ms=outputrec);    mqs.execute('VisDataMux',req,wait=False);"""]]</div>
+* ```python
+def create_inputrec(msname, tile_size=1500):    inputrec=record()    inputrec.ms_name          = msname    inputrec.data_column_name = 'DATA'    inputrec.snippet_size        = tile_size    # renamed at Jan's request    inputrec.selection = record(channel_start_index=25,                                channel_end_index=40,                                channel_increment=1,                                selection_string='');    return inputrecdef create_outputrec(output_column='CORRECTED_DATA'):    outputrec=record()    outputrec.write_flags=False    outputrec.predict_column=output_column    return outputrecdef _tdl_job_source_flux_fit_no_calibration (mqs, parent):    # (... skipped ...)    inputrec = create_inputrec();    req = meq.request();    req.input  = record(ms=inputrec,python_init='MAB_read_msvis_header.py');    req.output = record(ms=outputrec);    mqs.execute('VisDataMux',req,wait=False);```
 A VDM will be created for you automatically if you create any sinks and/or spigots. All sinks and spigots will automatically become children of this node. This auto-created VDM is unimaginatively named `VisDataMux`. If you prefer to give it a different name, you can create the VDM manually, e.g.: 
 
-* [[!format txt """
+* ```
 ns.my_vdm_name << Meq.VisDataMux()
-"""]]
+```
 All sinks and spigots will again be made its children automatically. In the future we may allow trees with multiple muxes reading different data sources, in which case each mux's sinks and spigots will need to be assigned explicitly. 
 
 
@@ -40,8 +40,8 @@ At the moment, all created spigots and sinks are associated with a single VDM. T
 
 The VDM is activated by passing it a Request with an `input` subrecord (the `output` subrecord is optional; if it is not specified, the VDM works as read-only). The subrecord is structured similarly to the old [[StreamControl|StreamControl]], with an important difference: the **type** of the channel is identified by a **field name**, while the init-record for the channel is placed in a subrecord of that name. Thus, 
 
-* <div>[[!format python """
-req.input.ms = record(ms_name='...', ..);.        # creates MS input channelreq.output.boio = record(file_name='...', ...);    # creates BOIO output channel"""]]</div>
+* ```python
+req.input.ms = record(ms_name='...', ..);.        # creates MS input channelreq.output.boio = record(file_name='...', ...);    # creates BOIO output channel```
 The VDM has a number of extra options that apply to all channel types. These are specified by optional fields directly in the `input and `output` records: 
 
 * `input.python_init`: the Python init-script, just like the old [[StreamControl|StreamControl]]. 

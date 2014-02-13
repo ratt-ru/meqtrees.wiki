@@ -7,7 +7,7 @@ At the moment we have two funklets, the polc and the polclog. In fact the polclo
  [[MeqTime|MeqTime]] ||||| |  | 
  -- ||||||| |  [[MeqParm|MeqParm]] (Polc)  |  -->  |  Result 
  [[MeqFreq|MeqFreq]] |  --  |  [[MeqDivide|MeqDivide]]  |  --  |  [[MeqLog|MeqLog]]  |  | 
-"""]]
+```
 
 (I know, this is not a nice graph...still trying to find a better way to draw something in Wiki) 
 

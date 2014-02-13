@@ -12,7 +12,7 @@ epsilon |  0.0  |  Fit considered converged if solver "fit" parameter < epsilon,
 last_update | False  |  Update parameters after solve converged. Set this one and save_funklets to True if you want to store the solutions in a [[ParmTable|ParmTable]]
 save_funklets | False |  Set to True if you want to store the solutions in a [[ParmTable|ParmTable]]
 use_svd |  True  |  Use a Singular Value Decomposition matrix inversion. HIGHLY RECOMMENDED
-"""]]
+```
 
 
 ## Stopping condition

@@ -34,10 +34,10 @@ The inner mapping, i.e. between [[VisTiles|VisTiles]] and [[VellSets|VellSets]],
 The [[MeqServer|MeqServer]] process maintains two objects called an _input channel_ and an _output channel_. These objects control where the [[MeqSpigot|MeqSpigot]] and [[MeqSink|MeqSink]] nodes get and put their data. The sinks are initialized with an input record and an output record as follows: 
 
 
-[[!format txt """
+```
   # Glish example (Python is similar)
   mqs.init([output_col="PREDICT"],input=[...],output=[...]);
-"""]]
+```
 Each time an `init()` call is made with an `input` argument, the input channel is reinitialized with the given record, and begins shooting out a visibility stream -- provided, that is, the record is correct. If no `input` argument is supplied, the output channel is reconfigured if so specified, but no data is read. The usual mode of operation is to supply both input and output records, and watch the sparks fly. 
 
 _NB: the `output_col` field in the first record is a temporary Ugly Kludge(TM) that tells the server what tile columns to initialize in the output. If [[MeqSinks|MeqSinks]] are told to write to tile column(s) that does not exist in the input tiles, the column(s) must be specified here as a string or a vector of strings containing "DATA", "PREDICT" or "RESIDUALS"._ 
@@ -55,7 +55,7 @@ There are three types of input channels, `ms_in` for reading measurement sets, `
 A MS input channel record has the following general structure: 
 
 
-[[!format txt """
+```
   inputrec := [ 
       sink_type = 'ms_in',                  # sink type
       ms_name = 'test.ms',                  # MS filename
@@ -65,7 +65,7 @@ A MS input channel record has the following general structure:
       python_init = 'read_msvis_header.py', # optional init script
       record_input = 'test.ms.boio'         # optional, boio file to record input stream to
   ];
-"""]]
+```
 * The `data_column_name` field specifies which MS column is mapped to the DATA column of the tiles. Other tile columns cannot be populated at this time. Note that a typical tree will only be reading one column anyway. 
 * The `tile_size` field determines the tile size (and therefore snippet domain size), in number of timeslots.  
 * The `selection` record can be used extract a subset of the MS. It may contain the following fields: 
@@ -75,7 +75,7 @@ A MS input channel record has the following general structure:
  `ddid_index`  |  DATA_DESCRIPTION_ID (default is 0) 
  `field_index`  |  FIELD_ID (default is 0) 
  `selection_string`  |  any TaQL string for additional selection (default is none)
-"""]]
+```
 
 Only one DATA_DESCRIPTION_ID and FIELD_ID at a time is read in at the moment; multiple ddids  and fields have to be represented by separate streams. _Note: as customary throughout the system, fields ending with "`_index`" are 1-based in Glish and 0-based everywhere else, with automatic adjustment done._ 
 
@@ -87,11 +87,11 @@ Only one DATA_DESCRIPTION_ID and FIELD_ID at a time is read in at the moment; mu
 A BOIO input sink record looks like this: 
 
 
-[[!format txt """
+```
   input := [ sink_type = 'boio',                # sink type
              boio_file_name = 'test.ms.boio'    # input file
   ];
-"""]]
+```
 The input file must be a flat BOIO file containing a visibility stream. Such files are produced either by capturing the input of another sink via `record_input`, or by writing the output to a BOIO sink (see below). 
 
 
@@ -107,14 +107,14 @@ At this time, MS output sinks cannot create new MSs of their own. Instead, they 
 An MS sink output record looks like this: 
 
 
-[[!format txt """
+```
   output := [ sink_type   = 'ms_out',                 # sink type
 #              data_column = 'DATA',                  # optional tile column mappings
 #              predict_column = 'MODEL_DATA',
 #              residuals_column = 'CORRECTED_DATA'
               flag_mask   = 0                         # output flag mask, 0 for none
   ];
-"""]]
+```
 * The `_column` fields specify where to put the tiles' output columns. Typically, [[MeqSinks|MeqSinks]] will be configured to dump data into the PREDICT or RESIDUALS column of a tile, these columns are then mapped to MS columns according to the `_column` fields. If a `_column` field is missing, then that tile column is ignored. Note that if the named MS column does not exist, the sink will create it; however, many AIPS++ tools (imager, etc.) only support the three standard columns named here, so this is of limited use. 
 * The `flag_mask` field controls the writing of data flags. Tile flags are 32-bit masks, while AIPS++ flags are boolean. Tile flags are bitwise-ANDed with the mask to yield a boolean. If the mask is 0, then tile flags are not written out. 
 An MS output sink with no `_column`s specified and a `flag_mask` of 0 is the sink equivalent of `/dev/nulll`. 
@@ -127,12 +127,12 @@ BOIO output is an order of a magnitude faster than writing to an MS, so it may b
 A BOIO output sink record looks like this: 
 
 
-[[!format txt """
+```
   input := [ sink_type = 'boio',                # sink type
              boio_file_name = 'test.ms.boio'    # output file
              boio_file_mode = 'W'               # W to write new file, A to append
   ];
-"""]]
+```
 The sink simply dumps the stream to a flat BOIO file. Append mode may be used to concatenate multiple streams, which BOIO input sinks can automatically read in one by one. 
 
 
@@ -141,7 +141,7 @@ The sink simply dumps the stream to a flat BOIO file. Append mode may be used to
 Here's a Glish example of making event sinks, [[MeqSpigots|MeqSpigots]] and [[MeqSinks|MeqSinks]] work together: 
 
 
-[[!format txt """
+```
   # initialize meqserver
   mqs.init([output_col="PREDICT"],
       output=[predict_column='MODEL_DATA',flag_mask=0]);
@@ -170,7 +170,7 @@ Here's a Glish example of making event sinks, [[MeqSpigots|MeqSpigots]] and [[Me
                 selection = [=]  ];
   # this starts the input stream
   mqs.init(input=inputrec); 
-"""]]
+```
  
 
 This exaple maps the MS "DATA" column via the tile DATA column to the input of a [[MeqSpigot|MeqSpigot]], and maps the output of a [[MeqSink|MeqSink]] via the tile PREDICT column to MS column "MODEL_DATA". 

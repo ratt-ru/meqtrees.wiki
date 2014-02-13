@@ -16,9 +16,9 @@ Please treat these packages on an as-is basis. We are a small group, and it is s
 
 First, download an appropriate repository package from [[http://www.oerc.ox.ac.uk/~meqtrees/repos/astro/release/|http://www.oerc.ox.ac.uk/~meqtrees/repos/astro/release/]].  Install the repository package with a package installer such as GDebi (your browser will probably offer to run an installer anyway when you go to download the .deb file), or from the command line: 
 
-* [[!format txt """
+* ```
 $ sudo dpkg -i oxford-apt-ubuntu-9-10-release.deb
-"""]]
+```
 From this point on, the Oxford repository is registered with your package management system, and you can install meqtrees just like any other standard software package supplied by your distro. Use `apt-get` or your favourite package manager (Synaptic, etc.) to refresh the repositories and install the **meqtrees** package. For `apt-get` you would use the following commands: 
 
 * {{{$ sudo apt-get update 
@@ -31,15 +31,15 @@ If you plan to do simulations, you should also install the highly useful **makem
 
 A similar procedure applies to rpm-based systems. First, download and install an appropriate repository .rpm from the link above. Your browser will probably offer to run an installer when you go to download the .rpm file. If you prefer the command line, download the .rpm file and install with `rpm`: 
 
-* [[!format txt """
+* ```
 $ sudo rpm -i oxford_astro_release_fedora_11-0.1-1.noarch.rpm
-"""]]
+```
 From this point on, the Oxford repository is registered with your package management system, and you can install meqtrees just like any other standard software package supplied by your distro. Use `yum` or your favourite package manager (Add/remove software, etc.) to refresh the repositories and install the **meqtrees** package. For `yum` you would use the following commands: 
 
-* [[!format txt """
+* ```
 $ sudo yum update
 $ sudo yum install meqtrees
-"""]]
+```
 
 ## Other recommended software
 
@@ -59,9 +59,9 @@ This should be fixed as of 1.1.1. With 1.1, On some MSs, the lwimager may fail w
 
 This is a known problem with casacore-1.0.1 and casarest, a bugfix release will be available shortly. In the meantime, you may apply the following workaround to make the MS usable: 
 
-* [[!format txt """
+* ```
 python -c "import pyrap.tables; pyrap.tables.addImagingColumns('foo.MS');"
-"""]]
+```
 
 ## lwimager weights, and the CASA imager
 

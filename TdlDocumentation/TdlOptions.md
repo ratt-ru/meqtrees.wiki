@@ -13,8 +13,8 @@ There are two kinds of TDL options:
 * Run-time options show up in the "TDL Exec" menu. This is for options that do not affect the tree per se, but are only used inside of TDL Jobs. The script does not need to be recompiled. 
 It is very easy to add options to your script. Just insert something like the following at global level: 
 
-* <div>[[!format python """
- TDLCompileOption('some_value',"This is a float option",[0,5,10],more=float); TDLCompileOption('some_flag',"This is a boolean option",False); TDLRuntimeOption('some_string',"This is a string option",["a","b"],more=str); TDLRuntimeOption('some_filename',"This is a filename option",TDLFileSelect("*.txt")); TDLRuntimeOption('some_directory',"This is a directory option",TDLDirSelect("*.MS"));"""]]</div>
+* ```python
+ TDLCompileOption('some_value',"This is a float option",[0,5,10],more=float); TDLCompileOption('some_flag',"This is a boolean option",False); TDLRuntimeOption('some_string',"This is a string option",["a","b"],more=str); TDLRuntimeOption('some_filename',"This is a filename option",TDLFileSelect("*.txt")); TDLRuntimeOption('some_directory',"This is a directory option",TDLDirSelect("*.MS"));```
 From this point on, the global variables of your script will include `some_value`, `some_flag`, and `some_string`. You script can then make use of them inside `_define_forest` and inside of your TDL jobs. If you load up your script in the browser, you will see corresponding items in the "TDL Options" and "TDL Exec" menus. When you change options, they will be written out to `.tdl.conf`, and reused the next time you run your script. 
 
 
@@ -50,33 +50,33 @@ Runtime options cannot be declared mandatory.
 
 When lots of options are used, things get confusing for the user. It is then very useful to group the options into sub-menus. This can be done as follows: 
 
-* <div>[[!format python """
- TDLCompileMenu("My sub-menu",   TDLOption('some_value',"This is a float option",[0,5,10],more=float),   TDLOption('some_flag',"This is a boolean option",False) ); TDLRuntimeMenu("Another sub-menu",   TDLOption('some_string',"This is a string option",["a","b"],more=str) );"""]]</div>
+* ```python
+ TDLCompileMenu("My sub-menu",   TDLOption('some_value',"This is a float option",[0,5,10],more=float),   TDLOption('some_flag',"This is a boolean option",False) ); TDLRuntimeMenu("Another sub-menu",   TDLOption('some_string',"This is a string option",["a","b"],more=str) );```
 This groups the options into sub-menus. Note that calling TDLOption() is equivalent to TDL![[RuntimeOption|RuntimeOption]]() or TDL![[CompileOption|CompileOption]](); since we do it inside a menu, there's no longer any need to specify whether the option is run-time or compile-time. In fact, you can still use TDL![[RuntimeOption|RuntimeOption]]() and TDL![[CompileOption|CompileOption]]() inside a menu: 
 
-* <div>[[!format python """
- TDLCompileMenu("My sub-menu",   TDLCompileOption('some_value',"This is a float option",[0,5,10],more=float),   TDLRuntimeOption('some_flag',"This is a boolean option",False) );"""]]</div>
+* ```python
+ TDLCompileMenu("My sub-menu",   TDLCompileOption('some_value',"This is a float option",[0,5,10],more=float),   TDLRuntimeOption('some_flag',"This is a boolean option",False) );```
 ...which is equivalent to just using TDLOption(). The "compile" or "runtime" property is anyway overridden by the "compile" or "runtime" property of the parent menu. 
 
 You can also nest menus inside menus via TDLMenu(): 
 
-* <div>[[!format python """
- TDLCompileMenu("My sub-menu",   TDLOption('some_value',"This is a float option",[0,5,10],more=float),   TDLMenu("A sub-sub-menu",     TDLOption('some_flag',"This is a boolean option",False)   ) );"""]]</div>
+* ```python
+ TDLCompileMenu("My sub-menu",   TDLOption('some_value',"This is a float option",[0,5,10],more=float),   TDLMenu("A sub-sub-menu",     TDLOption('some_flag',"This is a boolean option",False)   ) );```
 You can prettify your menus with separators. Just pass in a `None` anywhere you want a separator: 
 
-* <div>[[!format python """
- TDLCompileMenu("My sub-menu",   TDLOption('some_value',"This is a float option",[0,5,10],more=float),   None,   TDLOption('some_flag',"This is a boolean option",False) );"""]]</div>
+* ```python
+ TDLCompileMenu("My sub-menu",   TDLOption('some_value',"This is a float option",[0,5,10],more=float),   None,   TDLOption('some_flag',"This is a boolean option",False) );```
 If you want to add separators at the "global" level, you can do it by invoking TDL![[CompileOptionSeparator|CompileOptionSeparator]]() and TDL![[RuntimeOptionSeparator|RuntimeOptionSeparator]](): 
 
-* <div>[[!format python """
- TDLCompileOption('some_value',"This is a float option",[0,5,10],more=float); TDLCompileOptionSeparator(); TDLCompileOption('some_flag',"This is a boolean option",False); TDLRuntimeOption('some_string',"This is a string option",["a","b"],more=str); TDLRuntimeOptionSeparator(); TDLRuntimeOption('another_string',"This is a string option",["a","b"],more=str);"""]]</div>
+* ```python
+ TDLCompileOption('some_value',"This is a float option",[0,5,10],more=float); TDLCompileOptionSeparator(); TDLCompileOption('some_flag',"This is a boolean option",False); TDLRuntimeOption('some_string',"This is a string option",["a","b"],more=str); TDLRuntimeOptionSeparator(); TDLRuntimeOption('another_string',"This is a string option",["a","b"],more=str);```
 
 ## Submenu toggles
 
 You can declare a submenu that is effectively a combination of a menu and a boolean option. This is done with the `toggle=` keyword: 
 
-* <div>[[!format python """
-TDLRuntimeMenu("Select channel subset",    TDLOption('start_chan',"First channel",[0],more=int),    TDLOption('end_chan',"Last channel",[0],more=int),  toggle="select_channels")"""]]</div>
+* ```python
+TDLRuntimeMenu("Select channel subset",    TDLOption('start_chan',"First channel",[0],more=int),    TDLOption('end_chan',"Last channel",[0],more=int),  toggle="select_channels")```
 This will be presented to the user as a submenu with a checkbox next to it. The checkbox is meant to enable channel selection as a whole, while the items inside the submenu provide details on the selection. The state of the checkbox is stored in the `select_channels` variable. 
 
 
@@ -84,8 +84,8 @@ This will be presented to the user as a submenu with a checkbox next to it. The 
 
 By default, all global-level functions called `_test_forest` and `_tdl_job`xxx are treated as "TDL jobs" and placed into the "TDL Exec" menu. It is possible to explicitly declare TDL jobs with different names: 
 
-* <div>[[!format python """
-def my_tdljob (mqs,parent,**kw);  # do somethingTDLRuntimeJob(my_tdljob,"My own TDL job");"""]]</div>
+* ```python
+def my_tdljob (mqs,parent,**kw);  # do somethingTDLRuntimeJob(my_tdljob,"My own TDL job");```
 You can also invoke TDL![[RuntimeJob|RuntimeJob]]() (or, equivalently, TDLJob()) inside a TDLMenu, to place your jobs inside a sub-menu. 
 
 
@@ -93,8 +93,8 @@ You can also invoke TDL![[RuntimeJob|RuntimeJob]]() (or, equivalently, TDLJob())
 
 If you import a module that declares its own set of TDL options, they will automatically show up in the menus. This is quite convenient, but can lead to overcrowded menus, especially if you pull in several different modules. Fortunately, it is quite easy to stuff all of a module's options into a sub-menu: 
 
-* <div>[[!format python """
-import some_moduleTDLCompileMenu("Options for 'some module'",some_module);TDLRuntimeMenu("Runtime options for 'some module'",some_module);"""]]</div>
+* ```python
+import some_moduleTDLCompileMenu("Options for 'some module'",some_module);TDLRuntimeMenu("Runtime options for 'some module'",some_module);```
 That is, if you pass a _module_ as an argument to TDLMenu(), all the options of that module are moved from the global level to inside that submenu. This is actually very powerful --- modules can declare all their own options "globally" without worrying about anyone else; when we import these modules, we make the decision where to put these options. 
 
 Note that inside `.tdl.conf`, option names will include the module name. For example, when importing `some_module` into `myscript.py`, you will see something like the following in `.tdl.conf`: 
@@ -110,13 +110,13 @@ This ensures that there are no naming conflicts, even when different modules use
 A variation on the "module options" theme is option lists. For example, the Meow.Utils module provides an `imaging_options()` function, which returns a list of options related to imaging. You can then choose to place these options into the top-level menu: 
 
 
-<div>[[!format python """
-TDLRuntimeOptions(*Meow.Utils.imaging_options(...));"""]]</div>
+```python
+TDLRuntimeOptions(*Meow.Utils.imaging_options(...));```
 ...or into a sub-menu: 
 
 
-<div>[[!format python """
-TDLRuntimeMenu("Imaging options",*Meow.Utils.imaging_options(...));"""]]</div>
+```python
+TDLRuntimeMenu("Imaging options",*Meow.Utils.imaging_options(...));```
 The TDL![[RuntimeOptions|RuntimeOptions]]() and TDL![[CompileOptions|CompileOptions]]() (note the plural) should be invoked with a number of options as arguments (we use the *-syntax here to specify arguments in a list). The options are then placed into the corresponding top-level menu. The TDL![[RuntimeMenu|RuntimeMenu]]() function was already discussed above. 
 
 This approach --- returning lists of options, as opposed to declaring the options directly --- is useful if your module defines a number of optional features. If Meow.Utils declared its imaging options directly, they would show up in your menus every time you imported Meow.Utils, whether you wanted to include imaging or not. This way, the options only show up if you ask them to. 

@@ -1,6 +1,6 @@
 
 
-[[!format txt """
+```
 > Hi Oleg
 >
 > I'd like to get the 'observatory=' option working again for the AzEl
@@ -14,17 +14,17 @@
 > const int num_children = sizeof(child_labels)/sizeof(child_labels[0])-3;
 >
 > in AzEl.cc
-"""]]
+```
 What does your constructor look like? My current version reads 
-[[!format txt """
+```
 AzEl::AzEl()
 : TensorFunction(2,child_labels)
-"""]]
+```
 ...meaning 2 children, both mandatory. If you change it to 
-[[!format txt """
+```
 AzEl::AzEl()
 : TensorFunction(2,child_labels,1)
-"""]]
+```
 it should assume that only the first child is mandatory. 
 
 Cheers, Oleg 

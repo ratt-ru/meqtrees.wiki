@@ -13,7 +13,7 @@ dims | [2,2] | output tensor dimensions (see below)
 WARNING: rowspan not implemented
 flag_mask | 0 |  see [[FlagManagement|FlagManagement]] 
 flag_bit | 0
-"""]]
+```
 
 A MeqSpigot does not necessarily have to deal with visibility data. For example, a spigot that reads weights can be created by specifying "WEIGHT" for the input column. In general, three kinds of tile columns may be read: 
 one-dimensional
@@ -30,7 +30,7 @@ In the latter case, the `corr_index` and `ndims` fields come into play. Tensor e
 [[!table header="no" class="mointable" data="""
 0 | 1
 2 | 3
-"""]]
+```
 
 If specified, `dims` gives the dimensions of the tensor. The product of `dims` must be equal to the length of `corr_index`. If no `dims` are specified, the [[Result]] of the spigot is a vector or scalar. An index of -1 (0 in Glish) produces a [[NullVellSet|NullVellSet]] in that tensor position. If `corr_index` is empty (the default), a 1-1 mapping is used. 
 Example 1

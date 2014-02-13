@@ -14,14 +14,14 @@ I have implemented a very open-ended mechanism for this. Meqserver now embeds th
 1. The input record of meqserver (see [[StreamControl|StreamControl]]) has one new optional field called `python_init`. If present, this should give the name (or full path) of a Python script. Here's an example of an input record from `meqsolve.g`: 
 
 
-[[!format txt """
+```
 inputrec := [ sink_type = 'ms_in',
               ms_name = msname,
               data_column_name = 'DATA',
               tile_size=5,
               selection = [ channel_start_index=1,channel_end_index=1 ],
               python_init = 'read_msvis_header.py' ];
-"""]]
+```
 2. The Python script is executed, defines a "header handler" function, and registers this function with the kernel. 
 
 3. Whenever a visheader is received, the kernel passes it to the handler function, which takes care of updating relevant nodes. 
@@ -29,8 +29,8 @@ inputrec := [ sink_type = 'ms_in',
 Here is the script activated by `meqsolve.g`: 
 
 
-<div>[[!format python """
-# cvs path: LOFAR/Timba/MeqServer/test/read_msvis_header.pyfrom Timba import dmiimport meqserverdef setState (node,**fields):  """helper function to set the state of a node specified by name or  nodeindex""";  rec = dmi.record(state=dmi.record(fields));  if isinstance(node,str):    rec.name = node;  elif isinstance(node,int):    rec.nodeindex = node;  else:    raise TypeError,'illegal node argumnent';  # pass command to kernel  meqserver.mqexec('Node.Set.State',rec);def processVisHeader (hdr):  """handler for the visheader""";  # phase center  (ra0,dec0) = hdr.phase_ref;  setState('ra0',value=ra0);  setState('dec0',value=dec0);  # antenna positions  pos = hdr.antenna_pos;  if pos.rank != 2 or pos.shape[0] != 3:    raise ValueError,'incorrectly shaped antenna_pos';  nant = pos.shape[1];  coords = ('x','y','z');  for iant in range(nant):    sn = str(iant+1);    # since some antennas may be missing from the tree,    # ignore errors    try:      for (j,label) in enumerate(coords):        setState(label+'.'+sn,value=pos[j,iant]);    except: pass;  # array reference position  for (j,label) in r  enumerate(coords):    setState(label+'0',value=pos[j,0]);# register the handler with meqservermeqserver.add_header_handler(processVisHeader);"""]]</div>
+```python
+# cvs path: LOFAR/Timba/MeqServer/test/read_msvis_header.pyfrom Timba import dmiimport meqserverdef setState (node,**fields):  """helper function to set the state of a node specified by name or  nodeindex""";  rec = dmi.record(state=dmi.record(fields));  if isinstance(node,str):    rec.name = node;  elif isinstance(node,int):    rec.nodeindex = node;  else:    raise TypeError,'illegal node argumnent';  # pass command to kernel  meqserver.mqexec('Node.Set.State',rec);def processVisHeader (hdr):  """handler for the visheader""";  # phase center  (ra0,dec0) = hdr.phase_ref;  setState('ra0',value=ra0);  setState('dec0',value=dec0);  # antenna positions  pos = hdr.antenna_pos;  if pos.rank != 2 or pos.shape[0] != 3:    raise ValueError,'incorrectly shaped antenna_pos';  nant = pos.shape[1];  coords = ('x','y','z');  for iant in range(nant):    sn = str(iant+1);    # since some antennas may be missing from the tree,    # ignore errors    try:      for (j,label) in enumerate(coords):        setState(label+'.'+sn,value=pos[j,iant]);    except: pass;  # array reference position  for (j,label) in r  enumerate(coords):    setState(label+'0',value=pos[j,0]);# register the handler with meqservermeqserver.add_header_handler(processVisHeader);```
 The handler function simply picks apart the visheader, and issues Node.Set.State commands to assign values to specific nodes (which in this case are assumed to be MeqConstants; MeqParms would require minor changes to the script.) 
 
 Some further notes on this: 

@@ -35,7 +35,7 @@ Fri  | 09/10  | LOFAR Calibration  | Sarod: [[pdf|MCCTnancay-Sarod_20091009.pdf]
   |   | Student talk: [[PyPlot|PyPlot]] Mark 1.1  | Alessio:  [[pdf|MCCTnancay-Alessio_20091009.pdf]] 
   |   | Student talk: MWA Beam simulation  | Stewart : [[Purr log (tar.gz)|MCCTnancay-StewartMWAPL.tar.gz]] SSSC's link 
   |   | Closure talk  | Jan: [[pdf|MCCTnancay-Jan_20091009.pdf]] 
-"""]]
+```
 
 
 ### Open Niches

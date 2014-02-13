@@ -7,7 +7,7 @@ After a lot of blood, sweat and tears, Mike Sipior has managed to get [[MeqTrees
 * `svn co svn://lofar9.astron.nl/var/svn/repos/branches/macport/Timba` 
 Then, you will enter the sheer hell of getting together the dependency chain on the Mac. Mike's summary of his travails follows: 
 
-* [[!format txt """
+* ```
 Gentlemen,
 
 As promised, a more detailed primer on the vagaries of Meq-building on
@@ -193,4 +193,4 @@ python.var:  --with-python-version=2.5 --with-python=/opt/local/include/python2.
 Cheers,
 
 M.
-"""]]
+```

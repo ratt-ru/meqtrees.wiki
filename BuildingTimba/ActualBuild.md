@@ -2,7 +2,7 @@
 An up-to-date version of this file is checked in as Timba/README_build.txt. 
 
 
-[[!format txt """
+```
 MeqTrees and the CMAKE Build System
 ===================================
 
@@ -159,21 +159,21 @@ e.g. CMakeLists.txt for a simple MEQPACKAGE
     # with the MEQPACKAGE_ADD_LIBRARIES macro
     MEQPACKAGE_ADD_LIBRARIES(myPackageLib ${AnExternalPackage_LIB_DIR} ${AnotherExternalPackage_LIB_DIR})
 
-"""]]
+```
 Cmake may require some additional parameters if you want to incorporate MPI distributed processing into the system. Here is an example call to cmake to build against openmpi, made from the directory Timba/build/release 
 
 
-[[!format txt """
+```
 cmake -DUSE_MPI=TRUE -DMPI_INCLUDE_PATH=/usr/local/openmpi/include -DMPI_LIBRARY=/usr/local/openmpi/lib/libmpi.so -DMPI_EXTRA_LIBRARY:STRING="-pthread -L/usr/local/openmpi/lib -lmpi_cxx -lopen-rte -lopen-pal -ldl -Wl,--export-dynamic -lnsl -lutil -lm -ldl" ~/Timba
-"""]]
+```
 How do you know which openmpi libraries are needed for the link step and are specified in the MPI_EXTRA_LIBRARY field above? Simple. If you installed openmpi, run the mpi compiler, mpicc as 
-[[!format txt """
+```
 mpicc -showme:link
-"""]]
+```
 On my computer this gives the output 
-[[!format txt """
+```
 -pthread -L/usr/local/openmpi/lib -lmpi -lopen-rte -lopen-pal -ldl -Wl,--export-dynamic -lnsl -lutil -lm -ldl
-"""]]
+```
 Of course you should be aware that the locations of the include files and the libraries may vary from one linux distribution to another. 
 
 
@@ -182,7 +182,7 @@ Of course you should be aware that the locations of the include files and the li
 I recently built the whole [[MeqTrees|Home]] package and related software from scratch on some relatively ancient Scientific Linux machine that still has Python 2.4 installed. 
 
 These are all the third party libraries that were needed to get [[MeqTrees|Home]] up and running. Note that getting pyrap to install can be a pain. 
-[[!format txt """
+```
 *gz
 -rw-r--r-- 1 twillis games   2670893 Oct 18 14:25 PyQwt-5.2.0.tar.gz
 -rw-r--r-- 1 twillis games    702436 Oct 17 22:18 astLib-0.6.1.tar.gz
@@ -222,7 +222,7 @@ These are all the third party libraries that were needed to get [[MeqTrees|Home]
 rm ./libpyrap/tags/pyrap-0.3.2/options.cache
 # b - then build
 ./batchbuild.py --casacore-root=/u/twillis/local --cfitsio-root=/u/twillis/local --boost-root=/u/twillis/local --prefix=/u/twillis/local
-"""]]
+```
 Note that measures.tar.gz just contains all the CASA files - ephemeris etc needed to supply things like time corrections etc. Since I had no access to sys administration etc, I had to install everything under local in my home directory. Amazingly things seem to be working! The [[MeqTrees|Home]] packages (Timba, Cattery etc) were obtained via subversion checkout as described elsewhere on this wiki. 
 
 You may end up having to build the casacore package twice. By default the casacore build system generates shared libraries, which are fine for python-based applications such as pyrap. However, my personal experence lately to build [[MeqTrees|Home]] itself, is that the linking step to build the meqserver may fail unless static libraries are available. So you may have to build casacore twice, once with shared libraries and once with static libraries.See line 37 or thereabouts of casacore/CMakeLists.txt, where you can change ENABLE_SHARED from YES to NO, or vice-versa. 

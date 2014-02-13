@@ -10,7 +10,7 @@ The LOFAR build environment uses the GNU autoconf/automake/libtool suite. Like m
 Usually, when you've got build errors in a specific package, you can save some time by doing a rebuild just in that package. But sometimes all else fails and you need a truly new start. Try it as follows: 
 
 
-[[!format txt """
+```
 $ cd Timba
 $ cd build/gnu3_debug
 $ make distclean
@@ -20,7 +20,7 @@ $ ./bootstrap
 $ rm `find . -name "*.la"`   # cleans out libtool files, just in case...
 $ cd build/gnu3_debug
 $ ../../lofarconf && make -j10
-"""]]
+```
 The extra `rm` command is needed because `make distclean`, for mysterious reasons of its own, does not always clean out libtool files, which can sometimes get contaminated with incorrect dependencies, etc. 
 
 
@@ -33,10 +33,10 @@ If your build fails after you've just updated everything from CVS, this may be d
 Someone's checked in broken code
 : 
 bad bad someone X-( . However, you can always use cvs to roll everything back to a known working version:  
-[[!format txt """
+```
  $ cd LOFAR/Timba
  $ cvs up -D "10 May"
-"""]]
+```
 Alternatively, if there's a known stable version tagged with a _tagname_ (we do this every   now and then), you can check it out with `cvs up -r`_tagname_. Please see [[UsingCvs|UsingCvs]] and `man cvs` for details. 
 
 
@@ -55,21 +55,21 @@ Whenever you update things with `cvs up -D` or `cvs up -r`, cvs will set a "stic
 #### lofarconf fails
 
 This: 
-[[!format txt """
+```
 configure: WARNING: Could not find libtool in /home/lofar/stable/LOFAR/Timba/Common/build/gnu_opt
 configure: error: Probably package Timba/Common has not been configured yet
-"""]]
+```
 is a very misleading error. What it actually means is that **LCS/Common** has not been configured. You need to do this to keep the build system happy... see [[../ActualBuild|BuildingTimba/ActualBuild]] for details. 
 
 This: 
-[[!format txt """
+```
 /home/.../LOFAR/Timba/MeqServer/configure: line 9175: lofar_DEBUG_OPTIMIZE: command not found
 /home/.../LOFAR/Timba/MeqServer/configure: line 9176: syntax error near unexpected token `1'
 /home/.../LOFAR/Timba/MeqServer/configure: line 9176: `lofar_BLITZ(1)'
 make[1]: *** [config.status] Error 2
 make[1]: Leaving directory `/home/twillis/LOFAR/Timba/MeqServer/build/gnu3_debug'
 make: *** [gnu3_debug.variant_build] Error 2
-"""]]
+```
 tends to happen when `autoconf_share` and/or some package's `configure.in` file has changed. It means you need to go back and do a `./bootstrap` again (globally in `Timba`, or perhaps  within the affected package only) to bring things back into sync. 
 
 
@@ -78,13 +78,13 @@ tends to happen when `autoconf_share` and/or some package's `configure.in` file 
 Automake and libtool can get terminally confused after an upgrade, etc. You should go into the affected package, clean out the build directory, and then bootstrap all over again: 
 
 
-[[!format txt """
+```
 $ cd LOFAR/Timba/Package
 $ rm -fr build/gnu3_debug/*
 $ ./bootstrap
 $ cd build/gnu3_debug
 $ ../../lofarconf && make -j10
-"""]]
+```
 If the problem is early on in the build, you may be better off just doing a straight fresh rebuild as outlined above. 
 
 
@@ -97,7 +97,7 @@ This message usually appears if you make a syntax error in a `Makefile.am`. To f
 dlopen and openpty:
 : 
 On an older system with a 2.4 kernel, I saw the following messages when building [[MeqServer|MeqServer]]: 
-[[!format txt """
+```
 /usr/local/lib/libpython2.3.a(dynload_shlib.o)(.text+0x192): In function `_PyImport_GetDynLoadFunc':
 Python/dynload_shlib.c:129: undefined reference to `dlopen'
 /usr/local/lib/libpython2.3.a(dynload_shlib.o)(.text+0x1cf):Python/dynload_shlib.c:137: undefined reference to `dlsym'
@@ -106,7 +106,7 @@ Python/dynload_shlib.c:129: undefined reference to `dlopen'
 /tmp/Modules/posixmodule.c:2820: undefined reference to `openpty'
 /usr/local/lib/libpython2.3.a(posixmodule.o)(.text+0x2052): In function `posix_forkpty':
 /tmp/Modules/posixmodule.c:2878: undefined reference to `forkpty'
-"""]]
+```
 The cure for this is to explicitly link in `libdl` and `libutil`. The correct way to do this is to edit your `variants.`_hostname_ file, and add `"-ldl -lutil"` to the `"--with-ldflags"` option of the `gnu3.compiler.conf` setting. 
 
 

@@ -18,21 +18,21 @@ Do note the following:
 6. Builds on any host can use all available CPUs. Make sure your .distcc/hosts looks something like the following. For lofar9/10 I recommend: 
 
 
-[[!format txt """
+```
 localhost/2
 birch/8
 cedar/8
 other-lofar/4
-"""]]
+```
 For birch or cedar: 
 
 
-[[!format txt """
+```
 127.0.0.1/8
 birch/8         # or cedar/8 , if working on birch
 lofar9/4
 lofar10/4
-"""]]
+```
 Then, build with "make -j22" on lofar9/10, or "make -j24" on birch/cedar. 
 
 Have fun and please report any problems to me. 

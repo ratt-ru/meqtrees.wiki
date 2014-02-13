@@ -13,7 +13,7 @@
  Wed  |  07/02  |  ME3 cont'd, LSM, Housekeeping  |   [[Handouts|Adv1.pdf]] [[Demos|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/Adv1/]] 
  Thu  |  08/02  |  ME4: advanced topics, exercises  |  [[Handouts|ME4.pdf]] [[Demos|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/ME4/]] 
  Fri  |  09/02  |  TBA + exercises (Hooghoudt room)
-"""]]
+```
 
 For the Meow stuff I drew on the whiteboard, here's [[Ilse's notes|meow-ilse-notes.pdf]] and  [[Panos's photo|meow-whiteboard.jpg]]. 
 
@@ -59,12 +59,12 @@ This tip applies especially to people with Macs, but Linux notebook users may fi
 
 There's some weird interaction on the Mac between ssh and the X server. I recommend doing as follows (for 'birch', substitute your assigned host from the list above), although this will only work at ASTRON, and not outside the firewall. 
 
-* [[!format txt """
+* ```
 $ xhost birch        # this is still on your laptop
 $ ssh birch
 ...
 birch:~$ export DISPLAY=${SSH_CLIENT%% *}:0.0
-"""]]
+```
 This makes apps on birch talk directly to your X11 server, rather than going through ssh. You can put the command into your `.bashrc` if you like. 
 
 

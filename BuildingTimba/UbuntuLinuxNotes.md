@@ -8,7 +8,7 @@ However, it seems that with a bit of hacking the 11.04 packages can be made to w
 
 Step 1 is to download and install these "legacy" packages: 
 
-* [[!format txt """
+* ```
 sudo apt-get install libdb4.8
 
 wget http://XX.archive.ubuntu.com/ubuntu/pool/main/p/python2.6/{python2.6{,-minimal,-dev,-dbg},libpython2.6}_2.6.7-4ubuntu1_amd64.deb \
@@ -23,7 +23,7 @@ sudo dpkg -i *.deb
 apt-get -f install
 ## ...and then once more:
 sudo dpkg -i *.deb
-"""]]
+```
 Step 1a is to put a "hold" on the libqdbm14 and libqdbm-dev packages. The ones shipped with 12.04 are missing hovel.h for some very odd reason (see discussion here: [[http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=620550|http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=620550]]), and so MeqTrees can't use them. The commands above install older working versions, you now need to tell the package manager to NOT upgrade these older versions in the future: 
 
 {{{ echo libqdbm-dev hold | sudo dpkg --set-selections echo libqdbm14 hold | sudo dpkg --set-selections }}} 
@@ -32,15 +32,15 @@ Step 2 is to install the 11.04 OeRC repository, as per the [[Downloading]] page.
 
 Step 3 is to install meqtrees & friends: 
 
-* [[!format txt """
+* ```
 sudo apt-get install meqtrees owlcat makems
-"""]]
+```
 You're all set! 
 
 NOTE: If you encounter errors similar to the following while running the [[MeqTrees|Home]] GUI, make sure that the package qt-at-spi is NOT installed (during an update or by another software)! This package may cause the [[MeqTrees|Home]] browser to crash and/or generate errors similar to: 
 
 
-[[!format txt """
+```
 Got bus address: "unix:abstract=/tmp/dbus-PCZLauOt80,guid=e9f13b9f22a1afc6e8e0396d000019eb"
 Connected to accessibility bus at: "unix:abstract=/tmp/dbus-PCZLauOt80,guid=e9f13b9f22a1afc6e8e0396d000019eb"
 Registered DEC: true
@@ -53,7 +53,7 @@ QSpiAccessible::accessibleEvent not handled: "7" obj: QMenu(0x9f73e98) ""
 QSpiAccessible::accessibleEvent not handled: "7" obj: QMenu(0x9f75600, name = "fileMenu") "fileMenu"
 FIXME: handle dialog start.
 FIXME: handle dialog end.
-"""]]
+```
 Thanks to Iniyan for posting the above error warning on his web site! 
 
 
@@ -64,18 +64,18 @@ The procedure is similar to (and even slightly simpler than) that outlined for 1
 * ` sudo apt-get install subversion g++ make cmake libblas-dev liblapack-dev libfftw3-dev libcfitsio3-dev python-scipy` 
 Once you have the sources checked out ([[BuildingTimba/CheckingOut|BuildingTimba/CheckingOut]]), simply do 
 
-* [[!format txt """
+* ```
 $ cd Timba
 $ Tools/Build/bootstrap_cmake release 
 $ cd build/release
 $ make  # you can stick a -j2, -j4, etc. after make if you have 2, 4, etc. processors.
-"""]]
+```
 
 ## Rebuilding lwimager
 
 To build casarest-1.2.0 on 12.04 (in case you want to take lwimager.cc from 1.2.1, to fix the uniform weighting bug) 
 
-* [[!format txt """
+* ```
 $ sudo apt-get install gfortran-4.4 g++-4.4
 $ svn co https://svn.astron.nl/casarest/release/casarest/release-1.2.0 casarest-1.2.0
 $ svn co https://svn.astron.nl/casarest/release/casarest/release-1.2.1 casarest-1.2.1
@@ -85,7 +85,7 @@ $ mkdir build
 $ cd build
 $ cmake .. -DCMAKE_INSTALL_PREFIX=$HOME -DLIB_EXTRA_SYNTHESIS=gfortran -DCMAKE_CXX_COMPILER=/usr/bin/g++-4.4
 $ make
-"""]]
+```
 
 # Ubuntu 10.04 build recipe using the binary version as a stepping stone
 
@@ -100,24 +100,24 @@ Then install the following (NB: if the command below complains that `libboost-py
             * `$ sudo apt-get install subversion g++ cmake libblas-dev liblapack-dev libqdbm-dev libfftw3-dev libcfitsio3-dev libboost-python1.40.0 python-scipy` 
 At this point it's ready to be built, so 
 
-            * [[!format txt """
+            * ```
 $ cd Timba
 $ Tools/Build/bootstrap_cmake release -DBLITZ_INCLUDE_DIR=/opt/mpp/blitz/0.9/include/
 $ cd build/release
 $ make  # you can stick a -j2, -j4, etc. after make if you have 2, 4, etc. processors.
-"""]]
+```
 Note the BLITZ_INCLUDE_DIR specification above. Newer Ubuntus tend to include a very slow version of libblitz, so we're shipping our own custom-built version with MeqTrees, in a package called `blitz-mpp`, which will have been installed for you when you originally did a full install of MeqTrees from the OeRC repositories. The specification above tells cmake to build MeqTrees against this custom version. 
 
 After the build you'll have to add a few things to your ~/.bashrc file to setup various paths to point to the repository versions, and set up the 'release' version of MeqTrees. I have the following: 
 
-            * [[!format txt """
+            * ```
 export PYTHONPATH=/home/ianh/trunk/:/home/ianh/trunk/Owlcat/:/home/ianh/trunk/Purr/
 export TIMBA_PATH=/home/ianh/trunk/Timba
 export MEQTREES_CATTERY_PATH=/home/ianh/trunk/Frameworks/Cattery/
 export PATH=/home/ianh/casapy-32.0.15111-002-64b:/home/ianh/trunk/Tigger/bin:/home/ianh/trunk/Purr:/home/ianh/trunk/Owlcat/:$PATH
 source $TIMBA_PATH/install/timba-init.sh > /dev/null
 timba-setup release > /dev/null
-"""]]
+```
 (As you might have spotted, all this can also co-exist with CASA.) After this, I believe you are good to go. Visit the forum if you have questions, comments or there is a mistake in the above. 
 
 You might also have to rebuild the symlinks if things like meqtree-pipeliner.py aren't available straight from your command prompt. Details on how to do this are available here: /trunk/Timba/README_build.txt 
@@ -131,11 +131,11 @@ Ubuntu 10.04 shipped with Nvidia graphics card driver Version 195.36. Some MeqTr
 
 I used the following sequence of commands to upgrade an Ubuntu 10.04 system to the latest graphics card driver supported by Ubuntu (see www.ubuntugeek.com/how-to-install-nvidia-260-19-12-drivers-in-ubuntu-10-1010-04-using-ppa.html for details and comments.) WARNING: Executing the following commands has the potential to blow away your system so its a do at your own risk affair. 
 
-               * [[!format txt """
+               * ```
 sudo add-apt-repository ppa:ubuntu-x-swat/x-updates
 sudo apt-get update
 sudo apt-get install nvidia-current nvidia-settings
-"""]]
+```
 The system then upgraded my driver to Version 290.10 (as of January 7, 2012).  Whether or not this upgrade actually allows you to make use of the MeqTrees GPU nodes will depend on the power of your graphics card: it should have what Nvidia refers to as compute capability >= 1.3. Note that Ubuntu does not seem to play nicely with the `run' packages available on the Nvidia site to update graphics drivers and you can indeed end with a non-working graphics driver and a big headache. 
 
 
@@ -189,10 +189,10 @@ June 2008: On Ubuntu 7.10 32 bit machines you can compile the casacore package w
 February 2008: I have done a fresh install of 32-bit Ubuntu Linux V7.10 on a Dell Latitude D830 with a Intel 2.6 GHz dual-core and 4GB of memory. For starters, the lofarconf script looks for a small program called 'arch' which returns the type of architecture you have. As of Ubuntu V7.10 this program is not provided anywhere by Ubuntu. However you can code up the following two-liner to get the equivalent functionality: 
 
 
-[[!format txt """
+```
 #!/bin/bash
 uname -m
-"""]]
+```
 and put it, say, /usr/local/bin. 
 
 (By the way, if your Timba/autoconf_share/variants script says that you will be using ccache make sure that you have it installed! Otherwise lofarconf will fail with entirely misleading errors that it can't make pthreads work properly!) 
@@ -200,13 +200,13 @@ and put it, say, /usr/local/bin.
 As above I still had to compile [[PyQwt4|PyQwt4]].2.2 and Blitz manually. Ubuntu V7.10 does come with a [[PyQwt4|PyQwt4]].2.3 package but we can't use it because it was compiled without numarray support, only Numeric and numpy. See the [[/RequiredSoftware|BuildingTimba/UbuntuLinuxNotes/RequiredSoftware]] page for notes about a fix you should put into [[PyQwt4|PyQwt4]].2.2. Unfortunately one can't directly compile the source code for [[PyQwt4|PyQwt4]].2.3 because it requires a later version of 'sip' than is provided by the package manager in this version of Ubuntu.   
 
 Recently I've also upgraded my aips++ on 32 bit Ubuntu to V 19.1980. Most things would compile but occasionally I would get errors when linking of the form: 
-[[!format txt """
+```
 Remaking functionals (opt) because of functionals.cc tmplinst DOfunctionals.cc
 libtasking.a libtables.a libscimath.a libscimath_f.a libcasa.a
 `.L2759' referenced in section `.rodata' of
 /aips++/linux_gnu/lib/libscimath.a(FunctionHolder_1060.o): defined in discarded
 section
-"""]]
+```
 This turns out to be a g++ 3.4 bug. The way to get around it is to build and install binutils-2.16 and put the gnu 'ld' linker from that build in your path ahead of the Ubuntu supplied linker. Then you will still get the same errors reported but that version of the linker just treats the errors as a warning and the link will go to completion. (Unfortunately this fix doesn't seem to work on 64-bit Ubuntu - sigh.)  
 
 

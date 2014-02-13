@@ -96,15 +96,15 @@ python2.3-sip4-qt3/stable uptodate 4.1.1-1 python2.3-sip4-dev/stable uptodate 4.
 
 **15/11/2005:** Debian-testing's buggered up Python/PyQt somehow, and meqbrowser.py keeps crashing.  Debian-stable, however, is incompatible with [[PyQwt|PyQwt]] due to a missing pyqtconfig.py (should be in python2.3-qt3, but isn't... GRRRRR!!!) Current solution as implemented on birch: 
 
-* deinstall all python2.3 and install python2.3 python2.3-dev python2.3-numarray from stable [[!format txt """
+* deinstall all python2.3 and install python2.3 python2.3-dev python2.3-numarray from stable ```
 apt-get remove python2.3 python-qt-dev
 apt-get -t stable install python2.3 python2.3-dev python2.3-numarray
-"""]]
-* install Qt-3.3.4, etc. from stable  [[!format txt """
+```
+* install Qt-3.3.4, etc. from stable  ```
 apt-get remove qt3-dev-tools libqt3-headers
 apt-get -t stable install libqt3-mt-dev libqt3-headers libqscintilla-dev
-"""]]
-* here's the current versions on birch: [[!format txt """
+```
+* here's the current versions on birch: ```
 birch# apt-show-versions | grep python
 python/stable uptodate 2.3.5-2
 python2.3-dev/stable uptodate 2.3.5-3
@@ -114,7 +114,7 @@ birch# python2.3-numarray/stable uptodate 1.1.1-3
 libqt3c102-mt/stable uptodate 3:3.3.4-3
 libqt3-mt-dev/stable uptodate 3:3.3.4-3
 libqt3-headers/stable uptodate 3:3.3.4-3
-"""]]
+```
 * Remove sip4 package (`apt-get remove sip4`) and everything related to it 
 * Build sip4, [[PyQt|PyQt]] and [[PyQwt|PyQwt]] from sources (copy from `birch:/usr/local/src`) 
       * For sip4: `export QTDIR=/usr/share/qt3 && python configure.py && make && make install` 
@@ -132,9 +132,9 @@ Installing [[../DebianOnTheLatitudeX1|DebianOnTheLatitudeX1]].
 
 When pthread_create is invoked by a program that later dumps core, core files become named core.pid automatically. Can't find any way around it. Program below demonstrates this succintly. So, to avoid polluting the home filesystem with core dumps, I do: 
 
-* [[!format txt """
+* ```
 echo /tmp/core.%u >/proc/sys/kernel/core_pattern
-"""]]
+```
 which causes all cores to be named `/tmp/core.uid` or `/tmp/core.uid.pid`.  
 
 * {{{/* starts a thread and aborts. core file will be named core.pid! */ 
@@ -158,8 +158,8 @@ StatCVS stats here: [[http://lofar9/~oms/statcvs|http://lofar9/~oms/statcvs]]
 StatCVS commands: 
 
 
-[[!format txt """
+```
 java -jar ~/bin/statcvs-xml-0.9.6-full.jar -exclude "**/*.cat:**/*.fits" ../logfile.log ..
 
 java -jar ~/bin/statcvs-xml-0.9.6-full.jar -exclude "**/*.mdl:**/*.gz:**/*.out:**/*.eqn:**/*.ps:**/*.cat:**/*.fits" ../logfile.log ..
-"""]]
+```

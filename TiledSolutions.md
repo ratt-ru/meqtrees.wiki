@@ -17,7 +17,7 @@ time1 |  polc 1 (c00) |||
 time2 |  polc 2 (c00) |||
 time3 |  polc 3 (c00) |||
 time4 |  polc 4 (c00) |||
-"""]]
+```
 
 Now, imagine trying a "tiled solve". We solve for all four c00's at the same time, over the "larger" domain of time 1--4. Under the current scheme, [[MeqParm|MeqParm]] would produce a main value and four perturbed values, but because the individual c00s are completely orthogonal, each perturbed value would differ from the main value in only one row of the matrix. Passing such a [[VellSet|VellSet]] through the tree would result in many redundant computations. 
 

@@ -21,7 +21,7 @@ Results:
 1 |   |   |  || |  
 2 |   |   |  || |  
 3 |   |   |  || |  
-"""]]
+```
 
 **more realistic tree** _beamshape model for 14 antennas, 50 freq. channels, tile_size=60_ 
 [[!table header="no" class="mointable" data="""
@@ -30,7 +30,7 @@ Results:
 1 | 28 | 28.98 | 14.7|| | 12.05
 2***** | 12 | 16.44 | 4.2|| | 5.13
 3 | 4 | 3.6 | 0.8|| | 0.66
-"""]]
+```
 
 ***** clear difference between X and Y beam (eg. ~8 and ~2.5 resp. for opt nonsolvable) 
 

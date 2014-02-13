@@ -2,7 +2,7 @@
 Here we look at the detailed code for a node. Here we do some custom programming and add specialized values to the output record. First, here is the header file. 
 
 
-[[!format txt """
+```
 #ifndef MEQ_VISTEST_H
 #define MEQ_VISTEST_H
 
@@ -48,7 +48,7 @@ private:
 
 } // namespace Meq
 #endif
-"""]]
+```
 The most important thing to note from the header is that any specialised node class inherits from the basic `Node' class. You can view the complete source code for Node.h and Node.cc in the ~/Timba/MEQ/src directory. There is quite a bit of code there, but all we have to do ourselves is develop our own specialization of the 'getResult' and 'setStateImpl' methods. 
 
 Most of the code in the header is boilerplate.  by the name of your own node. One local modification is the stuff after the pragma aid definition. The comments above the pragma aid definition explain how this pragma is used. 
@@ -56,7 +56,7 @@ Most of the code in the header is boilerplate.  by the name of your own node. On
 Now, here is the corresponding C++ code. 
 
 
-[[!format txt """
+```
 #include <MEQ/Request.h>
 #include <MEQ/Vells.h>
 #include <MEQ/Function.h>
@@ -160,5 +160,5 @@ int VisTest::getResult (Result::Ref &resref,
 }
 
 } // namespace Meq
-"""]]
+```
 Hopefully the detailed comments in the code above are reasonably self-explanatory. Again most of this stuff is boilerplate and can be adapted to the development of any new node. The two examples near the end of the code should show you the way to develop your own node operations or calculations. Good luck with MeqNode development! 

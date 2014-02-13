@@ -4,11 +4,11 @@ For the Parm there is a **constrain** field, which is a  vector defining the min
 I also found ... 
 
 
-[[!format txt """
+```
 > For 'constraining' solver solutions to gaussian source parameters to stay
 > as positive, will the 'force_positive' option do what I want, or must I
 > still use a 'constraint' vector?
-"""]]
+```
 Hi Tony, 
 
 force_positive will take the absolute value of the coefficient (only c00 and only fo rconstant funklets) after an update, thus : -1 becomes +1 

@@ -17,9 +17,9 @@ Support for other distros may be added upon request (or else see "Building From 
 
 First, download an appropriate repository package from [[http://www.oerc.ox.ac.uk/downloads/astro-software-repository-service|http://www.oerc.ox.ac.uk/downloads/astro-software-repository-service]] (NB: you may see directories corresponding to other distros: ignore them, they are not supported). Install the repository package with a package installer such as GDebi (your browser will probably offer to run an installer anyway when you go to download the .deb file), or from the command line: 
 
-* [[!format txt """
+* ```
 $ sudo dpkg -i oxford-apt-ubuntu-10-04-release.deb
-"""]]
+```
 From this point on, the Oxford repository is registered with your package management system, and you can install meqtrees just like any other standard software package supplied by your distro. Use `apt-get` or your favourite package manager (Synaptic, etc.) to refresh the repositories and install the **meqtrees** package. For `apt-get` you would use the following commands: 
 
 * {{{$ sudo apt-get update 
@@ -30,15 +30,15 @@ $ sudo apt-get install meqtrees tigger owlcat makems}}}
 
 A similar procedure applies to rpm-based systems. First, download and install an appropriate repository .rpm from the link above. Your browser will probably offer to run an installer when you go to download the .rpm file. If you prefer the command line, download the .rpm file and install with `rpm`: 
 
-* [[!format txt """
+* ```
 $ sudo rpm -i oxford_astro_release_fedora_15-0.1-1.noarch.rpm
-"""]]
+```
 From this point on, the Oxford repository is registered with your package management system, and you can install meqtrees just like any other standard software package supplied by your distro. Use `yum` or your favourite package manager (Add/remove software, etc.) to refresh the repositories and install the **meqtrees** package. For `yum` you would use the following commands: 
 
-* [[!format txt """
+* ```
 $ sudo yum makecache
 $ sudo yum install meqtrees tigger owlcat makems
-"""]]
+```
 
 ## Other recommended software
 

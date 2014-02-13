@@ -8,14 +8,14 @@ On my Debian etch (ia32) laptop, the following problems were encountered:
 
 1.  svn version build (2/6/2008) failed with: 
 
-   * [[!format txt """
+   * ```
 #Building package: casa
 scons  prefix=/home/oms/casacore install casacoreroot=/home/oms/casacore
 scons: Reading SConscript files ...
 KeyError: 'linux2':
   File "/home/oms/casacore/casacore/casa/SConstruct", line 44:
     env.Tool('casa', env[[casashrdir]])
-"""]]
+```
 This is supposed to have been fixed as of 3/6/2008. 
 
 2. Downloaded casacore-0.3.0 release from website. Build failed with: 
@@ -50,15 +50,15 @@ See also: [[http://code.google.com/p/casacore/issues/detail?id=8&can=1&q=fortran
 This can happen if you are trying to directly install casacore into a system (root owned) directory such as /usr/local. The present workaround is to install into some directory owned by you (non-root) and later as root copy things over manually into a system directory. 
 
 8. Here is a later example of building casacore-1.0.1 with scons 1.2 
-[[!format txt """
+```
 [casacore-1.0.1]> scons --prefix=/home/gmims/twillis/local --enable-shared --cfitsio-incdir=/usr/include/cfitsio --wcsroot=/home/gmims/twillis/local
-"""]]
+```
 follow the above command by  
-[[!format txt """
+```
 scons install
-"""]]
+```
 9. The current pyrap (February 3, 2010) can then be built by following the sequence 
-[[!format txt """
+```
 svn co http://pyrap.googlecode.com/svn/trunk pyrap
 
 cd pyrap
@@ -82,8 +82,8 @@ NOTE: At the moment the batchbuild.py script does nothing but give you a message
 ./batchbuild.py
 The 'current' release is broken until the next full release of pyrap.
 Please use batchbuild-trunk.py (to use trunk) for now
-"""]]
+```
 10: From the casarest directory, casarest can then be built with the command 
-[[!format txt """
+```
  cmake .. -DCASACORE_ROOT_DIR=/home/gmims/twillis/local -DCMAKE_INSTALL_PREFIX=/home/gmims/twillis/local -DLIB_EXTRA_SYNTHESIS=gfortran -DBUILD_ALL=1 -DCFITSIO_INCLUDE_DIR=/usr/include/cfitsio
-"""]]
+```

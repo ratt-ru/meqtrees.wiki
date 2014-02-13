@@ -10,11 +10,11 @@ Note that aips++ no longer seems to build glish by default. As I mentioned above
 July 20 - Ger van Diepen suggests doing the following to get glish to build (do this before the rest of the installation): 
 
 
-[[!format txt """
+```
   . aipsinit.sh
   cd code/aips/glish
   make
   cd ../..
   make
-"""]]
+```
 Beware of the following: the structure of /proc/meminfo has changed from 2.4 to 2.6 Linux kernels. This means aips++ will (as of July 22, 2005) not extract the right value for the actual amounts of real and available memory on a system with a 2.6 kernel. Consequently big imaging applications will swap everything out to disk and processing takes FOREVER. A fix for [[HostInfoLinux|HostInfoLinux]].h is available (contact Tony Willis) and has been sent to the aips++ group, but I'm not sure when it will be put into the aips++ distribution. 

@@ -13,8 +13,8 @@ Operation 343 is an attempt to perform a self calibration of a real WSRT data se
 ## Setting solvable parameters in _tdl_job_something(mqs, parent)
 
 
-<div>[[!format python """
-from Timba.TDL import *def set_MAB_node_state (mqs, node, fields_record):    """helper function to set the state of a node specified by name or    nodeindex""";    rec = record(state=fields_record);    if isinstance(node,str):        rec.name = node;    elif isinstance(node,int):        rec.nodeindex = node;    else:        raise TypeError,'illegal node argumnent';# pass command to kernel    mqs.meq('Node.Set.State',rec);    passdef create_solver_defaults(num_iter=6, solvable=[]):    solver_defaults=record()    solver_defaults.num_iter     = num_iter    solver_defaults.save_funklets= True    solver_defaults.last_update  = True#See example in TDL/MeqClasses.py    solver_defaults.solvable     = record(command_by_list=(record(name=solvable,                                         state=record(solvable=True)),                                         record(state=record(solvable=False))))    return solver_defaultsdef _tdl_job_source_flux_fit_no_calibration(mqs, parent):    msname          = '3C343.MS'    inputrec        = create_inputrec(msname, tile_size=1500)    outputrec       = create_outputrec()    source_list = create_initial_source_model()    solvables = []    for source in source_list:        solvables.append('stokes:I:'+source.name)        solvables.append('stokes:Q:'+source.name)        pass    solver_defaults = create_solver_defaults(solvable=solvables)    set_MAB_node_state(mqs, 'solver', solver_defaults)    mqs.init(record(mandate_regular_grid=False),\                    inputinit=inputrec, outputinit=outputrec)    pass"""]]</div>
+```python
+from Timba.TDL import *def set_MAB_node_state (mqs, node, fields_record):    """helper function to set the state of a node specified by name or    nodeindex""";    rec = record(state=fields_record);    if isinstance(node,str):        rec.name = node;    elif isinstance(node,int):        rec.nodeindex = node;    else:        raise TypeError,'illegal node argumnent';# pass command to kernel    mqs.meq('Node.Set.State',rec);    passdef create_solver_defaults(num_iter=6, solvable=[]):    solver_defaults=record()    solver_defaults.num_iter     = num_iter    solver_defaults.save_funklets= True    solver_defaults.last_update  = True#See example in TDL/MeqClasses.py    solver_defaults.solvable     = record(command_by_list=(record(name=solvable,                                         state=record(solvable=True)),                                         record(state=record(solvable=False))))    return solver_defaultsdef _tdl_job_source_flux_fit_no_calibration(mqs, parent):    msname          = '3C343.MS'    inputrec        = create_inputrec(msname, tile_size=1500)    outputrec       = create_outputrec()    source_list = create_initial_source_model()    solvables = []    for source in source_list:        solvables.append('stokes:I:'+source.name)        solvables.append('stokes:Q:'+source.name)        pass    solver_defaults = create_solver_defaults(solvable=solvables)    set_MAB_node_state(mqs, 'solver', solver_defaults)    mqs.init(record(mandate_regular_grid=False),\                    inputinit=inputrec, outputinit=outputrec)    pass```
 
 ## MeqSum / MeqAdd
 
@@ -52,7 +52,7 @@ tiling    |   time/tile  |   time/timeslot
 20        |   21         |   1.05
 25        |   41.5       |   1.66
   |   |  
-"""]]
+```
 
 When the solve matrix contains approximately 260 solvables, the matrix inversion starts to dominate the runtime for this setup. 
 

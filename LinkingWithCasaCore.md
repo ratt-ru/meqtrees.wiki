@@ -79,9 +79,9 @@ The casacore page mentions "measures data" that needs to be installed. This is j
 
 In your variants file, replace the --with-aipspp option with the options: 
 
-* [[!format txt """
+* ```
 --with-casacore=/usr/local --with-wcs=/usr/local
-"""]]
+```
 Since wcslib is not bundled with casacore -- as it was with aips++ -- it has to be specified here. Whatever --pefix you used for wcslib installation (e.g. /usr/local), that's the path you should give to --with-wcs. 
 
 

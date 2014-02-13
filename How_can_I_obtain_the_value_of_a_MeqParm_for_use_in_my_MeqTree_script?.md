@@ -1,13 +1,13 @@
 
 I would like to be able to write a script containing something like 
-[[!format txt """
+```
 ns.parm << ....
 
 if Meq.Abs(ns.parm) > 0:
    do this
 else:
    do that
-"""]]
+```
 Here the parm has a single value which is constant over time and frequency. 
 
 Does MeqTrees let me do something like the above? 
@@ -15,7 +15,7 @@ Does MeqTrees let me do something like the above?
 Answer from Sarod: Here is a little utility function that will do what you want: 
 
 
-[[!format txt """
+```
 #
 # utility to extract the default parms (if any) of a given MeqParm
 # node. It will return the following in the given order, if they
@@ -60,11 +60,11 @@ def get_default_parms(nd):
  else: # error
    my_val=-1
  return my_val
-"""]]
+```
 You can use it like  
-[[!format txt """
+```
 value =  get_default_parms(ns.parm)
 if value > 0:
   etc
-"""]]
+```
 NOTE: According to Oleg, this solution will only work for compile-time values: you get out what you put in there to begin with. A new node needs to be developed for run-time decision making. 

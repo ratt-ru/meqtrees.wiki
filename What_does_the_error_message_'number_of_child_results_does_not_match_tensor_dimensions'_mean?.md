@@ -1,6 +1,6 @@
 
 I have the following code 
-[[!format txt """
+```
  ns.unity << Meq.Constant(1.0)
  ns.elements << Meq.Sum(ns.unity)
  for p,q in IFRS:    
@@ -11,7 +11,7 @@ I have the following code
        children=(ns.elements,ns.elements,ns.elements,ns.elements))
    ns.components(p,q)<< Meq.Matrix22(ns.a11(p,q),ns.a12(p,q), \
        ns.a21(p,q),ns.a22(p,q))
-"""]]
+```
 But I am getting a failure with the creation of ns.components, all of which fail with errors of the form: 
 
 03:40:45: node 'components:12:24': number of child results does not match tensor dimensions (while getting result for request ev.0.0.0.0.1)  

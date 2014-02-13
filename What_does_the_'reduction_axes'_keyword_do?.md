@@ -11,16 +11,16 @@ The default (when no reduction_axes is specified) is to take the mean along all 
 
 * use the following node to get a single visibility averaged over a time-frequency tile (the Meq.Mean node has a child named 'predict') 
 
-[[!format txt """
+```
 ns.mean << Meq.Mean(predict,reduction_axes=["time", "freq"]);
-"""]]
+```
 * use the following node to obtain spectra averaged over a time block 
 
-[[!format txt """
+```
 ns.mean << Meq.Mean(predict,reduction_axes="time");
-"""]]
+```
 * use the following node to get spectra averaged over frequency for each integration in a time block (tile). This equates to getting standard 'continuum' visibilities as a function of time. 
 
-[[!format txt """
+```
 ns.mean << Meq.Mean(predict,reduction_axes="freq");
-"""]]
+```

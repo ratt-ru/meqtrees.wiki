@@ -34,7 +34,7 @@ If building these from source, then build in the order listed. Debian provides p
       * As of Timba revision 5351, algorithms which make use of the most recent python numerical library `numpy', are creeping into the system. If you do not have numpy installed, these algorithms will not be run and no results from them will be displayed. 
 * Qt 3.3.2 or higher (but not Qt 4). Any decent distribution ships this. 
 * PyQt 3.x ([[http://www.riverbankcomputing.co.uk/pyqt/|http://www.riverbankcomputing.co.uk/pyqt/]]) **with QScintilla extensions (qtext) compiled in**. **Avoid version 3.17.1**, it has a serious bug not present in 3.17 and 3.17.2.  **Note:** the !PyQt/QScintilla dependency has caused people a lot of unnecessary irritation. Some distributions don't ship it at all, some ship a version without qtext, etc... and to make things worse, PyQt will refuse to compile without the right version of sip. To check if your system has the right kind of PyQt, fire up python and type: 
-   * [[!format txt """
+   * ```
 >>> import qt
 >>> import qtext
 """]]and if no errors are reported, you're all set. If not, then under Debian all you have to do is install python2.3-qtext (or something like that...) With another distribution, you may be able to find the right combination of packages, but don't try too hard -- compiling from source is usually straightforward: 
@@ -55,41 +55,41 @@ This is for the experimental 3D-viewer plugins. If you'd like to try these plugi
    * `# apt-get install python-vtk` 
 * (Only with VTK4) There's then a bug in pyvtk that needs to be corrected (at least as of 10/04/2005). Go to `/usr/lib/python2.x/site-packages`. In the following two files: 
 
-      * [[!format txt """
+      * ```
 vtk_python/vtk/qt/QVTKRenderWidget.py
 vtk_python/vtk/qt/QVTKRenderWindowInteractor.py
-"""]]
+```
 * find 
-      * [[!format txt """
+      * ```
 apply(QWidget.__init__, (self,parent,name) + args, kw)
 """]]and replace it with: 
-      * [[!format txt """
+      * ```
 apply(QWidget.__init__, (self,parent,name) + args)
-"""]]
+```
 * With some versions of [[PyQt|PyQt]] (e.g. [[PyQt|PyQt]] 3.17) and BOTH VTK4 and VTK5, you still need to edit the following lines in QVTKRenderWindowInteractor.py: 
 
-* At about line 152 you need to change [[!format txt """
+* At about line 152 you need to change ```
 self.setBackgroundMode(2)
-"""]]to [[!format txt """
+"""]]to ```
 self.setBackgroundMode(qt.Qt.NoBackground)
-"""]]And at about line 155 you need to change [[!format txt """
+"""]]And at about line 155 you need to change ```
 self.setFocusPolicy(2)
-"""]]to [[!format txt """
+"""]]to ```
 self.setFocusPolicy(qt.QWidget.ClickFocus)
-"""]]
+```
 * If you are using **python2.4**  with VTK 4, you need to edit **vtk_python/vtk/\_\_helper.py** and change line 12  
 
 
-[[!format txt """
+```
 del sys.modules['vtk.%s'%mod_name]
-"""]]
+```
 to 
-[[!format txt """
+```
 try:
   del sys.modules['vtk.%s'%mod_name]
 except:
   pass
-"""]]
+```
 * VTK uses the GL graphics library to do the actual 3-D displays. Depending on your system you may need to make sure that your linux kernel is using the appropriate device drivers. 
 
 * Update for September 2008. I encountered some VTK 5.0 problems when I migrated the VTK code from using numarray to using numpy. Under VTK 5.0 if you select the option to show a 3-D display the VTK render window may try to overwrite the slider control window. This is annoying, but the problem goes away if you float the graphics display window from the meqbrowser. However if your version of linux comes with a VTK 5.2 package, you are in luck - things should work properly and its no longer necessary to do any of the above mentioned editing adjustments to python code. I've added instructions for building VTK5.2 from source to the [[BuildingTimba/InstallingVtk|BuildingTimba/InstallingVtk]] page. 

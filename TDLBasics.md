@@ -19,13 +19,13 @@ When you select a TDL script from the browser (use the "Load and run" option of 
 Let's look at a very simple TDL script first (`PyApps/test/tdl_test.tdl`. It is a good exercise to run this script from the browser, and look at it side-by-side with the tree. 
 
 
-<div>[[!format python """
-from Timba.TDL import *# Timba.TDL.Settings.forest_state is a standard TDL name. # This is a record passed to Set.Forest.State. Settings.forest_state.cache_policy = 100;# Make sure our solver root node is not cleaned upSettings.orphans_are_roots = True;"""]]</div>
+```python
+from Timba.TDL import *# Timba.TDL.Settings.forest_state is a standard TDL name. # This is a record passed to Set.Forest.State. Settings.forest_state.cache_policy = 100;# Make sure our solver root node is not cleaned upSettings.orphans_are_roots = True;```
 This imports TDL functions and changes the default forest state. See [[TDLTutorial]] for an explanation of the second setting. 
 
 
-<div>[[!format python """
-def define_forest (ns):  ns['solver'] << Meq.Solver(    num_iter=5,debug_level=10,solvable="x",    children = Meq.Condeq(      Meq.Parm([0,1]),      ns.x << Meq.Parm(0,tiling=record(time=1),node_groups='Parm')    ),  );"""]]</div>
+```python
+def define_forest (ns):  ns['solver'] << Meq.Solver(    num_iter=5,debug_level=10,solvable="x",    children = Meq.Condeq(      Meq.Parm([0,1]),      ns.x << Meq.Parm(0,tiling=record(time=1),node_groups='Parm')    ),  );```
 Now, this is the real meat of the script. What's happening here? Recall that `define_forest()` is called with a `NodeScope` argument. This is the `ns` parameter here. A node scope can be thought of as a _node generator_. Its main purpose is to create **node stubs**. A node stub eventually represents a complete node, but when you first create it, it contains a name and nothing more. The code above invokes stubs for nodes "solver" and "x", while two other nodes are defined but left unnamed, 
 
 
@@ -54,13 +54,13 @@ The node definition may include children. There are three ways to supply them:
 Now, what exactly is a "child"? In TDL, it may be one of several things: 
 
 * An unbound node definition (see the first Meq.Parm above) creates an _anonymous_ child.    The child node will get a name assigned automatically. 
-* A node stub. In the example above, this is the second Meq.Parm. Note that the `<<` operator returns the bound node stub itself, so you can specify a child and initialize it in one statement. You can also initialize a child ahead of time: [[!format txt """
+* A node stub. In the example above, this is the second Meq.Parm. Note that the `<<` operator returns the bound node stub itself, so you can specify a child and initialize it in one statement. You can also initialize a child ahead of time: ```
   ns.x << Meq.Parm(0,tiling=record(time=1),node_groups='Parm');
   Meq.Condeq(...,ns.x);
-"""]]or even afterwards: [[!format txt """
+"""]]or even afterwards: ```
   Meq.Condeq(...,ns.x);
   ns.x << Meq.Parm(0,tiling=record(time=1),node_groups='Parm');
-"""]]
+```
 Other ways to specify children will be covered in [[AdvancedTDL]]. 
 
 
@@ -69,13 +69,13 @@ Other ways to specify children will be covered in [[AdvancedTDL]].
 If your TDL script supplies a `test_forest()` method, the host program should offer the user the option of running it automatically once the forest has been successfully created. Here's a fairly typical test method: 
 
 
-<div>[[!format python """
-def test_forest (mqs,parent):  from Timba.Meq import meq  # run tests on the forest  cells = meq.cells(meq.domain(0,1,0,1),num_freq=6,num_time=4);  request = meq.request(cells,eval_mode=0);  mqs.meq('Node.Execute',record(name='x',request=request));  mqs.meq('Save.Forest',record(file_name='tile_test.forest.save'));  # execute request on solver  request = meq.request(cells,eval_mode=1);  mqs.meq('Node.Execute',record(name='solver',request=request));"""]]</div>
+```python
+def test_forest (mqs,parent):  from Timba.Meq import meq  # run tests on the forest  cells = meq.cells(meq.domain(0,1,0,1),num_freq=6,num_time=4);  request = meq.request(cells,eval_mode=0);  mqs.meq('Node.Execute',record(name='x',request=request));  mqs.meq('Save.Forest',record(file_name='tile_test.forest.save'));  # execute request on solver  request = meq.request(cells,eval_mode=1);  mqs.meq('Node.Execute',record(name='solver',request=request));```
 And finally, at the bottom of the script, you will see the following code snippet: 
 
 
-<div>[[!format python """
-if __name__ == '__main__':  Timba.TDL._dbg.set_verbose(5);  ns = NodeScope();  define_forest(ns);  # resolves nodes  ns.Resolve();"""]]</div>
+```python
+if __name__ == '__main__':  Timba.TDL._dbg.set_verbose(5);  ns = NodeScope();  define_forest(ns);  # resolves nodes  ns.Resolve();```
   
 
 This is a very useful thing to have at the bottom of any TDL script. It allows you to run the script on its own (i.e. without any hosting program) via `python `_script_`.tdl`, for a quick check of syntax and logical consistency. You can even do this on a machine without a build of Timba -- see [[StandAloneTDL]]. 

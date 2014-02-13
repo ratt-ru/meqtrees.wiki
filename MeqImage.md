@@ -25,7 +25,7 @@ This node is used to save a **Result** to a FITS file. The (first) [[VellSet|Vel
 
 * _filename_ : The name of the file to write to. If this file already exists, the node will fail. However, you can prepend a _!_ to your filename so that it will be overwritten by default. For example, instead of giving _myfile.fits_, you can give _!myfile.fits_ so that the file will be overwritten the next time you run this node. 
 Usually a [[MeqTrees|Home]] node is not aware of any particular relationship between the individual Vells that it contains, So the FITSWriter also does not know of any relationship between the Vells (and their corresponding HDUs). For example, a Stokes IQUV 'image' read in by the FITSImage node as a single HDU, would be split up into a number of separate HDUs if it was then written out by the FITSWriter. If you want to then relate the contents of the individual HDUs in the output FITS file in some way, you must use an external software program to do so. For example. Here is a small python script which reads in the contents of a FITS file generated from a [[MeqTrees|Home]] LMN node and plots L vs M with matplotlib. 
-[[!format txt """
+```
 #!/usr/bin/env python
 
 # a python script to read in L,M and N from a FITS file
@@ -60,7 +60,7 @@ def main( argv ):
 if __name__ == "__main__":
   main(sys.argv)
 
-"""]]
+```
 
 ## FITSReader
 
@@ -68,7 +68,7 @@ This node is used to read in a FITS file and convert the values to a **Result** 
 
 * _filename_ : The name of the file to read. 
 Note that if you need to create a FITS file that can be read from this node, the easiest thing to do is to use the program ~/Timba/WH/contrib/SBY/tools/convert.c . This can read in a text file and write a FITS file. The file should have the following format:  
-[[!format txt """
+```
 ========================= File format 
 no_of_axes 
 axis1_length (0 if no dependence) 
@@ -92,25 +92,25 @@ data[2]
 ============================ End file format 
 
 Note: if there is no dependence on any axis, just put 0 as the axis length. After the axis length, put grid points for each non-zero length axes. Finally, put the data cube as a vector (Fortran - column major format). 
-"""]]
+```
 
 ## FITSDataMux
 
 This node is what [[VisDataMux|VisDataMux]] node is for a MS to a FITS image. It must have a FITSSpigot as a step child. Here is how you use it: 
 
 
-[[!format txt """
+```
 def _define_forest (ns):
    ns.mux<<Meq.FITSDataMux()
    ns.s<<Meq.FITSSpigot()
    ns.other_nodes<<......
    ns.mux.add_children(ns.other_nodes)
    ns.mux.add_stepchildren(ns.s)
-"""]]
+```
 and then when you run it, 
 
 
-[[!format txt """
+```
 def _test_forest (mqs, parent):
  inrec = dmi.record();
  inrec.filename= "foo.fits";
@@ -118,7 +118,7 @@ def _test_forest (mqs, parent):
  req = meq.request();
  req.input  = inrec;
  b = mqs.execute('mux',req,wait=True);
-"""]]
+```
 After your tree is run, this node will write the result of its first child back to the FITS file. So the first child should return a sixpack. If you do not want to modify your image, you can just return the original values read from the image. 
 
 

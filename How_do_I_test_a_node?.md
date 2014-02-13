@@ -12,12 +12,12 @@ Note that after you do a 'make aids', everything that's changed in MeqNodes (som
 4. Test the numbers by just creating the simplest tree possible such as: 
 
 
-[[!format txt """
+```
  ra = 0.0
  dec = 0.57595865
  ns.ra0 << Meq.Parm(ra,node_groups='Parm')
  ns.dec0 << Meq.Parm(dec,node_groups='Parm')
 # then create a MeqComposer containing ra dec children
  ns.RADec <<Meq.Composer(ns.ra0, ns.dec0)
-"""]]
+```
 resolving it, and feeding it some requests. 

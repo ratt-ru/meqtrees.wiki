@@ -14,7 +14,7 @@ corr_index | [] | correlation map (see below)
 WARNING: rowspan not implemented
 flag_mask | 0 |  see [[FlagManagement|FlagManagement]] 
 flag_bit | 0
-"""]]
+```
 
 A MeqSink does not necessarily have to deal in visibility data. For example, a sink that writes weights can be created by specifying "WEIGHT" for the output column. In case of visibility columns, however, MeqSink can gracefully handle tensor results (see [[TensorMath|TensorMath]]), and match their components to correlations in the tile. This is controlled by the `corr_index` field: 
 
@@ -24,7 +24,7 @@ Note that, as usual, tensor elements are decomposed in row-major order. I.e., th
 [[!table header="no" class="mointable" data="""
 0 | 1
 2 | 3
-"""]]
+```
 
 See [[MeqSpigot|MeqSpigot]] for more information on dealing with correlations and tensors. 
 Example 1

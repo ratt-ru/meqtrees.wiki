@@ -7,11 +7,11 @@ _ create your own [[VellsMath|VellsMath]] _
 If for some reason you cannot use vellsmath (eg. in [[MeqFunctional|MeqFunctional]]) you can use the Vells::Strides to loop over your Vells. This is what is needed: 
 
 ASsuming you want to do some calculateions with a vector of Vells: 
-[[!format txt """
+```
    std::vector<const Vells *> myvells;
-"""]]
+```
 
-[[!format txt """
+```
   //get the shapes of your Vells:
   Ndim_=myvells.size();
   const Vells::Shape * shapes[Ndim_];
@@ -56,4 +56,4 @@ ASsuming you want to do some calculateions with a vector of Vells:
 
 
 
-"""]]
+```

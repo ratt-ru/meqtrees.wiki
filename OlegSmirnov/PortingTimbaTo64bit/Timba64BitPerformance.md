@@ -27,7 +27,7 @@ To compare 32-bit vs. 64-bit vs. -fPIC performance, I have run the `DMI/test/ncp
  ADAI1M  |        47  |       75  |       75  |   |        81 
  ADAA25M |    1.2012  |  2.14067  |  2.14724  |   |   2.18750 
  ADAI25M |   1.88679  |  3.03951  |  2.99003  |   |   3.19489 
-"""]]
+```
 
 The benchmark desciptions are as follows: 
 
@@ -49,7 +49,7 @@ Here's some Vells math benchmarks from `MEQ/test/vellsperf`:
  SUM_1V  |   89300000  |  113966667  |  114347826  |   98903654 
  SUMV1V  |   22727273  |   26229508  |   25641026  |   33003300 
  SUM_MM  |   18348624  |   25316456  |   24615385  |   29032258 
-"""]]
+```
 {{{SEXPSC: sum of exp(complex scalar) 
 SEXPSV: sum of exp(complex scalar vells) SEXPVV: sum of exp(vector vells) SEXPV1: sum of exp(1xN vector vells) SEXPVM: sum of exp(matrix vells) SUM_V1: sum of vector vells SUM_1V: sum of 1xN vector vells SUMV1V: sum of vector and 1xN vector vells SUM_MM: sum of matrix vells}}} 
 

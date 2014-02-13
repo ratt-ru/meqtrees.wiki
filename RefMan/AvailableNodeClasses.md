@@ -18,7 +18,7 @@ In order to satisfy a Request, these nodes either use their internal information
  MeqFITSReader  |  1  |  Read a FITS Image, see  [[MeqImage|MeqImage]]
  MeqFITSImage  |  1  |  Read in a (I,Q,U,V) source-model, see  [[MeqImage|MeqImage]]
  MeqFITSSpigot  |  1  |  Similar to MeqFITSImage, see  [[MeqImage|MeqImage]]
-"""]]
+```
 
 NB: The various interface nodes with FITS images (see [[MeqImage|MeqImage]]) are still somewhat special.   
 
@@ -59,7 +59,7 @@ The operation is performed on each cell. An illegal operation (e.g. sqrt(-1)) pr
  MeqSqrt  |  1  |  sqrt(z), square root (z>0) 
  MeqTan  |  1  |  tan(z), z in rad 
  MeqTanh  |  1  |  tanh(z) 
-"""]]
+```
 
 
 ## binary math operations (two children)
@@ -73,7 +73,7 @@ The operation is performed cell-by-cell. If the first child has a Result with mu
  MeqFMod  |  2  |  c0 % c1 
  MeqToComplex  |  2  |  complex(real imag) 
  MeqPolar  |  2  |  express a complex number in polar coordinates (amplitude, phase) 
-"""]]
+```
 
 
 ## math operations on one or more children
@@ -86,7 +86,7 @@ The operation is performed cell-by-cell. If the number of children is two, the s
  MeqNElements  |  1+  |  Gives the number of 'cells'(!) in the domain. Not quite safe with flags. 
  MeqWMean  |  1+  |  same as MeqWSum, but divided by (w[0]+w[1]+w[2]+...) 
  MeqWSum  |  1+  |  w[0]*c0 + w[1]*c1 + w[2]*c2 + ... (w is vector of doubles) 
-"""]]
+```
 
 
 ## tensor math
@@ -102,7 +102,7 @@ As explained above, a Result may have multiple vellsets, and an optional shape. 
  MeqConjTranspose  |  1  |  matrix conjugate transpose 
  MeqMatrixMultiply  |  1+  |  matrix multiplication  |  ["[[MatrixExample|MatrixExample]].py"]
  MeqMatrixInvert22  |  1  |  2x2 matrix inversion  |  ["[[MatrixExample|MatrixExample]].py"]
-"""]]
+```
 
 
 ## reduction nodes (combine cells along specified axis/axes)
@@ -117,7 +117,7 @@ By default, these nodes reduce an entire vellset to a single scalar (e.g. by sum
  MeqMean  |  1+  |  The mean of vellset cells  |  ["[[MeqConstant|MeqConstant]].py"] 
  MeqMax  |  1+  |  The max of vellset cells 
  MeqMin  |  1+  |  The min of vellset cells 
-"""]]
+```
 
 
 ## regridding nodes (interpolation between cells)
@@ -126,7 +126,7 @@ By default, these nodes reduce an entire vellset to a single scalar (e.g. by sum
  [[ModRes|ModRes]]  |  1  |  changes the resolution of the REQUEST (e.g. num_cells=[2,3]) 
  [[MeqResampler|MeqResampler]]  |  1  |  resamples the Result of its children 
  [[MeqCompounder|MeqCompounder]]  |  2  |  implement implicit (compound) functions 
-"""]]
+```
 
 
 ## FFT
@@ -135,7 +135,7 @@ By default, these nodes reduce an entire vellset to a single scalar (e.g. by sum
  MeqUVBrick  |  .  |  ... 
  MeqUVInterpol  |  .  |  ... 
  MeqVisPhaseShift  |  .  |  ... 
-"""]]
+```
 
 
 ## coordinate operations
@@ -152,7 +152,7 @@ These are based on the AIPS++ Measures, written by Wim Brouw.
  [[MeqParAngle|MeqParAngle]]  |  2  |  calculate Parallactic Angle from RA and DEC  | ["[[MeqParAngle|MeqParAngle]].py"]
  MeqRADec  |  2  |  Calculates the RA,Dec given Az, El coordinates 
  MeqUVW  |  .  |  ... 
-"""]]
+```
 
 
 ## request generation
@@ -160,7 +160,7 @@ These are based on the AIPS++ Measures, written by Wim Brouw.
 **Node**  |  **nc**  |  **Description**  |  **Example Tree** 
  [[MeqSink|MeqSink]]  |  1  |  make requests and write data 
  [[MeqVisDataMux|MeqVisDataMux]]  |  1+  |  parent of all [[MeqSink|MeqSink]] nodes 
-"""]]
+```
 
 
 ## flow control
@@ -168,7 +168,7 @@ These are based on the AIPS++ Measures, written by Wim Brouw.
 **Node**  |  **nc**  |  **Description**  |  **Example Tree** 
  MeqReqMux  |  1+  |  ... 
  [[MeqReqSeq|MeqReqSeq]]  |  1+  |  sends a sequence of requests  |  ["[[MatrixExample|MatrixExample]].py"] 
-"""]]
+```
 
 
 ## solving for MeqParm coeff
@@ -178,7 +178,7 @@ At this moment, only one solving strategy is supported: Iterative (Levenberg-Mar
 **Node**  |  **nc**  |  **Description**  |  **Example Tree** 
  MeqCondeq  |  2  |  child of [[MeqSolver|MeqSolver]], produces one condition equation per cell 
  [[MeqSolver|MeqSolver]]  |  1+  |  solves for (the coeff of) a subset of [[MeqParm|MeqParm]] nodes  | ["[[MeqSolver|MeqSolver]].py"] 
-"""]]
+```
 
 
 ## flagging
@@ -188,7 +188,7 @@ The user must supply a subtree that takes a Result with data, and produces a Res
 **Node**  |  **nc**  |  **Description**  |  **Example Tree** 
  MeqZeroFlagger  |  1  |  Generates cell flags according to its child Result values 
  MeqMergeFlags  |  1+  |  Merge the cell flags of its children 
-"""]]
+```
 
 
 ## visualisation
@@ -198,7 +198,7 @@ The user must supply a subtree that takes a Result with data, and produces a Res
  MeqDataConcat  |  1+  |  concatenates multiple datacollect nodes 
  [[MeqHistoryCollect|MeqHistoryCollect]]  |  1  |  collects history into a list  
  inspector  |  1+  |  visualises a result with multiple (tensor) vellsets 
-"""]]
+```
 
 
 ## miscellaneous
@@ -206,7 +206,7 @@ The user must supply a subtree that takes a Result with data, and produces a Res
 **Node**  |  **nc**  |  **Description**  |  **Example Tree** 
  [[MeqStripper|MeqStripper]]  |  1  |  strip the perturbed values from the Vellset(s) 
  [[MeqIdentity|MeqIdentity]]  |  1  |  make a copy of a node, with a new name 
-"""]]
+```
 
 
 ## user-defined behaviour
@@ -214,4 +214,4 @@ The user must supply a subtree that takes a Result with data, and produces a Res
  [[PrivateFunction|PrivateFunction]]  |  n  |  uses c/c++ function to operate on its children 
  [[MeqFunctional|MeqFunctional]]  |  n  |  interprets function string to operate on children 
  [[PyNodes|PyNodes]]  |  n  |  uses a named python script to operate on its children
-"""]]
+```

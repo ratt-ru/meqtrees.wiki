@@ -14,7 +14,7 @@ This way you will make it solve a set of equations of the form {x=a} first. Hope
 This code fragment gives an example: 
 
 
-[[!format txt """
+```
 def create_polc(c00=0.0,degree_f=0,degree_t=0):
   """helper function to create a t/f polc with the given c00 coefficient,
   and with given order in t/f""";
@@ -53,4 +53,4 @@ def _define_forest(ns):
   ns.solver<<Meq.Solver(children=condeq_list,num_iter=3,epsilon=1e-4,solvable=solvable_list)
   # put the above solver first in your MeqReqSeq node, and it will prime your MeqParms
   # for further use elsewhere in your tree
-"""]]
+```

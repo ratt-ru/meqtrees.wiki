@@ -14,31 +14,31 @@ The PrivateFunction node allows you to implement your own C function and use thi
 The function should be of the form: 
 
 
-[[!format txt """
+```
 double test(const double *par,const double *x){
   return (par[0] + par[1])*x[1];
 }
-"""]]
+```
 where _test_ is your function_name, _par_ are the results of the children of your node and _x_ are the extra Axes. 
 
 Furthermore, two constants should be defined: 
 
 
-[[!format txt """
+```
 const int Npar_test=2;
 const int Nx_test = 2;
-"""]]
+```
 _Npar_<function_name>_ is the number of parameters of your function, i.e. the number of children of your node. _Nx_<function_name> _the largest index of the used axes +1, or zero if no x  is used. 
 
 It is also possible to define the complex equivalent of your function: 
 
 
-[[!format txt """
+```
 #include <complex.h>
 complex test_complex(const complex *par,const complex *x){
   return (par[0] + par[1])*x[1];
 }  
-"""]]
+```
 If one or more of the children returns a  complex result, this complex function will be used for evaluating the result. If no such complex function exists it will result in a Fail. 
 
 The possibility to convert a real childresult into a complex and vice versa does not exist yet.  
@@ -49,7 +49,7 @@ The possibility to convert a real childresult into a complex and vice versa does
 Copy the following in a file test.c: 
 
 
-[[!format txt """
+```
 #include <math.h>
 #include <complex.h>
 double sqr(double x){
@@ -63,26 +63,26 @@ complex test_complex(const complex *par,const complex *x){
   }
 int Npar_test=2;
 int Nx_test=0;
-"""]]
+```
 and in the file Makefile: 
 
 
-[[!format txt """
+```
 slib:   test.o
         ld  -shared  test.o -o test.so
 test.o: test.c
         gcc -c  -fpic test.c
-"""]]
+```
 now make your shared library: 
 
 
-[[!format txt """
+```
 $ make slib
-"""]]
+```
 Example of a tdl-script to test this pretty useless function: 
 
 
-[[!format txt """
+```
 from Timba.TDL import *
 from Timba.Meq import meq
 Settings.forest_state.cache_policy = 100;
@@ -101,4 +101,4 @@ def _test_forest (mqs,parent,**kwargs):
   cells = meq.cells(dom,num_freq=6,num_time=4);
   request = meq.request(cells,rqtype='ev');
   a = mqs.meq('Node.Execute',record(name='sub',request=request),wait=False);
-"""]]
+```

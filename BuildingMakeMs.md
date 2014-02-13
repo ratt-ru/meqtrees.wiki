@@ -17,20 +17,20 @@ If you've built casacore and Timba, then you probably have all prerequisites ins
 
 makems resides in a separate directory on our Subversion server. Check out as follows: 
 
-* [[!format txt """
+* ```
 $ svn co svn://lofar9.astron.nl/var/svn/repos/trunk/makems
-"""]]
+```
 or (if you have a lofar9 account): 
 
-* [[!format txt """
+* ```
 $ svn co svn+ssh://lofar9.astron.nl/var/svn/repos/trunk/makems
-"""]]
+```
 
 # Building
 
 Refer to `makems/README_build.txt`. Here's a copy of the readme as of r7162, please check the file itself for more up-to-date information. 
 
-* [[!format txt """
+* ```
 Building the makems tool
 ========================
 
@@ -57,7 +57,7 @@ distributed MS, as we compile without this capability.) In a nutshell, there is
 a makems.cfg file, and an ANTENNA table (referenced from that file.) For an
 example, go into MakeMS/examples, and run "makems makems.cfg". This will create
 an MS called test.MS_p0.
-"""]]
+```
 
 # Running makems
 

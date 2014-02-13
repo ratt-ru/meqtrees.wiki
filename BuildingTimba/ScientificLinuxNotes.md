@@ -7,7 +7,7 @@ Otherwise basically just follow the standard install procedures in the recommend
 
 Nov 30 2006: since my version of numarray had to be upgraded to get Oleg's [[PyNode|PyNode]] code operational on my system I decided to go all the way and upgraded everything to Oleg's CentOS equivalents. 
 
-* [[!format txt """
+* ```
 blitz-0.9.tar.gz
 numarray-1.5.2.tar.gz
 sip-4.5.tar.gz
@@ -15,15 +15,15 @@ QScintilla1-1.71-gpl-1.7.tar.gz
 PyQt-x11-gpl-3.17.tar.gz
 PyQwt-4.2.2.tar.gz (including patched qwt-4.2 inside that archive)
 fftw-3.1.2.tar.gz
-"""]]
+```
 As Oleg says, the build was exteremely straightforward. (Note: I didn't install the latest cftisio as that would meant re-compiling aips++ - something I didn't feel up to!) 
 
 Note: On Scientific Linux, at least, using a Timba svn version number greater than 4297 causes python2.3.4 to crash. Installing python2.3.5 or greater gets the system working again. Also, to build Timba versions > 4337, it appears that it is necessary to have 
 
 
-[[!format txt """
+```
 libtool 1.5.22
-"""]]
+```
 installed. 
 
 Note: After an upgrade to Scientific Linux 4.4 (compiler is gcc 3.4.6) and an installation of  python2.4 in /usr/local/bin, things work with the above list of packages. 

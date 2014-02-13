@@ -13,7 +13,7 @@
 
 1. Get the data from the archive, using getms: spacings 36m and 96m. 
    * "./getms.csh" and follow instructions 
-1. Split subbands, combine in time using WSRT glish scripts. [[!format txt """
+1. Split subbands, combine in time using WSRT glish scripts. ```
 for f in 10705866_S0_T[0-9].MS; do
  glish -l MSIVCsplit.g $f;
  rm -rf $f;
@@ -47,8 +47,8 @@ while [ $i -le 7 ] ; do
  let "i = $i +1";
 # glish -l applyTaper.g $outfile hanning
 done
-"""]]
-1. Flagging: routine flagging with clipping, median flagging and flagging bad antenna no 6. [[!format txt """
+```
+1. Flagging: routine flagging with clipping, median flagging and flagging bad antenna no 6. ```
 include 'autoflag.g'
 infile:=0;
 # clipping threshold
@@ -130,14 +130,14 @@ ii:=imager(newms);
 ii.done()
 print spaste("Done Preprocessing:::",infile);
 exit
-"""]]
+```
 1. We only work with the first subband (IVC0). So only keep it and delete the rest. 
 1. The original MS has 512 channels. Reduce this to something smaller by using ms.split: We end up with 10 smaller MSes with 8 channels each. Each channel in these MS are average of 6 original channels. (see above script) 
 
 ### Calibration
 
 1. We start off with only 3C193 in our sky model. Calibration is nothing fancy here, just G Jones (diagonal). 
-1. We calibrate the data, make images and use Duchamp for source extraction. Here's the parameter file for Duchamp: [[!format txt """
+1. We calibrate the data, make images and use Duchamp for source extraction. Here's the parameter file for Duchamp: ```
 imageFile /home/sarod/center_mean.fits
 logFile   logfile.txt
 outFile   results.txt
@@ -152,7 +152,7 @@ flagBaseline    0
 flagKarma 1
 karmaFile duchamp.ann
 flagnegative 0
-"""]]
+```
 [[duchamp_exmap.png]] This shows the extracted sources in red. 
 
 1. We use the source model built by Duchamp as the updated sky model for the calibration. 
@@ -166,23 +166,23 @@ The above figure shows the area centered around 3c196, with w-projection (left) 
 Here is the WRONG way to make an image: 
 
 
-[[!format txt """
+```
 ....
 ....
 myimager.setoptions(ftmachine='wproject', wprojplanes=256, padding=1.2 , cache=500000000)
 myimager.clean(algorithm="wfclark" , model=my_model , image=my_img , residual=my_res, threshold=[value=0.0, unit="Jy" ], niter=800, interactive=F, async=F, displayprogress=F)
 ....
 ...
-"""]]
+```
 Here is the way that works for WSRT: 
-[[!format txt """
+```
 ....
 ....
 myimager.setoptions(cache=500000000)
 myimager.clean(algorithm="clark" , model=my_model , image=my_img , residual=my_res, threshold=[value=0.0, unit="Jy" ], niter=800, interactive=F, async=F, displayprogress=F)
 ....
 ....
-"""]]
+```
 1. I have reduced band 0 for spacing 36 and 96 m. The image below shows the mean image and the mean residual image for both spacings. Note, only some sources have been subtracted well. I dont assume non zero spectral indices to any of the sources and no fancy peeling/uvsubtraction has been done here. 
 [[mean_and_res.gif]] 
 
@@ -208,9 +208,9 @@ But if you look really closely youll see a small rotation (counterclockwise) of 
 ### J2000 or JAPP
 
 The MS has UVW coordinates in JAPP. But it is assumed to be J2000. That is the reason for this rotation. The fix is simple: 
-[[!format txt """
+```
  j2convert msin=input.MS type=J2000 force=True
-"""]]
+```
  
 
 

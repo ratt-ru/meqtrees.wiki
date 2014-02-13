@@ -8,7 +8,7 @@ You need to have the ccmake program on your system. If this is not part of a pac
 Some fiddling of LD_LIBRARY_PATH and PYTHONPATH environment variables may be needed to get things up and running. 
 
 
-[[!format txt """
+```
 Hi Oleg
 I mentioned use of VTK for 3-D visualization in Wednesday's videocon.
 A concern of mine at that time was that I had not found a good
@@ -41,4 +41,4 @@ National Research Council   Tony.Willis@nrc-cnrc.gc.ca
 Box 248                     (250)493-2277
 Penticton, BC  V2A 6J9      fax: 493-7767
 Government of Canada        Gouvernement du Canada
-"""]]
+```

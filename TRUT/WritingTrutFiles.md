@@ -1,7 +1,7 @@
 
 A basic TRUT file looks something like this (see e.g. `Timba/doc/Courses/Workshop2007/ME1/TRUT`): 
 
-* [[!format txt """
+* ```
 # this is a comment
 tdlconf = trut.tdl.conf
 
@@ -10,7 +10,7 @@ TDL demo1-predict-ps.py  # another comment
 TDL demo2-predict-ps-image.py
 
 TDL demo3-predict-ps-gain.py
-"""]]
+```
 TRUT files consist of: 
 
 * **Options**, of the form "option = value" 

@@ -11,10 +11,10 @@ Unfortunately, automake by default assumes all dependencies libraries have a `li
 Hence, an evil but necessary kludge until Ger gets automake to submit to our wishes is: 
 
 
-[[!format txt """
+```
     $ cd ~/LOFAR/Timba/OCTOPython/build/gnu3_debug/src
     $ ln -s octopython.la liboctopython.la
-"""]]
+```
 This needs to be repeated for each build variant (`gnu3_opt`, etc.) that you plan to use. 
 
 If you skip this step, PyApps will complain about a missing liboctopython.la during the build.  

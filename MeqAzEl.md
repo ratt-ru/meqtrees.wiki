@@ -5,7 +5,7 @@ A MeqAzEl node can be set up by specifying the following field in its init-recor
 [[!table header="no" class="mointable" data="""
  **field**  |   **description** 
 observatory |  name of observatory
-"""]]
+```
 
 The name of the observatory can presently be any one of ALMA ARECIBO ATCA BIMA CLRO DRAO DWL GB GBT GMRT IRAM PDB  IRAM_PDB JCMT MOPRA MOST NRAO12M NRAO_GBT PKS VLA VLBA WSRT.  
 

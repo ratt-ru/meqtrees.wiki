@@ -2,7 +2,7 @@
 You can bypass the 32 bit Ubuntu 9.10 bug for PyQwt5 mentioned on the [[Downloading]] page by building PyQwt5 from source as follows: 
 
 
-[[!format txt """
+```
 You need to have the following packages installed from the Ubuntu package manager:
 pyqt4-dev-tools
 python-qt4
@@ -35,4 +35,4 @@ and then python calls like
 import PyQt4.Qwt5 as Qwt
 
 will work ...
-"""]]
+```

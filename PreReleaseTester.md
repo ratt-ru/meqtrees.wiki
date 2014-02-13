@@ -16,7 +16,7 @@ We're seeking pre-release testers. The following table lists the available platf
  Ubuntu 8.10  |       |  +   |        |  + 
  Ubuntu 9.04  |       |  +   |        |    
  Ubuntu 9.10  |       |  +-  |        |  + 
-"""]]
+```
 
 Issues: 
 

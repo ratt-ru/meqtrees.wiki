@@ -24,7 +24,7 @@ Only leaf nodes in the tree have actual plot data. As we traverse a 'Visu' tree 
 We now give a list of the attrib.plot key words  and their allowable values. For those keywords with choices, the default, if nothing is specified, is the first value in the list. e.g. the default for color is 'blue' while the default spectrum_color for a 'spectra' plot is 'hippo' - the color display used in the [[HippoDraw|HippoDraw]] package. 
 
 
-[[!format txt """
+```
 Key word                           allowable values
 ================                 =============================
 
@@ -92,7 +92,7 @@ spectrum_color                        one of
                                'hippo' 'grayscale' 'brentjens'
 
 
-"""]]
+```
 Notes on key words: 
 
 value_tag and error_tag: If a [[MeqDataCollect|MeqDataCollect]] leaf node ends up getting both a value_tag and a error_tag keyword it will assume that it is to produce a special variant of the realvsimag plot in which there are two data sources, one with 'values' and a second with the 'errors' associated with the values. If the leaf node has a 'tag' field which contains the 'value_tag' label, then the leaf node knows it is handling the data values. If a leaf node has a tag which contains the 'error_tag' label then it knows that it is handling the associated 'error' data. 

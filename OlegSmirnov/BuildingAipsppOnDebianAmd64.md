@@ -15,7 +15,7 @@ Following the AIPS++ System Manual, doing a sneeze was straightforward enough, b
 * 4a. OK, dowgrading binutils to `binutils/stable 2.15-6` seems to have fixed the above linking errors.  
 5. Now the remaining problem is in `casa/wcslib/wcsulex.l` and `wcsutrn.l`: 
 
-* [[!format txt """
+* ```
 /aips++/amd64/code/casa/wcslib/wcsulex.l: In function `yy_get_next_buffer':
 /aips++/amd64/code/casa/wcslib/wcsulex.l:1215: warning: implicit declaration of function `read'
 In file included from /aips++/amd64/code/casa/wcslib/wcsulex.l:1540:
@@ -25,7 +25,7 @@ In file included from /aips++/amd64/code/casa/wcslib/wcsulex.l:1540:
 """]]Oh great, this was fixed by installing `flex` again over `flex-old`. Too bad they're mutually exclusive. So, you must have one version of flex on hand to build glish, and another to build wcslib... joy of joys... 
 6. OK, most things actually link now. Remaining errors: 
 
-* [[!format txt """
+* ```
 /aips++/amd64/code/demo/implement/MeasurementEquations/pSimulator.cc: In function `int main()':
 /aips++/amd64/code/demo/implement/MeasurementEquations/pSimulator.cc:174: error: no matching function for call to `image::image(casa::String&, casa::String&, casa::Index&, casa::Bool&, casa::Bool&)'
 /aips++/amd64/code/demo/implement/MeasurementEquations/../../../appsglish/apps/app_image/DOimage.h:157: note: candidates are: image::image(const casa::ImageInterface<casa::Float>&)

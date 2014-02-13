@@ -51,52 +51,52 @@ To get a complete starting configuration for your main script, run it in the bro
 
 Let's go through our example control script (`Timba/PyApps/test/run_pipeline_test.py`) line-by-line. First there's a standard opening: 
 
-* <div>[[!format python """
-#!/usr/bin/pythonif __name__ == '__main__':  from Timba.Apps import meqserver  from Timba.TDL import Compile  from Timba.TDL import TDLOptions"""]]</div>
+* ```python
+#!/usr/bin/pythonif __name__ == '__main__':  from Timba.Apps import meqserver  from Timba.TDL import Compile  from Timba.TDL import TDLOptions```
 Then we start a meqserver. The extra arguments are passed to the meqserver as is. You may want to read them from you control script's command line: 
 
-* <div>[[!format python """
-  mqs = meqserver.default_mqs(wait_init=10,extra=["-mt","2"]);  try:"""]]</div>
+* ```python
+  mqs = meqserver.default_mqs(wait_init=10,extra=["-mt","2"]);  try:```
 Once we're connected to a server, some cleanup is required before we can exit the script. Since we want to perform this cleanup regardless of whether the script ran to completion or was interrupted by an exception midway through, we use a `try...finally` block, with the cleanup code placed after a `finally` statement at the end of the script. 
 
 Then we attach to a config file and compile the main script: 
 
-* <div>[[!format python """
-    TDLOptions.config.read("pipeline.tdl.conf");    script = "pipeline_test.py";    mod,ns,msg = Compile.compile_file(mqs,script);"""]]</div>
+* ```python
+    TDLOptions.config.read("pipeline.tdl.conf");    script = "pipeline_test.py";    mod,ns,msg = Compile.compile_file(mqs,script);```
 `compile_file()` returns a tuple of three values, of which we only really need the first -- a reference to the compiled module object. Why do we need the module object? Because we now want to run a TDL job, which is usually a function defined within the compiled module. The `wait=True` argument causes the function to not return to us until the job (inside meqserver) has been completed: 
 
-* <div>[[!format python """
-    mod._test_forest(mqs,None,wait=True);"""]]</div>
+* ```python
+    mod._test_forest(mqs,None,wait=True);```
 If you're using a Calico or Siamese script, you may not know what the job function is. For this we have a provision for finding jobs by name or ID. 
 
 But first, some variations with the config file. The default behaviour is to use the config section "`[script name]`" (sans directory and suffix), which in this case is "`[pipeline_test]`". It is easy to tell `compile_file()` to use a different config section: 
 
-* <div>[[!format python """
-    mod,ns,msg = Compile.compile_file(mqs,script,config="test_a");    TDLOptions.get_job_func('job1')(mqs,None,wait=True);"""]]</div>
+* ```python
+    mod,ns,msg = Compile.compile_file(mqs,script,config="test_a");    TDLOptions.get_job_func('job1')(mqs,None,wait=True);```
 Note how we use `get_job_func()` here to find the appropriate "job function" by its ID (if you look inside `pipeline_test.py`, you'll see how it defines job functions with IDs.) This is what you do when you don't know the function to call directly, as would be the case with somebody else's script (e.g. a Calico script.) How do you know the job ID? Run the job in the browser, and look inside `meqtree.log`, it'll tell you the name and ID of the job you just ran. You can also find jobs by their long name, as demonstrated here: 
 
-* <div>[[!format python """
-    mod,ns,msg = Compile.compile_file(mqs,script,config="test_b");    TDLOptions.get_job_func('Run job 2')(mqs,None,wait=True);"""]]</div>
+* ```python
+    mod,ns,msg = Compile.compile_file(mqs,script,config="test_b");    TDLOptions.get_job_func('Run job 2')(mqs,None,wait=True);```
 Finally, you can change config settings on-the-fly. This requires a little care, as `compile_file()` normally rereads the config file from disk. To get around this, we can manage configuration manually. First, we load initial values from a config section (`save=False` tells it to NOT save subsequent changes to .tdl.conf): 
 
-* <div>[[!format python """
-    TDLOptions.init_options("test_b",save=False);"""]]</div>
+* ```python
+    TDLOptions.init_options("test_b",save=False);```
 then we make some config adjustments: 
 
-* <div>[[!format python """
-    TDLOptions.set_option("a",5);    TDLOptions.set_option("t0",-1);    TDLOptions.set_option("t1",1);"""]]</div>
+* ```python
+    TDLOptions.set_option("a",5);    TDLOptions.set_option("t0",-1);    TDLOptions.set_option("t1",1);```
 and now we recompile the script. `config=None` tells it to NOT reload the config file, but to use whatever config we have set up above: 
 
-* <div>[[!format python """
-    mod,ns,msg = Compile.compile_file(mqs,script,config=None);    mod._test_forest(mqs,None,wait=True);"""]]</div>
+* ```python
+    mod,ns,msg = Compile.compile_file(mqs,script,config=None);    mod._test_forest(mqs,None,wait=True);```
 Runtime options can naturally be changed on-the-fly, no recompilation is necessary: 
 
-* <div>[[!format python """
-    TDLOptions.set_option("t0",-5);    TDLOptions.set_option("t1",5);    mod._test_forest(mqs,None,wait=True);"""]]</div>
+* ```python
+    TDLOptions.set_option("t0",-5);    TDLOptions.set_option("t1",5);    mod._test_forest(mqs,None,wait=True);```
 Finally, we need to stop and exit the meqserver. This is done as follows. Note that the `finally` keyword is part of our `try...finally` block explained above: 
 
-* <div>[[!format python """
-  finally:    # this halts the meqserver    meqserver.stop_default_mqs();    print "Bye!";"""]]</div>
+* ```python
+  finally:    # this halts the meqserver    meqserver.stop_default_mqs();    print "Bye!";```
 
 ## Further examples
 

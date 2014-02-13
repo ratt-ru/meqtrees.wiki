@@ -1,6 +1,6 @@
 
 
-[[!format txt """
+```
 > I'm attempting to update node state ...
 >
 > In my _define_forest I have
@@ -53,7 +53,7 @@
 > then indeed a new top-level field 'demo_value' is inserted into the node.
 >
 > So I'm close but no cigar!!
-"""]]
+```
 You're just changing the wrong field, cache.result is recalculated for you, so there's no use changing it. Try this instead: 
 
          * change_rec = record(value = 0.005) 
@@ -61,12 +61,12 @@ You're just changing the wrong field, cache.result is recalculated for you, so t
 ..assuming it's a Meq.Constant node, that is. If it's a Meq.Parm, you have to form up a polc and assign it to init_funklet instead, there's examples of this in Meow.Utils.reset_parameters. 
 
 
-[[!format txt """
+```
 > But I would have thought that since the Compounder realizes it
 > has an updated request, it should propagate a new request
 > to all children. I'll also copy this note to Sarod.
 >
-"""]]
+```
 Ahhh but of course, I'd forgotten about that. It doesn't quite work the way you think though -- the parent node may have been told by its child node that its value does not depend on, e.g., domain (as is the case for a MeqConstant), and after that it is entirely justified in ignoring further requests that differ only in domain/cells. 
 
 One could argue that a Meq.Constant should automatically clear its cache.result when it value has changed; however, that doesn't solve the problem of parents further upstream still retaining a cache. 
@@ -84,7 +84,7 @@ Oleg
 (Here's an example of a _test_forest routine where two nodes (L,M) have their state updated for each request and the root node is told to 'clearcache' before every request is executed ... and have a look at the ASTRON/JIVE daily image for 16-01-2007 for the  final result!) 
 
 
-[[!format txt """
+```
 def _test_forest(mqs,parent):
 # any large time range will do   
   t0 = 0.0;  
@@ -119,4 +119,4 @@ def _test_forest(mqs,parent):
       counter = counter + 1
 # execute request - Feb 2009: note wait is now set to False in this example     
       mqs.meq('Node.Execute',record(name='E',request=request),wait=False);
-"""]]
+```

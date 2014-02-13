@@ -7,10 +7,10 @@ The gcc-3.3 series is OK too, but I've noticed spurious compiler crashes with so
 We configure it as follows: 
 
 
-[[!format txt """
+```
 configure --prefix=/usr/local/gcc-3.4.3 --enable-threads=posix \
   --enable-version-specific-runtime-libs --enable-languages=c,c++,f77
-"""]]
+```
 Then build with: 
 
 ` make bootstrap && make install ` 

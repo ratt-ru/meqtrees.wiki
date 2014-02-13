@@ -87,11 +87,11 @@ Most module contracts listed below define a `compute_xxx()` function that implem
 
 A "Pointing Module" is a "Module" that implements a `compute_pointings` function with the following signature: 
 
-* [[!format txt """
+* ```
 def compute_pointings(node,stations=None,tags=None,inspectors=[],**kw):
   ...
   return node;
-"""]]
+```
 * `node`, `stations` and `tags` are specified in "Some Common Module Behaviours" above. 
 * The return value must be a "Station Pointings", or `None`. Typically, the `node` argument is used to create per-station pointings as `node(p)`, and then returned as-is. This is not strictly required, however: the "Pointing Module" may choose to create some kind of class implementing the "Station Pointings" contract, and return an object of that class. In any case the `node` argument should be used as the "base node" for all nodes created inside the module, since that allows the caller to control naming conventions. The `None` return value can be used to indicate things like "no pointing errors". 
 
@@ -99,11 +99,11 @@ def compute_pointings(node,stations=None,tags=None,inspectors=[],**kw):
 
 A "Station Jones Module" is a "Module" that implements a `compute_jones` function with the following signature: 
 
-* [[!format txt """
+* ```
 def compute_jones (Jones,stations=None,tags=None,inspectors=[],**kw):
   ...
   return Jones;
-"""]]
+```
 * `Jones`, `stations` and `tags` are specified in "Some Common Module Behaviours" above. 
 * The return value must be a "Station Jones", or `None`. Typically, the `Jones` argument is used to create per-station Jones terms as `Jones(p)`, and then returned as-is. This is not strictly required, however: the "Station Jones Module" may choose to create some kind of class implementing the "Station Jones" contract, and return an object of that class. In any case the `Jones` argument should be used as the "base node" for all nodes created inside the module, since that allows the caller to control naming conventions. The `None` return value can be used to indicate "no Jones" (i.e. each Jones matrix is an identity, therefore no corruptions need to be applied.) 
 
@@ -111,12 +111,12 @@ def compute_jones (Jones,stations=None,tags=None,inspectors=[],**kw):
 
 A "Sky Jones Module" is a "Module" that implements a `compute_jones` function with the following signature: 
 
-* [[!format txt """
+* ```
 def compute_jones (Jones,sources,stations=None,pointing_offsets=None,tags=None,
                    inspectors=[],solvable_sources=sets.Set(),**kw):
   ...
   return Jones;
-"""]]
+```
 * The return value must be a "Sky Jones". 
 * Everything else said about "Station Jones Modules" still applies here. 
 * `Jones`, `stations` and `tags` are specified in "Some Common Module Behaviours" above. 
@@ -192,6 +192,6 @@ These functions are meant to invert the processing applied by 'process_visibilit
 
 * The first version corrects visibilities given by `input_nodes(src,*ifr)` for all sources in the list, and assigns the result to `nodes(src,*ifr)` 
 * The second version corrects visibilities given by `input_nodes(*ifr)` for the direction of the given source. This is used to apply aky-based corrections when inverting measurement equations. Note that sematically, `correct_visibilities(nodes,input_nodes,sources)` should be equivalent to: 
-   * <div>[[!format python """
-for src in sources:  correct_visibilities_for_direction(nodes(src),input_nodes(src),src);"""]]</div>
+   * ```python
+for src in sources:  correct_visibilities_for_direction(nodes(src),input_nodes(src),src);```
 All other arguments are the same as for `process_visibilities()` above. 

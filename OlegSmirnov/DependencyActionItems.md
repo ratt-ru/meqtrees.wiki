@@ -29,4 +29,4 @@
  python-numarray  |  none  |  remove, see what breaks, fix it  |  Chris  |  1.1 
  python-matplotlib  |  none  |  terminate with prejudice  |  Oleg  |  yesterday 
  karma  |   |  remove from documentation (or at least make it clear that it's not part of system)  |  Oleg  |  1.1 
-"""]]
+```

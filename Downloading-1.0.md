@@ -9,7 +9,7 @@ ubuntu 8.04 |  [[oxford-apt-ubuntu-8-04-release.deb|oxford-apt-ubuntu-8-04-relea
 ubuntu 8.10 |  [[oxford-apt-ubuntu-8-10-release.deb|oxford-apt-ubuntu-8-10-release.deb]]  |  untested, provided as is. See [wiki:[[/Ubuntu810ReleaseNotes|Downloading-1.0/Ubuntu810ReleaseNotes]] release notes]. 
 ubuntu 9.04 |  coming soon  |  
 openSuse 11.1 |  coming soon  |  
-"""]]
+```
 
 
 # Ubuntu Package Instructions
