@@ -4,6 +4,6 @@ Frameworks are sets of TDL scripts that make "standard" subtrees for performing 
 
 ## Frameworks for processing visibility data
 
-The semi-official framework is .["/Meow"], written and maintained by Oleg Smirnov. 
+The semi-official framework is .[[Meow]], written and maintained by Oleg Smirnov. 
 
-The .["/Grunt"] framework is written and maintained by Jan Noordam.     
+The .[[Grunt]] framework is written and maintained by Jan Noordam.     

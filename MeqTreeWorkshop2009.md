@@ -20,7 +20,7 @@ SKADS Standard Set of Challenge (SSSC) : [[http://www-astro.physics.ox.ac.uk/~ia
   |   | Modelling the ionosphere  | Anna Scaife: [[pdf|MCCTnancay-Anna_20090930.pdf]] 
   |   | Theme splitting  | E-Jones, Ionosphere and fringe fitting 
  Thu  |  01/10  |  Calibration: 3C147  |  ["OlegSmirnov/3C147CalibrationTutorial"] (Exercice: G-Jones and B-Jones) 
-Fri  | 02/10  | Student talk: Visualization with Pyplot  |  Alessio: [[pdf|MCCTnancay-Alessio_20090930.pdf]] see ["/Visualization"] 
+Fri  | 02/10  | Student talk: Visualization with Pyplot  |  Alessio: [[pdf|MCCTnancay-Alessio_20090930.pdf]] see [[Visualization]] 
   |   | What we are trying to achieve  | Jan Noordam:  [[pdf|MCCTnancay-Jan_20091002.pdf]] 
   |   | A network of Vanguard groups  | Mario Santos: [[pdf|MCCTnancay-Mario20091002.pdf]] 
 **Week 2** ||||
@@ -40,9 +40,9 @@ Fri  | 09/10  | LOFAR Calibration  | Sarod: [[pdf|MCCTnancay-Sarod_20091009.pdf]
 
 ### Open Niches
 
-* [[PyNode|PyNode]] Visualization ["/Visualization"] 
+* [[PyNode|PyNode]] Visualization [[Visualization]] 
 * Simulating station beamshape (E-Jones) [[StationBeamShapes]] 
-* Simulating the Ionosphere ["/Ionosphere"] 
+* Simulating the Ionosphere [[Ionosphere]] 
 * Fringe Fitting: [[FringeFitting]] 
 
 ### Social Program
