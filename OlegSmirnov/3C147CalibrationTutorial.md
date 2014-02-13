@@ -16,7 +16,7 @@ NB: this tutorial was originally made with a pre-release version of 1.2, so mino
 
 The original tutorial was produced with MeqTrees release 1. With releases 1.1 and 1.1.1, some TDL options have changed, and it is no longer possible to follow the instructions of the tutorial literally. [[TonyWillis|TonyWillis]] and [[EmanuelaOrru|EmanuelaOrru]] have kindly recreated the steps necessary to do the same operations with MeqTrees 1.1.1, and contributed their purrlogs here.  
 
-Tony's contribution: This variant of the tutorial [[[http://www.astron.nl/meqwiki-data/users/agw/3C147_preflagged_purrlog|http://www.astron.nl/meqwiki-data/users/agw/3C147_preflagged_purrlog]]] uses the preflagged version of the 3C147 data set and shows GUIs for the MeqTrees 1.1.1 release. The original version of the tutorial has more detailed explanations of what's being done to the data but corresponding sections of this later tutorial should be looked at to check if data entry specifications have changed etc. 
+Tony's contribution: This variant of the tutorial [[http://www.astron.nl/meqwiki-data/users/agw/3C147_preflagged_purrlog]] uses the preflagged version of the 3C147 data set and shows GUIs for the MeqTrees 1.1.1 release. The original version of the tutorial has more detailed explanations of what's being done to the data but corresponding sections of this later tutorial should be looked at to check if data entry specifications have changed etc.
 
 Emanuela's contribution: A different approach of correction for differential errors could be found in the following purrlog: [[http://www.astron.nl/meqwiki-data/users/eorru/purrlog_manu|http://www.astron.nl/meqwiki-data/users/eorru/purrlog_manu]] 
 

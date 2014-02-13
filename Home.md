@@ -27,7 +27,7 @@ MeqTrees 1.2 (now including [[Tigger]]) was released on 17/09/2011. We currently
 
 11/01/2011: A new series of Measurement Equation papers has been accepted by A&A, see [[Measurement Equations|RadioAstronomyMeasurementEquations]] 
 
-23/11/2010: The MeqTrees "Reference Paper" has been [[[http://www.aanda.org/index.php?option=com_article&access=doi&doi=10.1051/0004-6361/201015013&Itemid=129|http://www.aanda.org/index.php?option=com_article&access=doi&doi=10.1051/0004-6361/201015013&Itemid=129]] published by A&A]. 
+23/11/2010: The MeqTrees "Reference Paper" has been [[published by A&A|http://www.aanda.org/index.php?option=com_article&access=doi&doi=10.1051/0004-6361/201015013&Itemid=129]].
 
 22/12/2009: MeqTrees can even provide a cure for insomnia! Check out these [[VideoTutorials|VideoTutorials]]! 
 

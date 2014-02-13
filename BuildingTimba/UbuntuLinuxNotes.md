@@ -164,7 +164,7 @@ To get Tigger to work you'll also need to install astLib: [[http://astlib.source
 
 # 10.04 and up
 
-10.04 appears to ship and excruciatingly slow version of libblitz (probably because it was compiled with thread-safety enabled, which causes all array accesses to be really slow. MeqTrees is supposed to provide thread-safety at a higher level, and so can use a single-threaded version of blitz.) You will need to [[[../RequiredSoftware/BlitzBuildNotes|BuildingTimba/RequiredSoftware/BlitzBuildNotes]] rebuild blitz from source], or else (as of ~[[MeqTrees|Home]] 1.2) install the `blitz-mpp` package from the OeRC repositories. The latter will be done for you if you install the binary MeqTrees packages. 
+10.04 appears to ship and excruciatingly slow version of libblitz (probably because it was compiled with thread-safety enabled, which causes all array accesses to be really slow. MeqTrees is supposed to provide thread-safety at a higher level, and so can use a single-threaded version of blitz.) You will need to [[rebuild blitz from source|BlitzBuildNotes]], or else (as of ~[[MeqTrees|Home]] 1.2) install the `blitz-mpp` package from the OeRC repositories. The latter will be done for you if you install the binary MeqTrees packages.
 
 
 # 8.10 and up

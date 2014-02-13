@@ -36,7 +36,7 @@ A simple cos^3 approximation to the WSRT beam: [[wsrt_beams.py|http://timba.svn.
 
 ### Random pointing offsets (Oleg)
 
-Random and/or evolving (sinusoidal in time) pointing offsets: [[oms_pointing_errors.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_pointing_errors.py]]. Uses [[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py]] [[ErrorGens|ErrorGens]].py]. Checked in under `Timba/WH/contrib/OMS/Siamese`. 
+Random and/or evolving (sinusoidal in time) pointing offsets: [[oms_pointing_errors.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_pointing_errors.py]]. Uses [[ErrorGens.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py]]. Checked in under `Timba/WH/contrib/OMS/Siamese`.
 
 
 
@@ -62,7 +62,7 @@ Checked in under `Timba/WH/contrib/OMS/Siamese`.
 
 ### Complex gains/phases (Oleg)
 
-[[oms_gain_models.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_gain_models.py]]. Implements random and/or evolving (sinusoidal in time) complex gain errors. Uses [[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py]] [[ErrorGens|ErrorGens]].py]. Checked in under `Timba/WH/contrib/OMS/Siamese`. 
+[[oms_gain_models.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_gain_models.py]]. Implements random and/or evolving (sinusoidal in time) complex gain errors. Uses [[ErrorGens.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py]]. Checked in under `Timba/WH/contrib/OMS/Siamese`.
 
 
 

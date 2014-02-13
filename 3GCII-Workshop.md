@@ -26,16 +26,16 @@ The meeting is being broadcast via [[EVO|http://evo.caltech.edu]]. If you do not
 
 ### Monday Sep 19 (Setup Day)
 
-[[[Noordam_SettingTheScene.pdf]] Jan Noordam: Setting The Scene] 
+[[Jan Noordam: Setting The Scene|Noordam_SettingTheScene.pdf]]
 
-[[[Smirnov_MeasuringTheBeam.pdf]] Oleg Smirnov: Measuring The Beam] 
+[[Oleg Smirnov: Measuring The Beam|Smirnov_MeasuringTheBeam.pdf]]
 
 [[Bradley Frank: CASA Tutorial|http://www.ast.uct.ac.za/~bradley/home/Work/Entries/2011/9/13_MY_CASA_TUTORIAL.html]] [[(in PDF format)|http://www.ast.uct.ac.za/~bradley/data/casatutorial/frank_casatutorial_UCT.pdf]] 
 
 
 ### Tuesday Sep 20 (Software Tutorials Day)
 
-[[[Smirnov_MeqTrees.pdf]] Oleg Smirnov: [[MeqTrees|Home]] Tutorial] 
+[[Oleg Smirnov: MeqTrees Tutorial|Smirnov_MeqTrees.pdf]]
 
 
 ### Wednesday Sep 21 (Aperture Array Day)
@@ -51,7 +51,7 @@ The meeting is being broadcast via [[EVO|http://evo.caltech.edu]]. If you do not
 
 ### Thursday Sep 22 (Modeling Day 1)
 
-[[Walter Brisken: Modeling Antenna Beams|Brisken_20110922_Portugal_Beams.pdf]], including [[[Brisken_SanjayImaging.odp]] Sanjay Bhatnagar's slides on DDEs (ODP format, with animations)] [[[Brisken_SanjayImaging.pdf]] (PDF format, no animation)], and [[Bruce Veidt's GRASP9 slides|Brisken_veidt_3GC_grasp.pdf]]. 
+[[Walter Brisken: Modeling Antenna Beams|Brisken_20110922_Portugal_Beams.pdf]], including [[Sanjay Bhatnagar's slides on DDEs (ODP format, with animations)|Brisken_SanjayImaging.odp]] [[(PDF format, no animation)|Brisken_SanjayImaging.pdf]], and [[Bruce Veidt's GRASP9 slides|Brisken_veidt_3GC_grasp.pdf]].
 
 [[Walter Brisken: Delay Model Expansion|Brisken_20110922_Portugal_Delay.pdf]] 
 
@@ -115,9 +115,9 @@ Link to memos mentioned by Tony in the discussion: [[http://astro.berkeley.edu/~
 
 ### Friday, Sep 30 (Wrapping Up Day)
 
-[[[BatchMode.pdf|BatchMode.pdf]] Oleg Smirnov: [[MeqTrees|Home]] Batch Mode: A Short Tutorial] 
+[[Oleg Smirnov: MeqTrees Batch Mode: A Short Tutorial|BatchMode.pdf]]
 
-[[Stephen Bourke: Summary of beam measurement issues|Bourke_Summary_Measuring.pdf]] [[[Bourke_MeasSummaryNotes.txt]] Additional Information / Notes] 
+[[Stephen Bourke: Summary of beam measurement issues|Bourke_Summary_Measuring.pdf]] [[Additional Information / Notes|Bourke_MeasSummaryNotes.txt]]
 
 [[Cyril Tasse: Summary of DDE application issues|Tasse_Summary_Application.pdf]] 
 

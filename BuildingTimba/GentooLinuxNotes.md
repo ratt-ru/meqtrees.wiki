@@ -5,7 +5,7 @@
 Note: A lot of the problems encountered with Gentoo Linux are also found in the Mac installation. It took me a considerable amount of time to find a combination of package versions that work together in order to build and run Timba. In the following I give some hints on how to overcome troubles related to the installation of [[MeqTrees|Home]]. I have not tried getting VTK to work with [[MeqTrees|Home]], yet. 
 
 * Package versions needed:  autoconf-2.61-r2 (this one is working, see [[../MacPort|BuildingTimba/MacPort]]),  qscintilla 1.7.1 or , [[PyQt|PyQt]]-3.17.6 
-* [[PyQwt|PyQwt]] is the biggest troublemaker, uninstall all qwt/pyqwt packages and get [[PyQwt|PyQwt]] 5.1.0 from here: [[[http://pyqwt.sourceforge.net/|http://pyqwt.sourceforge.net/]] [[http://pyqwt.sourceforge.net|http://pyqwt.sourceforge.net]]] 
+* [[PyQwt|PyQwt]] is the biggest troublemaker, uninstall all qwt/pyqwt packages and get [[PyQwt|PyQwt]] 5.1.0 from here: [[http://pyqwt.sourceforge.net/]]
 * Unpack [[PyQwt|PyQwt]]-5.1.0.tar.gz 
 * cd [[PyQwt|PyQwt]]-5.1.0/configure 
 * The SIP directive “template %[[MappedType|MappedType]] QMemArray” must be commented out in the file sip/qwt4qt3/common/QwtMemArray.sip. 
