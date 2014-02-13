@@ -8,7 +8,7 @@
 
 ## Tigger as a FITS viewer
 
-Tigger is heavily influenced by the wonderfully feature-rich [[[http://www.atnf.csiro.au/computing/software/karma/|http://www.atnf.csiro.au/computing/software/karma/]] Karma/kvis] viewer of Richard Gooch, but also borrows ideas from [[[http://hea-www.harvard.edu/RD/ds9/|http://hea-www.harvard.edu/RD/ds9/]] SAO DS9] package, trying to combine these with a modern and (hopefully) less frustrating GUI. 
+Tigger is heavily influenced by the wonderfully feature-rich [[Karma/kvis|http://www.atnf.csiro.au/computing/software/karma/]] viewer of Richard Gooch, but also borrows ideas from [[SAO DS9|http://hea-www.harvard.edu/RD/ds9/]] package, trying to combine these with a modern and (hopefully) less frustrating GUI. 
 
 The screenshot below shows off the colourmap control dialog, with (kvis-influenced) histogram-based controls for changing the colour levels, etc. The image display shows the use of a mouse-based "image ruler", and a live mouse position tracker at the bottom of the window. 
 
