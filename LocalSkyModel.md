@@ -7,7 +7,7 @@ For now we will work with a LSM containing <ins>apparent</ins> fluxes. This post
 
 A prototype Local Sky Model is under construction. It is connected to an existing [[ParmTable|ParmTable]] (a mep-table). It is not yet available from cvs, but if you want to play with it ask RJN. 
 
-Two documents describing the LSM have been produced: a functional description document ([[LSM_functional_description.pdf]]) and an implementation document. The implementation document can be downloaded here: [[LSM_implementation.pdf]] 
+Two documents describing the LSM have been produced: a functional description document ([[LSM_functional_description.pdf|LSM_functional_description.pdf]]) and an implementation document. The implementation document can be downloaded here: [[LSM_implementation.pdf|LSM_implementation.pdf]] 
 
 The [[ParmTable|ParmTable]] consists of data for some Calibrator sources. 
 

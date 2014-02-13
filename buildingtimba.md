@@ -7,7 +7,7 @@
 
 A (currently experimental) port to Mac OS X has been accomplished by Mike Sipior. See [[MacPort]] for details. We're working on making a binary Mac distribution for the 1.1 release. 
 
-1. Read [[RequiredSoftware]] for notes on how to set up your system to build [[MeqTrees|Home]]. See also some distribution-specific notes: [[DebianNotes]], [[CentOsNotes]], [[ScientificLinuxNotes]], [[UbuntuLinuxNotes]], [[GentooLinuxNotes]], [[SuseNotes.pdf]] (Some of these may be out of date, since we've switched to Qt4 and a cmake-based build system.) 
+1. Read [[RequiredSoftware]] for notes on how to set up your system to build [[MeqTrees|Home]]. See also some distribution-specific notes: [[DebianNotes]], [[CentOsNotes]], [[ScientificLinuxNotes]], [[UbuntuLinuxNotes]], [[GentooLinuxNotes]], [[SuseNotes.pdf|SuseNotes.pdf]] (Some of these may be out of date, since we've switched to Qt4 and a cmake-based build system.) 
 1. Read [[CheckingOut]] for instruction on getting the source from our subversion server. 
 1. Read [[ActualBuild]] for instructions on building with the new CMake-based build system (rev 6972, 12/06/2009 or later). See [[ActualBuildOldBuildSystem]] for instructions on setting up a local build using the old build system.  
 Other information: 

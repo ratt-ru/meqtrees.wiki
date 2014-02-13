@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The matrix-based Measurement Equation (ME) of a Generic Radio telescope (see Hamaker, Bregman and Sault 1996 [[HBS_one.pdf]]) grew out of design studies for the  aips++ data reduction package. A complete list of fundamental references is given on the [[RadioAstronomyMeasurementEquations|RadioAstronomyMeasurementEquations]] page. A slide presentation giving a summary of the Measurement Equation and its relationship to the MeqTrees software package is given here ([[meqs_overview.pdf]]). For those of you who suffer from insomnia, there is a multimedia audio/visual version of this presentation which is broken up into several parts. This part [[MeasurementEquation.mpeg|MeasurementEquation.mpeg]] describes the Measurement Equation and gives some historical context (see also the next section).  
+The matrix-based Measurement Equation (ME) of a Generic Radio telescope (see Hamaker, Bregman and Sault 1996 [[HBS_one.pdf|HBS_one.pdf]]) grew out of design studies for the  aips++ data reduction package. A complete list of fundamental references is given on the [[RadioAstronomyMeasurementEquations|RadioAstronomyMeasurementEquations]] page. A slide presentation giving a summary of the Measurement Equation and its relationship to the MeqTrees software package is given here ([[meqs_overview.pdf|meqs_overview.pdf]]). For those of you who suffer from insomnia, there is a multimedia audio/visual version of this presentation which is broken up into several parts. This part [[MeasurementEquation.mpeg|MeasurementEquation.mpeg]] describes the Measurement Equation and gives some historical context (see also the next section).  
 
 
 ## Radio Telescope Calibration History According to JEN
@@ -28,7 +28,7 @@ Although standard self-calibration was very successful, as radio receiver sensit
 
 ## The MeqTrees Software System
 
-The ME formalism should be capable of describing the response of existing and future radio telescopes to incoming electromagnetic radiation. MeqTrees (or Measurement Equation Trees) is a very flexible toolkit which enables the user to implement the Measurement Equation in software. One can use MeqTrees to implement calibration schemes for existing telescopes or to simulate the behaviour of future radio telescopes. The second half of [[meqs_overview.pdf]] gives an overview of the concepts underlying MeqTrees. This multimedia presentation (attachment:[[MeqTrees|Home]]_intro.mpeg) goes into more detail. 
+The ME formalism should be capable of describing the response of existing and future radio telescopes to incoming electromagnetic radiation. MeqTrees (or Measurement Equation Trees) is a very flexible toolkit which enables the user to implement the Measurement Equation in software. One can use MeqTrees to implement calibration schemes for existing telescopes or to simulate the behaviour of future radio telescopes. The second half of [[meqs_overview.pdf|meqs_overview.pdf]] gives an overview of the concepts underlying MeqTrees. This multimedia presentation (attachment:[[MeqTrees|Home]]_intro.mpeg) goes into more detail. 
 
 Why another radio telescope data processing package? Firstly current packages may not adequately describe the ME for new telescopes such as LOFAR or the SKA. For example, some new telescopes such as LOFAR have time-variable primary beams, whereas existing synthesis instruments are mostly composed of parabolic antennas that track the sky with a constant beam. Secondly, current packages may be difficult to understand, modify or extend. 
 
