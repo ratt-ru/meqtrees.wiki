@@ -20,6 +20,7 @@ Paper IV in this series shows where MeqTrees may be going in the future:
 
 Here are the three original papers by Hamaker, Bregman and Sault. These used the 4x4 formalism: 
 
+[[Gollum|HBS_one.pdf]]
 [[HBS_one.pdf|HBS_one.pdf]]  [[HBS_two.pdf|HBS_two.pdf]] [[HBS_three.pdf|HBS_three.pdf]] 
 
 In paper IV ([[Hamaker_four.pdf|Hamaker_four.pdf]]), Johan Hamaker reinterpreted everything using 2x2 matrices. This is the approach used in MeqTrees, and in Oleg's papers above. 
