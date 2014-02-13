@@ -5,7 +5,7 @@ This is the top of the [[MeqTrees|Home]] Leadership pages, which endeavour to im
 
 After the March 2009 Release 1.0, the [[MeqTrees|Home]] Project has entered a new phase, which requires a little more structure than before. For reasons explained [[here|Reasons]], the new structure is determined by our need to attract a small vanguard of above-average user-developers ("stemcells"). In this context, we distinguish two main divisions: 
 
-   1. The [[Distribution testing and distribution group]], a.k.a. "professionals". Their role is to distribute a reliable [[MeqTrees|Home]] kernel for the various supported operating systems.   
+   1. The [[testing and distribution group|Distribution]], a.k.a. "professionals". Their role is to distribute a reliable [[MeqTrees|Home]] kernel for the various supported operating systems.   
    1. The [[user-developers|Cats]], a.k.a. "cats". Their main role is to develop [[MeqTrees|Home]] processing scripts (TDL Python), and share them with others. Some of them will also develop new [[MeqNodes|MeqNodes]] (C++), or even entire subsystems. 
 This structure may change again, for instance when we are in a position to offer [[MeqTrees|Home]] as a "regular" data reduction package to the average astronomer, or to workers in other application areas. This will only be possible after the package has been forged into a practical shape through the vigorous use by the vanguard, and after a list of [[critical issues|Issues]] has been addressed with the help of this same vanguard. 
 
