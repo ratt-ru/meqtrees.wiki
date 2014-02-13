@@ -1,5 +1,4 @@
 
-
 ## Introduction
 
 MeqTrees is a software package for implementing [[Measurement Equations|RadioAstronomyMeasurementEquations]]. This makes it uniquely suited for simulation and calibration of radioastronomical data, especially that involving new radiotelescopes and observational regimes. For more information, read our [[reference papers|ReferencePapers]]. Check out the [[Projects Page|MeqTreeProjects]] for some past and ongoing success stories. You can also take a look at the [[old front page of this wiki|OldFrontPage]], which is quite confusing but informative. 
@@ -32,7 +31,7 @@ MeqTrees 1.2 (now including [[Tigger]]) was released on 17/09/2011. We currently
 
 22/12/2009: MeqTrees can even provide a cure for insomnia! Check out these [[VideoTutorials|VideoTutorials]]! 
 
-02/10/2009: MeqTrees Workshop 2009 wiki : ["[[MeqTreeWorkshop2009|MeqTreeWorkshop2009]]"] 
+02/10/2009: MeqTrees Workshop 2009 wiki : [[MeqTreeWorkshop2009]]
 
 01/09/2009: The SKADS Set Of Standard Challenges site is up. See [[http://www-astro.physics.ox.ac.uk/~ianh/SSSC/|http://www-astro.physics.ox.ac.uk/~ianh/SSSC/]] 
 
