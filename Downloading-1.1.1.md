@@ -96,4 +96,4 @@ Brave souls may choose to build MeqTrees from source. You will need to check out
 
 # Old Pages
 
-The old (release 1.0) Downloading page has been renamed to ["Downloading-1.0"]. 
+The old (release 1.0) Downloading page has been renamed to [[Downloading-1.0]]. 
