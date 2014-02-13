@@ -106,7 +106,7 @@ Link to memos mentioned by Tony in the discussion: [[http://astro.berkeley.edu/~
 
 ### Thursday, Sep 29 (Discussion & Follow-up Day)
 
-[[Ger de Bruyn: Life, The Universe & Everything|deBruyn_3GCII.pdf]]. This talk was recorded with EVO, if you want to see it, download the tarball, unpack it and play with the EVO Recording Player ([[http://evo.caltech.edu|http://evo.caltech.edu]]): attachment:deBruyn-talk.tgz. 
+[[Ger de Bruyn: Life, The Universe & Everything|deBruyn_3GCII.pdf]]. This talk was recorded with EVO, if you want to see it, download the tarball, unpack it and play with the EVO Recording Player ([[http://evo.caltech.edu|http://evo.caltech.edu]]): [[deBruyn-talk.tgz.]] 
 
 ["3GCII Software Discussion"] led by Peter Williams. 
 

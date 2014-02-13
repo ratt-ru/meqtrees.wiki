@@ -153,15 +153,15 @@ flagKarma 1
 karmaFile duchamp.ann
 flagnegative 0
 """]]
-attachment:duchamp_exmap.png This shows the extracted sources in red. 
+[[duchamp_exmap.png]] This shows the extracted sources in red. 
 
 1. We use the source model built by Duchamp as the updated sky model for the calibration. 
 1. I repeated the above steps 2,3 about 4 times to get a good sky model. 
-attachment:result1.png 
+[[result1.png]] 
 
 The above figure shows the area centered around 3c196, with w-projection (left) and without w-projection (right). They are the same right? wrong!!! It turns out, that enabling w-projection gives an error in source locations, especially away from the centre. The figure below is an animation illustrating the difference of using and not using w-projection. 
 
-attachment:with_no_wproj.gif 
+[[with_no_wproj.gif]] 
 
 Here is the WRONG way to make an image: 
 
@@ -184,23 +184,23 @@ myimager.clean(algorithm="clark" , model=my_model , image=my_img , residual=my_r
 ....
 """]]
 1. I have reduced band 0 for spacing 36 and 96 m. The image below shows the mean image and the mean residual image for both spacings. Note, only some sources have been subtracted well. I dont assume non zero spectral indices to any of the sources and no fancy peeling/uvsubtraction has been done here. 
-attachment:mean_and_res.gif 
+[[mean_and_res.gif]] 
 
 1. Anyway, our goal is to image the A-Team. so here they are, imaged from the residual. 
-attachment:3c196_CasA.png 
+[[3c196_CasA.png]] 
 
-attachment:3c196_CygA.png 
+[[3c196_CygA.png]] 
 
-attachment:3c196_TauA.png 
+[[3c196_TauA.png]] 
 
-attachment:3c196_VirA.png 
+[[3c196_VirA.png]] 
 
 
 ### Comparison with NVSS
 
 The image below is the NVSS source positions overlaid on the original image. To first approximation, they match very well! 
 
-attachment:3c196_NVSS.png 
+[[3c196_NVSS.png]] 
 
 But if you look really closely youll see a small rotation (counterclockwise) of the observed position due to precession. 
 
@@ -218,13 +218,13 @@ The MS has UVW coordinates in JAPP. But it is assumed to be J2000. That is the r
 
 Here's what happen if you try to solve for too many channels at one go: 
 
-attachment:3c196_tiling.png 
+[[3c196_tiling.png]] 
 
 
 ### 12hrx6spacings
 
 Here's the result (comparison) of traditional clean and uvsubtraction+restoration: 
 
-attachment:3c196_all.gif 
+[[3c196_all.gif]] 
 
-attachment:3c196_allbw.gif 
+[[3c196_allbw.gif]] 

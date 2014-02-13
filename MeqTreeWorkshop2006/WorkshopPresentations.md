@@ -4,7 +4,7 @@
 
 attachment:[[MeqTreeWorkshop2006/WorkshopPresentations/GettingStarted|MeqTreeWorkshop2006/WorkshopPresentations/GettingStarted]].pdf 
 
-attachment:MeqTreeWorkshop2006/WorkshopPresentations/WorkingWithMSs.pdf  
+[[MeqTreeWorkshop2006/WorkshopPresentations/WorkingWithMSs.pdf]]  
 
 [[[http://lofar9.astron.nl/websvn/listing.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2006%2FDay1%2F&rev=0&sc=0|http://lofar9.astron.nl/websvn/listing.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2006%2FDay1%2F&rev=0&sc=0]] Demo scripts, day 1] 
 

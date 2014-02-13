@@ -29,8 +29,8 @@ Fri  | 02/10  | Student talk: Visualization with Pyplot  |  Alessio: [[pdf|MCCTn
   |   | LOFAR beamshapes and their use in calibration and imaging  | Sarod Yatawatta [[Paper|droopydipoles.pdf]] 
   Wed  |  07/10  | Image simulations and the UVBrick  | Filipe Abdalla: [[ppt|MCCTnancay-Filipe_20091007.ppt]] [[pdf|MCCTnancay-Filipe_20091007.pdf]] 
   |   | Student talk: [[MakeAnt|MakeAnt]] & fringe fitting (correct if wrong)  | Stephen Bourke: Purr log? 
-Thu  | 08/10  | Student talk: VLA Beam squint simulation  | Shannon & Fred: [attachment:MCCTnancay-[[ShannonFred|ShannonFred]]_20091008.ppt ppt] [attachment:MCCTnancay-[[ShannonFred|ShannonFred]]_20091008.pdf pdf] 
-  |   | Student talk: Fitting for LBA beams  | Julien & Laurent: [attachment:MCCTnancay-[[JulienLaurent|JulienLaurent]]_20091008.pdf pdf] 
+Thu  | 08/10  | Student talk: VLA Beam squint simulation  | Shannon & Fred: [[[MCCTnancay-]][[ShannonFred|ShannonFred]]_20091008.ppt ppt] [[[MCCTnancay-]][[ShannonFred|ShannonFred]]_20091008.pdf pdf] 
+  |   | Student talk: Fitting for LBA beams  | Julien & Laurent: [[[MCCTnancay-]][[JulienLaurent|JulienLaurent]]_20091008.pdf pdf] 
 Fri  | 09/10  | LOFAR Calibration  | Sarod: [[pdf|MCCTnancay-Sarod_20091009.pdf]] 
   |   | Student talk: [[PyPlot|PyPlot]] Mark 1.1  | Alessio:  [[pdf|MCCTnancay-Alessio_20091009.pdf]] 
   |   | Student talk: MWA Beam simulation  | Stewart : [[Purr log (tar.gz)|MCCTnancay-StewartMWAPL.tar.gz]] SSSC's link 
@@ -60,7 +60,7 @@ Fri  | 09/10  | LOFAR Calibration  | Sarod: [[pdf|MCCTnancay-Sarod_20091009.pdf]
 
 ### List of Participants
 
-* attachment:Groupphoto.jpg 
+* [[Groupphoto.jpg]] 
 From left to right (Nançay): Jan Noordam (ASTRON), Oleg Smirnov (ASTRON), Shannon Jaeger (Univ. Calgary), Steve Torchinsky (OBSPM), Filipe Abdalla (UCL), Stewart Gleadow (Univ. Melbourne), Roger Deane (Oxford - Astro), Alessio Magro (University of Malta), Richard Vella (University of Malta),  Fred Dulwich (Oxford - OerC), Stephen Bourke (fill), Julien Girard (OBSPM - LESIA) , Mario Santos (IST - CENTRA), Laurent Chemin (OBSPM - GEPI), Anna Scaife (Cambridge - MRAO), Wim Van Driel (OBSPM - GEPI). 
 
 

@@ -6,7 +6,7 @@ This page aims to list some past and ongoing MeqTree success stories, and also p
 
 The equatorial [[[https://science.nrao.edu/facilities/evla|https://science.nrao.edu/facilities/evla]] JVLA] observations shown below were blighted by the fact that the 0.6 Jy phase calibrator was situated close to the first null of the primary beam to the south of the target field. The traditional approach of interpolating the gain solutions derived from the phase calibrator onto the target field did not yield a useful map as the visibility corruptions in the target field observations were dominated by the direction-dependent beam gains rather than the usual instrumental drifts. Panel (a) below shows a map formed from one of the scheduling blocks _after deconvolution_ was attempted. Application of the [[[http://adsabs.harvard.edu/abs/2011A%26A...527A.107S|http://adsabs.harvard.edu/abs/2011A%26A...527A.107S]] differential gains] algorithm in [[MeqTrees|MeqTrees]] allowed this source to be modelled and subtracted resulting in map (b). Automating this procedure and applying it to all of the data results in the thermal noise limited map shown in panel (c). Full details can be found [[[http://arxiv.org/abs/1209.4660|http://arxiv.org/abs/1209.4660]] in this paper], including a [[MeqTrees|MeqTrees]] simulation which reproduces the effect. 
 
-attachment:WHDF_EVLA_X_band.jpg 
+[[WHDF_EVLA_X_band.jpg]] 
 
 
 # SKADS Simulations
@@ -32,7 +32,7 @@ Detailed logs of the project may be found here: [[OlegSmirnov/CalibrationEfforts
 
 Tony Willis has been using MeqTrees for studies of focal plane array beamforming techinques. Here is his [[presentation|agw_calim09.pdf]] given at the recent CALIM 09 workshop in Socorro NM in April 09. These figures, taken from slides 16 and 17 of the presentation, show the difference in off-boresight phased array beams as a function of beamformer weighting procedures.  
 
-attachment:Conjugate.png attachment:Gaussian.png 
+[[Conjugate.png]] [[Gaussian.png]] 
 
 
 # Generic EJones Project

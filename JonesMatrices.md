@@ -24,7 +24,7 @@ A simple cos^3 approximation to the WSRT beam: [[[http://timba.svn.sourceforge.n
 
 ### Simple Aperture Array beam (Sundaram)
 
-attachment:embrace_beams.py. An idealised Aperture Array beam, implemented as a sinc function, but also taking into account foreshortening of the array due to observing sources away from the zenith. Should be used in conjunction with a pointing model to simulate the quantised pointing steps of the AA. 
+[[embrace_beams.py.]] An idealised Aperture Array beam, implemented as a sinc function, but also taking into account foreshortening of the array due to observing sources away from the zenith. Should be used in conjunction with a pointing model to simulate the quantised pointing steps of the AA. 
 
 ---
 
@@ -79,4 +79,4 @@ Apply this Jones to your sources to introduce a conjugate w-term, which will mak
 
 ### Read a simple text file (Rense)
 
-If you have data in a text file that you want to use as input for your tree, you can use [[PyNode|PyNode]] to write your own import node. The file attachment:readspec.py contains such a [[PyNode|PyNode]]. It reads a file that contains one _x_ column and a number of _y_ columns 
+If you have data in a text file that you want to use as input for your tree, you can use [[PyNode|PyNode]] to write your own import node. The file [[readspec.py]] contains such a [[PyNode|PyNode]]. It reads a file that contains one _x_ column and a number of _y_ columns 

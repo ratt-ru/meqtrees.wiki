@@ -2,4 +2,4 @@
 
 # Major Loop
 
-attachment:MajorLoop.gif 
+[[MajorLoop.gif]] 

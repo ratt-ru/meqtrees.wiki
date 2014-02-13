@@ -54,7 +54,7 @@ The **owlcat** package is a set of simple command-line scripts for manipulating 
 
 ### Ubuntu 10.04 32-bit issues
 
-At time of release (Sep 2011), the PyQwt5 package in this particular flavour of Ubuntu was broken (see [[https://bugs.launchpad.net/ubuntu/+source/pyqwt5/+bug/672509|https://bugs.launchpad.net/ubuntu/+source/pyqwt5/+bug/672509]], and vote the bug up, maybe they'll fix it!) The 64-bit version is fine! To check if your PyQwt5 is broken, run this simple script: attachment:qwt5check.py. MeqTrees itself will run, but some visualizations will cause the browser to crash, and Tigger won't run at all. Our recommendation is to avoid this platform until and unless the bug is fixed. 
+At time of release (Sep 2011), the PyQwt5 package in this particular flavour of Ubuntu was broken (see [[https://bugs.launchpad.net/ubuntu/+source/pyqwt5/+bug/672509|https://bugs.launchpad.net/ubuntu/+source/pyqwt5/+bug/672509]], and vote the bug up, maybe they'll fix it!) The 64-bit version is fine! To check if your PyQwt5 is broken, run this simple script: [[qwt5check.py.]] MeqTrees itself will run, but some visualizations will cause the browser to crash, and Tigger won't run at all. Our recommendation is to avoid this platform until and unless the bug is fixed. 
 
 Alternatively, you can build your own PyQwt5 from source, see ["Downloading/BuildingPyQwt5"] for details.  
 

@@ -2,7 +2,7 @@
 
 ## MeqCompounder
 
-The compounder implements an implicit function. The first child should give the grid points and the second child should give the higher dimensional function. Here is a diagram on what it does attachment:compounder.pdf 
+The compounder implements an implicit function. The first child should give the grid points and the second child should give the higher dimensional function. Here is a diagram on what it does [[compounder.pdf]] 
 
 Here is how you can use it: 
 [[!format txt """

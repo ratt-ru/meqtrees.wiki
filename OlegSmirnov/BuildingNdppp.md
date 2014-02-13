@@ -61,7 +61,7 @@ You may link or copy it to a more convenient location.
 
 ## Running NDPPP
 
-You need a .parset file, here's an example: attachment:ndppp-timebin.parset. 
+You need a .parset file, here's an example: [[ndppp-timebin.parset.]] 
 
 * [[!format txt """
 msin = in.MS

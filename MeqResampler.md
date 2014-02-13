@@ -14,4 +14,4 @@ The Interpolator can handle any number of dimensions. It can also handle cases w
 
 The Integrator is specially used in resampling visibility data. So it is especially adopted to work in 2D (time,frequency). It can also handle flagged data in this mode.  
 
-For more information (internals) please see attachment:resampling.pdf 
+For more information (internals) please see [[resampling.pdf]] 

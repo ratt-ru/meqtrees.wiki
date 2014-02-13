@@ -45,7 +45,7 @@ Using `demo-lofreq-100MHz-10kHz-channels.MS`: 32 channels of 10KHz each, startin
 
 * I then went over to the `sine_tid_model_1d` simulation, and a 3rd-degree poly MIM, with 1st-degree time polcs. With TID size 200km, TID speed 100km/h, relative TID amplitude starting at 0 and going to 0.002 after 1 hour, I get successful convergence in every 2 timeslots (10 minutes) 
 
-* Going to a TID size of 100km, I lose convergence from tile 32. Around tile 30, convergence with the old solver gets very slow (see attachment:OlegSmirnov/MimExperiments/tile_30_oddity.ps), with a very interesting chi-sq picture. At tile 31-32, it fails completely. 
+* Going to a TID size of 100km, I lose convergence from tile 32. Around tile 30, convergence with the old solver gets very slow (see [[OlegSmirnov/MimExperiments/tile_30_oddity.ps]]), with a very interesting chi-sq picture. At tile 31-32, it fails completely. 
 
 * Of course, we could be hampered by our 5-minute sampling here -- the ionosphere just changes too much. Should try going down to 1 minute perhaps? 
 

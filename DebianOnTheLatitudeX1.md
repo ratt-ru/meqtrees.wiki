@@ -16,7 +16,7 @@
 * [[!format txt """
 # apt-get install joe nedit hdparm autofs
 """]]
-Use this `/etc/hdparm.conf`: attachment:hdparm.conf 
+Use this `/etc/hdparm.conf`: [[hdparm.conf]] 
 
 Put this in /etc/fstab: 
 
@@ -181,7 +181,7 @@ echo 2 > /sys/module/processor/parameters/max_cstate
 Touchpad support can be greately improved via the `synaptics` driver (credit to [[http://www.stud.ntnu.no/~gronslet/blog/linux-on-a-dell-x1-aka-samsung-q30|http://www.stud.ntnu.no/~gronslet/blog/linux-on-a-dell-x1-aka-samsung-q30]]). Do 
 
 * `apt-get install xfree86-driver-synaptics`  
-and see my attachment:xorg.conf. 
+and see my [[xorg.conf.]] 
 
 
 # External monitor support

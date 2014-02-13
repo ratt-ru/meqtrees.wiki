@@ -14,7 +14,7 @@ This page is a running log of my activities. I'm also breaking out specific proj
 
 **24/10/2010**: FITS beams now working inside Siamese. [[http://www.astron.nl/meqwiki-data/users/oms/fits-beams.purrlog/|http://www.astron.nl/meqwiki-data/users/oms/fits-beams.purrlog/]] 
 
-**01/09/2010**: CALIM2010 football photos: attachment:football_photos.tar 
+**01/09/2010**: CALIM2010 football photos: [[football_photos.tar]] 
 
 **12/08/2010**: Ghostbusters! [[http://www.astron.nl/meqwiki-data/users/oms/Ghostbusters.purrlog|http://www.astron.nl/meqwiki-data/users/oms/Ghostbusters.purrlog]] 
 
