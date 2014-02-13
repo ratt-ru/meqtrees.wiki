@@ -1,4 +1,3 @@
-
 ## Introduction
 
 MeqTrees is a software package for implementing [[Measurement Equations|RadioAstronomyMeasurementEquations]]. This makes it uniquely suited for simulation and calibration of radioastronomical data, especially that involving new radiotelescopes and observational regimes. For more information, read our [[reference papers|ReferencePapers]]. Check out the [[Projects Page|MeqTreeProjects]] for some past and ongoing success stories. You can also take a look at the [[old front page of this wiki|OldFrontPage]], which is quite confusing but informative. 
@@ -12,7 +11,10 @@ To get involved, or simply to ask us a question, please visit the [[MeqTrees For
 
 MeqTrees 1.2 (now including [[Tigger]]) was released on 17/09/2011. We currently ship binary packages for a number of Linux distros. See [[Downloading]] for details and instructions, or [[BuildingTimba|BuildingTimba]] if you build from source. 
 
-[[include:Documentation]] 
+
+## Documentation
+
+[[Documentation]] 
 
 
 ## News & Announcements
