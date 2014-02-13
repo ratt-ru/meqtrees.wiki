@@ -18,7 +18,7 @@
 
 * [[AllNodes|AllNodes]] 
 
-[[Include(NodeReference)|Include(NodeReference)]] 
+[[include:NodeReference]] 
 
 * [[FlagManagement|FlagManagement]]: how dataflags are treated by various nodes. 
 

@@ -31,4 +31,4 @@ The spid map is a field in the Result record. The map itself is also a record, w
 
 ## The Spid Definition Record
 
-[[Include(SpidDefinitionRecord)|Include(SpidDefinitionRecord)]] 
+[[include:SpidDefinitionRecord]] 

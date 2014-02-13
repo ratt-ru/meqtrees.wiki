@@ -13,7 +13,7 @@ To get involved, or simply to ask us a question, please visit the [[MeqTrees For
 
 MeqTrees 1.2 (now including [[Tigger]]) was released on 17/09/2011. We currently ship binary packages for a number of Linux distros. See [[Downloading]] for details and instructions, or [[BuildingTimba|BuildingTimba]] if you build from source. 
 
-[[Include(Documentation)|Include(Documentation)]] 
+[[include:Documentation]] 
 
 
 ## News & Announcements

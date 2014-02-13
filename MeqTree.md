@@ -1,2 +1,2 @@
 
-[[Include(MeqTrees)|Include(MeqTrees)]] 
+[[include:MeqTrees]] 

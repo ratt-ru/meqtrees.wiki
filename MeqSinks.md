@@ -1,2 +1,2 @@
 
-[[Include(MeqSink)|Include(MeqSink)]] 
+[[include:MeqSink]] 
