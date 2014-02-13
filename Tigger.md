@@ -1,9 +1,7 @@
 
-
 # Tigger
-[[!table header="no" class="mointable" data="""
- [[tigger_logo.png]]  |  Tigger is a FITS viewer and sky model management tool developed as part of MeqTrees, but also available separately. Tigger is written entirely in Python, and features a modern Qt-based GUI for displaying FITS images and overlaying "sky models" (i.e. catalogs). Tigger was initially conceived as a sky model manager, but it was quickly realized that it would be awfully nice if these models could be plotted on top of sky images, so a FITS viewer was introduced and functionality quickly snowballed. A [[Tigger User's Guide|http://www.astron.nl/meqwiki-data/users/oms/TiggerUsersGuide.purrlog/]] is now available.
-```
+[[tigger_logo.png]]  |  Tigger is a FITS viewer and sky model management tool developed as part of MeqTrees, but also available separately. Tigger is written entirely in Python, and features a modern Qt-based GUI for displaying FITS images and overlaying "sky models" (i.e. catalogs). Tigger was initially conceived as a sky model manager, but it was quickly realized that it would be awfully nice if these models could be plotted on top of sky images, so a FITS viewer was introduced and functionality quickly snowballed. A [[Tigger User's Guide|http://www.astron.nl/meqwiki-data/users/oms/TiggerUsersGuide.purrlog/]] is now available.
+
 
 
 ## Tigger as a FITS viewer
