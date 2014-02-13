@@ -1,4 +1,3 @@
-
 This list of all available MeqTree node classes is a small Reference Manual on its own, perhaps in combination with the .[[NodeBehaviour|NodeBehaviour]]. The main MeqTree functions may be gleaned from the node categories below, each of which has a terse summary of essential information. In addition, there are numerous links to pages with more detailed information per category and per node, and also to demonstration scripts.  
 
 
@@ -148,7 +147,7 @@ These are based on the AIPS++ Measures, written by Wim Brouw.
  [[MeqCoordTransform|MeqCoordTransform]]  |  2  |  transforms coordinates 
  MeqLMN  |  .  |  Calculate L, M, N from RA and DEC  |  [[MeqLMRaDec.py|MeqLMRaDec.py]] 
  [[MeqLMRaDec]]  |  2  |  calculate RA, DEC from L and M  | [[MeqLMRaDec.py|MeqLMRaDec.py]]
- [wiki:MeqObjectRADec MeqObjectRADec]  |  0  |  Give RA,Dec of standard objects like SUN,MOON 
+ [MeqObjectRADec MeqObjectRADec]]  |  0  |  Give RA,Dec of standard objects like SUN,MOON 
  [[MeqParAngle|MeqParAngle]]  |  2  |  calculate Parallactic Angle from RA and DEC  | ["[[MeqParAngle|MeqParAngle]].py"]
  MeqRADec  |  2  |  Calculates the RA,Dec given Az, El coordinates 
  MeqUVW  |  .  |  ... 
