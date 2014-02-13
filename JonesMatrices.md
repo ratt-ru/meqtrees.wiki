@@ -14,12 +14,12 @@ This is a repository of Jones Matrices compatible with the Siamese simulations f
 
 ### Simple WSRT beam (Oleg)
 
-A simple cos^3 approximation to the WSRT beam: [[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/wsrt_beams|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/wsrt_beams]] wsrt_beams.py]. Checked in under `Timba/WH/contrib/OMS/Siamese`. 
+A simple cos^3 approximation to the WSRT beam: [[wsrt_beams.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/wsrt_beams]]. Checked in under `Timba/WH/contrib/OMS/Siamese`. 
 
 
 ### LOFAR CS1 LBA beams (Sarod)
 
-[[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/sarod_cs1_beams.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/sarod_cs1_beams.py]] sarod_cs1_beams.py]. Checked in under `Timba/WH/contrib/OMS/Siamese`. Also requires this directory to be downloaded and built (with a simple `make`):  [[cs1beams|http://timba.svn.sourceforge.net/viewvc/timba/trunk/Timba/WH/contrib/OMS/Siamese/cs1beams/]], so it's probably easier to directly check out and build `Timba/WH/contrib/OMS/Siamese/cs1beams`. 
+[[sarod_cs1_beams.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/sarod_cs1_beams.py]]. Checked in under `Timba/WH/contrib/OMS/Siamese`. Also requires this directory to be downloaded and built (with a simple `make`):  [[cs1beams|http://timba.svn.sourceforge.net/viewvc/timba/trunk/Timba/WH/contrib/OMS/Siamese/cs1beams/]], so it's probably easier to directly check out and build `Timba/WH/contrib/OMS/Siamese/cs1beams`. 
 
 
 ### Simple Aperture Array beam (Sundaram)
@@ -36,7 +36,7 @@ A simple cos^3 approximation to the WSRT beam: [[[http://timba.svn.sourceforge.n
 
 ### Random pointing offsets (Oleg)
 
-Random and/or evolving (sinusoidal in time) pointing offsets: [[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_pointing_errors.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_pointing_errors.py]] oms_pointing_errors.py]. Uses [[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py]] [[ErrorGens|ErrorGens]].py]. Checked in under `Timba/WH/contrib/OMS/Siamese`. 
+Random and/or evolving (sinusoidal in time) pointing offsets: [[oms_pointing_errors.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_pointing_errors.py]]. Uses [[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py]] [[ErrorGens|ErrorGens]].py]. Checked in under `Timba/WH/contrib/OMS/Siamese`. 
 
 
 
@@ -48,7 +48,7 @@ Random and/or evolving (sinusoidal in time) pointing offsets: [[[http://timba.sv
 
 ### Toy ionosphere (Oleg)
 
-Implements sinusoidal TID's and an evolving wedge. Uses a "flat world" geometry: [[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_ionosphere.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_ionosphere.py]] oms_ionosphere.py]. Also requires this module: [[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/iono_geometry.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/iono_geometry.py]] iono_geometry.py], which can probably be replaced by another geometry. 
+Implements sinusoidal TID's and an evolving wedge. Uses a "flat world" geometry: [[oms_ionosphere.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_ionosphere.py]]. Also requires this module: [[iono_geometry.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/iono_geometry.py]], which can probably be replaced by another geometry. 
 
 Checked in under `Timba/WH/contrib/OMS/Siamese`. 
 
@@ -62,7 +62,7 @@ Checked in under `Timba/WH/contrib/OMS/Siamese`.
 
 ### Complex gains/phases (Oleg)
 
-[[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_gain_models.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_gain_models.py]] oms_gain_models.py]. Implements random and/or evolving (sinusoidal in time) complex gain errors. Uses [[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py]] [[ErrorGens|ErrorGens]].py]. Checked in under `Timba/WH/contrib/OMS/Siamese`. 
+[[oms_gain_models.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_gain_models.py]]. Implements random and/or evolving (sinusoidal in time) complex gain errors. Uses [[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/ErrorGens.py]] [[ErrorGens|ErrorGens]].py]. Checked in under `Timba/WH/contrib/OMS/Siamese`. 
 
 
 
@@ -74,7 +74,7 @@ Checked in under `Timba/WH/contrib/OMS/Siamese`.
 
 ### Inverse w-correction (Oleg)
 
-Apply this Jones to your sources to introduce a conjugate w-term, which will make them image correctly **without** the w-projection. [[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_n_inverse.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_n_inverse.py]] oms_n_inverse.py]. Checked in under `Timba/WH/contrib/OMS/Siamese`. 
+Apply this Jones to your sources to introduce a conjugate w-term, which will make them image correctly **without** the w-projection. [[oms_n_inverse.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/oms_n_inverse.py]]. Checked in under `Timba/WH/contrib/OMS/Siamese`. 
 
 
 ### Read a simple text file (Rense)
