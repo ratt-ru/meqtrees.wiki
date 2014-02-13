@@ -3,15 +3,15 @@ This page lists a number of critical issues, in rough order of priority, which m
 
 # Short-term: Things we need before the summer (of 2009)
 
-* [Local Sky Model (LSM)|LSM] SSSC needs it.  
+* [[Local Sky Model (LSM)|LSM]] SSSC needs it.  
 
 * [[PyNodePlot|PyNodePlot]] In particular, a replacement of _pylab_ for plotting. SSSC tutorials can be a lot better with some more advanced plots. 
 
-* [Parameter Management System (PMS)|PMS] Book-keeping, visualization (in groups), operations like smoothing, transfer between observations (a naming issue), etc. All with a nice GUI. 
+* [[Parameter Management System (PMS)|PMS]] Book-keeping, visualization (in groups), operations like smoothing, transfer between observations (a naming issue), etc. All with a nice GUI. 
 
-* [Script Exchange Mechanism (SEM)|SEM] ...Chris suggested Taverna this week... 
+* [[Script Exchange Mechanism (SEM)|SEM]] ...Chris suggested Taverna this week... 
 
-* [QuickRef|QuickRef]] Quick Reference Documentation:] About available [[MeqNodes|MeqNodes]] and moderately stable subtrees. In the form of working trees, that can be played with. 
+* [[QuickRef|QuickRef]] Quick Reference Documentation:] About available [[MeqNodes|MeqNodes]] and moderately stable subtrees. In the form of working trees, that can be played with. 
 
 
 # Medium-term: Things we need before the end of the year (2009)
