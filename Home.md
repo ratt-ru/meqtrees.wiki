@@ -24,7 +24,7 @@ For now I put this here, until it will find its own natural place.
  * [[Creating Ubuntu Packages|Packaging]]
  * [[The SKA-SA Launchpad PPA|Launchad]]
  * [[Vagrant & Docker|https://github.com/ska-sa/papino/tree/master]]
- 
+ * [[List of repositories related to Meqtrees|Repositories]]
 
 ## News & Announcements
 
