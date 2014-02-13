@@ -1,10 +1,10 @@
 
-This page is a running log of my activities. I'm also breaking out specific projects into separate pages, beginning with the 3C147 reductions: ["OlegSmirnov/3C147"]. Here is a .[[/TipsAndTricks|OlegSmirnov/TipsAndTricks]] page I keep for my own benefit. 
+This page is a running log of my activities. I'm also breaking out specific projects into separate pages, beginning with the 3C147 reductions: ["OlegSmirnov/3C147"]. Here is a .[[TipsAndTricks]] page I keep for my own benefit. 
 
 
 ## Log
 
-**14/12/2012**: .[[/BuildingCasaCoreAndAoFlaggerOnUbuntu1204|OlegSmirnov/BuildingCasaCoreAndAoFlaggerOnUbuntu1204]]. 
+**14/12/2012**: .[[BuildingCasaCoreAndAoFlaggerOnUbuntu1204]]. 
 
 **04/06/2011**: More QMC2 curiosities. Processing the "8-way mispointed" observation of Mar 23, 2011. [[http://www.astron.nl/meqwiki-data/users/oms/QMC2/QMC2.Mar23-8way.purrlog/|http://www.astron.nl/meqwiki-data/users/oms/QMC2/QMC2.Mar23-8way.purrlog/]] 
 
@@ -25,7 +25,7 @@ This page is a running log of my activities. I'm also breaking out specific proj
 * QMC2 Jul 21 (pointing errors) observation: [[http://www.astron.nl/meqwiki-data/users/oms/QMC2/QMC2.2010Jul21.purrlog/|http://www.astron.nl/meqwiki-data/users/oms/QMC2/QMC2.2010Jul21.purrlog/]] 
 * QMC2 Jul 4 ("error-free") observation: [[http://www.astron.nl/meqwiki-data/users/oms/QMC2/QMC2.2010Jul4.purrlog/|http://www.astron.nl/meqwiki-data/users/oms/QMC2/QMC2.2010Jul4.purrlog/]] 
 * QMC observation: [[http://www.astron.nl/meqwiki-data/users/oms/QMC/qmc.purrlog/index.html|http://www.astron.nl/meqwiki-data/users/oms/QMC/qmc.purrlog/index.html]]. 
-**07/07/2010**: Still struggling to get time-averaging of MSs under control. casa 3.0.2 does something, but it is SLOOOOOOW. NDPPP is proving a pain to build, see .[[/BuildingNdppp|OlegSmirnov/BuildingNdppp]]. 
+**07/07/2010**: Still struggling to get time-averaging of MSs under control. casa 3.0.2 does something, but it is SLOOOOOOW. NDPPP is proving a pain to build, see .[[BuildingNdppp]]. 
 
 **04/03/2010**: Releasing an Owlcat tutorial: [[http://www.astron.nl/meqwiki-data/users/oms/Owlcat-plotms-tutorial.purrlog/|http://www.astron.nl/meqwiki-data/users/oms/Owlcat-plotms-tutorial.purrlog/]] 
 
@@ -63,34 +63,34 @@ This page is a running log of my activities. I'm also breaking out specific proj
 
 Mirroring aips++ for Hans: tar zcvf /home/oms/aips++-weekly.tgz --exclude */weekly/doc/* data/catalogs data/ephemerides data/geodetic data/gui pgplot weekly 
 
-**02/11/2006**: .[[/MimExperiments|OlegSmirnov/MimExperiments]]. 
+**02/11/2006**: .[[MimExperiments]]. 
 
 **13/09/2006**: Started a page on [[MeqTreeWorkshop2006|MeqTreeWorkshop2006]]. 
 
-**03/08/2006**: .[[/PlansForSecondHalf2006|OlegSmirnov/PlansForSecondHalf2006]]. 
+**03/08/2006**: .[[PlansForSecondHalf2006]]. 
 
-**29/04/2006**: Some notes on .[[/FringeFitting|OlegSmirnov/FringeFitting]]. 
+**29/04/2006**: Some notes on .[[FringeFitting]]. 
 
 **29/04/2006**: Sarod requested numarray version 1.5+, which is currently in Debian/testing only. Upgraded this on lofar9 via `apt-get install -t testing python2.3-numarray`, this installed fine needing no dependences, so we'll leave it at this version for now and see how it works. 
 
 **29/04/2006**: My [[ClarSimulations|ClarSimulations]] experiences. 
 
-**17/04/2006**: I suspect the old .[[/PythonCrashes|OlegSmirnov/PythonCrashes]] were due to a funklet bug ([[http://lofar9.astron.nl/bugzilla/show_bug.cgi?id=357|http://lofar9.astron.nl/bugzilla/show_bug.cgi?id=357]] and  [[http://lofar9.astron.nl/bugzilla/show_bug.cgi?id=337|http://lofar9.astron.nl/bugzilla/show_bug.cgi?id=337]]). I have therefore reinstalled the Debian stable packages for PyQt, sip4, etc. on lofar10 and birch. The only thing still built from source is PyQwt. Will see if we experience any more problems. Here are the currently installed packages: 
+**17/04/2006**: I suspect the old .[[PythonCrashes]] were due to a funklet bug ([[http://lofar9.astron.nl/bugzilla/show_bug.cgi?id=357|http://lofar9.astron.nl/bugzilla/show_bug.cgi?id=357]] and  [[http://lofar9.astron.nl/bugzilla/show_bug.cgi?id=337|http://lofar9.astron.nl/bugzilla/show_bug.cgi?id=337]]). I have therefore reinstalled the Debian stable packages for PyQt, sip4, etc. on lofar10 and birch. The only thing still built from source is PyQwt. Will see if we experience any more problems. Here are the currently installed packages: 
 
 * {{{# apt-show-versions | grep python2.3 
 python2.3-sip4-qt3/stable uptodate 4.1.1-1 python2.3-sip4-dev/stable uptodate 4.1.1-1 python2.3-qt3-gl/stable uptodate 3.13-4 python2.3-qt3/stable uptodate 3.13-4 python2.3-qtext/stable uptodate 3.13-4 python2.3-dev/stable upgradeable from 2.3.5-3 to 2.3.5-3sarge1 python2.3/stable upgradeable from 2.3.5-3 to 2.3.5-3sarge1 python2.3-numeric/stable uptodate 23.8-1 python2.3-numarray/stable uptodate 1.1.1-3 python2.3-opengl/stable uptodate 2.0.1.08-5.1 # apt-show-versions | grep libqt libqt3c102-mt/stable uptodate 3:3.3.4-3 libqthreads-12/stable uptodate 1.6.7-1 libqt3-mt-dev/stable uptodate 3:3.3.4-3 libqt3-headers/stable uptodate 3:3.3.4-3 }}} 
 
-**14/04/2006**: Started .[[/PortingTimbaTo64bit|OlegSmirnov/PortingTimbaTo64bit]]. 
+**14/04/2006**: Started .[[PortingTimbaTo64bit]]. 
 
 **06/02/2006**: Useful article on memory usage in Linux: [[http://virtualthreads.blogspot.com/2006/02/understanding-memory-usage-on-linux.html|http://virtualthreads.blogspot.com/2006/02/understanding-memory-usage-on-linux.html]] 
 
-**28/01/2006**: Started a page on .[[/ClusteringIssues|OlegSmirnov/ClusteringIssues]]. 
+**28/01/2006**: Started a page on .[[ClusteringIssues]]. 
 
 **04/01/2006**: Revisions to [[NewStreamControl|NewStreamControl]]. 
 
-**15/12/2005**: Some notes on .[[/CountedRefsAndThreadSafety|OlegSmirnov/CountedRefsAndThreadSafety]]. 
+**15/12/2005**: Some notes on .[[CountedRefsAndThreadSafety]]. 
 
-**13/12/2005**: still struggling with python crashes. Will rebuild everything from Python and Qt up. See .[[/PythonCrashes|OlegSmirnov/PythonCrashes]]. 
+**13/12/2005**: still struggling with python crashes. Will rebuild everything from Python and Qt up. See .[[PythonCrashes]]. 
 
 **22/11/2005:** **libtool-1.5.20 not compatible with LOFAR build**. Must install libtool-1.5.6 from stable! See also `/etc/apt/preferences` on lofar10 to pin it to thisversion. 
 

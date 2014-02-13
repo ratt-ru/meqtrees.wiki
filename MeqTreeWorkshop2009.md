@@ -41,9 +41,9 @@ Fri  | 09/10  | LOFAR Calibration  | Sarod: [attachment:MCCTnancay-Sarod_2009100
 ### Open Niches
 
 * [[PyNode|PyNode]] Visualization ["/Visualization"] 
-* Simulating station beamshape (E-Jones) [[/StationBeamShapes|MeqTreeWorkshop2009/StationBeamShapes]] 
+* Simulating station beamshape (E-Jones) [[StationBeamShapes]] 
 * Simulating the Ionosphere ["/Ionosphere"] 
-* Fringe Fitting: [[/FringeFitting|MeqTreeWorkshop2009/FringeFitting]] 
+* Fringe Fitting: [[FringeFitting]] 
 
 ### Social Program
 

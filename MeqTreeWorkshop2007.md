@@ -20,7 +20,7 @@ For the Meow stuff I drew on the whiteboard, here's [attachment:meow-ilse-notes.
 
 ### Results
 
-I have started a .[[/ResultsPage|MeqTreeWorkshop2007/ResultsPage]] to preserve some of our images for posterity. Please feel free to edit it and add your own (either as attachments, or links to files on lofar9). 
+I have started a .[[ResultsPage]] to preserve some of our images for posterity. Please feel free to edit it and add your own (either as attachments, or links to files on lofar9). 
 
 
 ### Social Program
