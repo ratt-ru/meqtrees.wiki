@@ -22,7 +22,7 @@ This [[[http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2
 
 Make sure you leave "Write flags to MS" unchecked at first, until you're happy with the flags. Then run it again with this option checked to commit the flags to the MS.  
 
-For a detailed discussion, see this [attachment:MeqTreeWorkshop2007/ME3.pdf presentation] from the second workshop (look for "Flagging" somewhere midway through). 
+For a detailed discussion, see this [[presentation|MeqTreeWorkshop2007/ME3.pdf]] from the second workshop (look for "Flagging" somewhere midway through). 
 
 
 ## Reducing calibrator observations

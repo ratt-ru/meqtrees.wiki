@@ -11,26 +11,26 @@ attachment:WHDF_EVLA_X_band.jpg
 
 # SKADS Simulations
 
-[[MeqTrees|MeqTrees]] has been and is being extensively used as a simulation tool as part of the [[[http://www.skads-eu.org|http://www.skads-eu.org]] SKADS] [[[http://www-astro.physics.ox.ac.uk/~ianh/end2end/|http://www-astro.physics.ox.ac.uk/~ianh/end2end/]] simulations programme], interfacing directly with the [[[http://s-cubed.physics.ox.ac.uk|http://s-cubed.physics.ox.ac.uk]] SKADS simulated skies]. A PDF showing an overview of these on-going efforts can be found[attachment:DS2-Malta_Heywood_20090109.pdf here], as presented at the January SKADS meeting in Malta. 
+[[MeqTrees|MeqTrees]] has been and is being extensively used as a simulation tool as part of the [[[http://www.skads-eu.org|http://www.skads-eu.org]] SKADS] [[[http://www-astro.physics.ox.ac.uk/~ianh/end2end/|http://www-astro.physics.ox.ac.uk/~ianh/end2end/]] simulations programme], interfacing directly with the [[[http://s-cubed.physics.ox.ac.uk|http://s-cubed.physics.ox.ac.uk]] SKADS simulated skies]. A PDF showing an overview of these on-going efforts can be found[[here|DS2-Malta_Heywood_20090109.pdf]], as presented at the January SKADS meeting in Malta. 
 
 
 # LOFAR CS1 Calibration
 
-[[MeqTrees|MeqTrees]] and CASA/AIPS++ were used to produce the initial high quality images from LOFAR data. The lessons learned in calibrating LOFAR CS1 data enabled us to test the full system and will also guide the development of calibration algorithms for the full LOFAR. There are too many presentations/talks/articles about these results so just  [[[http://www.google.com/search?hl=en&q=sarod+lofar&start=30&sa=N|http://www.google.com/search?hl=en&q=sarod+lofar&start=30&sa=N]] search the web]. There is also a [attachment:lofar_calibration_tutorial.pdf tutorial ] on this. 
+[[MeqTrees|MeqTrees]] and CASA/AIPS++ were used to produce the initial high quality images from LOFAR data. The lessons learned in calibrating LOFAR CS1 data enabled us to test the full system and will also guide the development of calibration algorithms for the full LOFAR. There are too many presentations/talks/articles about these results so just  [[[http://www.google.com/search?hl=en&q=sarod+lofar&start=30&sa=N|http://www.google.com/search?hl=en&q=sarod+lofar&start=30&sa=N]] search the web]. There is also a [[tutorial |lofar_calibration_tutorial.pdf]] on this. 
 
 
 # WSRT Calibration: Dealing With Off-axis Effects
 
 This project was aimed at demonstrating the advantages of ME-based calibration, by using [[MeqTrees|MeqTrees]] to calibrate a WSRT observation to a level better than NEWSTAR. The project successfully showed that subtle off-axis effects, which NEWSTAR (or peeling) is unable to deal with, can be taken care of by solving for differential gains. 
 
-A summary of the results was presented at the "Imaging and Calibration Algorithms for EVLA, e-MERLIN and ALMA" workshop ([[[http://astrowiki.physics.ox.ac.uk/cgi-bin/twiki/view/Algorithms2008/WebHome|http://astrowiki.physics.ox.ac.uk/cgi-bin/twiki/view/Algorithms2008/WebHome]] Oxford, Dec 2008]), at the first LOFAR Data Processing School ([[[http://usg.lofar.org/workshop/|http://usg.lofar.org/workshop/]] Dwingeloo, Feb 2008]), and at an ASTRON Astrolunch (Dec 2008). Here's a PDF of the [attachment:beat_newstar.pdf presentation.] 
+A summary of the results was presented at the "Imaging and Calibration Algorithms for EVLA, e-MERLIN and ALMA" workshop ([[[http://astrowiki.physics.ox.ac.uk/cgi-bin/twiki/view/Algorithms2008/WebHome|http://astrowiki.physics.ox.ac.uk/cgi-bin/twiki/view/Algorithms2008/WebHome]] Oxford, Dec 2008]), at the first LOFAR Data Processing School ([[[http://usg.lofar.org/workshop/|http://usg.lofar.org/workshop/]] Dwingeloo, Feb 2008]), and at an ASTRON Astrolunch (Dec 2008). Here's a PDF of the [[presentation.|beat_newstar.pdf]] 
 
 Detailed logs of the project may be found here: [[OlegSmirnov/CalibrationEfforts|OlegSmirnov/CalibrationEfforts]]. 
 
 
 # Focal Plane Array Simulations
 
-Tony Willis has been using MeqTrees for studies of focal plane array beamforming techinques. Here is his [attachment:agw_calim09.pdf presentation] given at the recent CALIM 09 workshop in Socorro NM in April 09. These figures, taken from slides 16 and 17 of the presentation, show the difference in off-boresight phased array beams as a function of beamformer weighting procedures.  
+Tony Willis has been using MeqTrees for studies of focal plane array beamforming techinques. Here is his [[presentation|agw_calim09.pdf]] given at the recent CALIM 09 workshop in Socorro NM in April 09. These figures, taken from slides 16 and 17 of the presentation, show the difference in off-boresight phased array beams as a function of beamformer weighting procedures.  
 
 attachment:Conjugate.png attachment:Gaussian.png 
 
