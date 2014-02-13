@@ -123,7 +123,7 @@ int VisTest::getResult (Result::Ref &resref,
 // nodes down the line to figure out what's already in there.
 // The code below creates a new DataRecord which is attached
 // to the result that will be returned with label "VisData".
-        DataRecord &visrec = result["VisData"] <<= new DataRecord;
+        DataRecord &visrec = result[[VisData]] <<= new DataRecord;
 
 // The results of the processing we do in this node will be
 // stored in a new DataList. This DataList will be stored as

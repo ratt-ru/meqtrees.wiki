@@ -4,7 +4,7 @@
 
 Dataflags in Timba are 32-bit integers; each bit may represent a different "flag category". The bits may be manipulated independently via the use of _flagmasks_ (below).  
 
-Dataflags are associated with a [[VellSet|VellSet]]. They are completely optional, so a [[VellSet|VellSet]] does not need to have any if none apply. Flags are represented by an integer ["Vells"] object, and are thus subject to all the rules of Vells math such as implicit axis expansion. For example, a [[VellSet|VellSet]] may contain a time-frequency-variable value Vells, but only a time-variable flag Vells. The frequency axis is implicitly expanded when these flags are bitwise-ORed with, e.g., a freq-variable flag Vells. 
+Dataflags are associated with a [[VellSet|VellSet]]. They are completely optional, so a [[VellSet|VellSet]] does not need to have any if none apply. Flags are represented by an integer [[Vells]] object, and are thus subject to all the rules of Vells math such as implicit axis expansion. For example, a [[VellSet|VellSet]] may contain a time-frequency-variable value Vells, but only a time-variable flag Vells. The frequency axis is implicitly expanded when these flags are bitwise-ORed with, e.g., a freq-variable flag Vells. 
 
 
 ## Flagmasks

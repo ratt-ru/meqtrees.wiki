@@ -1,5 +1,5 @@
 
 * [[DataStructuresBasics|DataStructuresBasics]] 
-* ["Domain"] and ["Cells"] 
-* ["Request"] 
-* ["Vells"], [[VellSet|VellSet]] and ["Result"] 
+* [[Domain]] and [[Cells]] 
+* [[Request]] 
+* [[Vells]], [[VellSet|VellSet]] and [[Result]] 

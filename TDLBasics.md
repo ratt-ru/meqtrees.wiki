@@ -21,7 +21,7 @@ Let's look at a very simple TDL script first (`PyApps/test/tdl_test.tdl`. It is 
 
 <div>[[!format python """
 from Timba.TDL import *# Timba.TDL.Settings.forest_state is a standard TDL name. # This is a record passed to Set.Forest.State. Settings.forest_state.cache_policy = 100;# Make sure our solver root node is not cleaned upSettings.orphans_are_roots = True;"""]]</div>
-This imports TDL functions and changes the default forest state. See ["TDLTutorial"] for an explanation of the second setting. 
+This imports TDL functions and changes the default forest state. See [[TDLTutorial]] for an explanation of the second setting. 
 
 
 <div>[[!format python """
@@ -50,7 +50,7 @@ The node definition may include children. There are three ways to supply them:
 
 * simply by listing them as unnamed arguments in the node definition call. E.g. the call to Meq.Condeq above. 
 * unnamed arguments in Python must precede keyword arguments. For the sake of clarity, you may want to specify children after the node's named arguments. In this case, you can use the `children=` keyword, as is done for Meq.Solver above. 
-* you can also specify labelled children as keywords, see ["AdvancedTDL"]. 
+* you can also specify labelled children as keywords, see [[AdvancedTDL]]. 
 Now, what exactly is a "child"? In TDL, it may be one of several things: 
 
 * An unbound node definition (see the first Meq.Parm above) creates an _anonymous_ child.    The child node will get a name assigned automatically. 
@@ -61,7 +61,7 @@ Now, what exactly is a "child"? In TDL, it may be one of several things:
   Meq.Condeq(...,ns.x);
   ns.x << Meq.Parm(0,tiling=record(time=1),node_groups='Parm');
 """]]
-Other ways to specify children will be covered in ["AdvancedTDL"]. 
+Other ways to specify children will be covered in [[AdvancedTDL]]. 
 
 
 ## Testing the forest
@@ -78,6 +78,6 @@ And finally, at the bottom of the script, you will see the following code snippe
 if __name__ == '__main__':  Timba.TDL._dbg.set_verbose(5);  ns = NodeScope();  define_forest(ns);  # resolves nodes  ns.Resolve();"""]]</div>
   
 
-This is a very useful thing to have at the bottom of any TDL script. It allows you to run the script on its own (i.e. without any hosting program) via `python `_script_`.tdl`, for a quick check of syntax and logical consistency. You can even do this on a machine without a build of Timba -- see ["StandAloneTDL"]. 
+This is a very useful thing to have at the bottom of any TDL script. It allows you to run the script on its own (i.e. without any hosting program) via `python `_script_`.tdl`, for a quick check of syntax and logical consistency. You can even do this on a machine without a build of Timba -- see [[StandAloneTDL]]. 
 
-Now please see ["TDLTutorial"] for a more complete example. 
+Now please see [[TDLTutorial]] for a more complete example. 

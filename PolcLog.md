@@ -2,7 +2,7 @@
 
 ## PolcLog
 
-The PolcLog is an extension to ["Polc"]. Instead of a polynomial with n x m coefficients :  
+The PolcLog is an extension to [[Polc]]. Instead of a polynomial with n x m coefficients :  
 
    * v(f,t) = c<sub>00</sub> + c<sub>01</sub>t + c<sub>10</sub>f + c<sub>11</sub>f t + c<sub>02</sub>t<sup>2</sup> + c<sub>20</sub>f<sup>2</sup> + .... 
 it replaces f, t with ->  <sup>10</sup>log(f/l<sub>0</sub>) , <sup>10</sup>log(t/l<sub>0</sub>). 

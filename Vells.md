@@ -1,5 +1,5 @@
 
-A Vells (for **v**alue **el**ements) represents a sampling (or integration) of a function on some grid in N-space (as given by a ["Cells"] somewhere). A Vells is an array of _N1*N2*...*Nk_ elements. Each axis of the array represents variability over that axis in N-space. The type of the array can be double or complex double (for a regular "value Vells"), or an unsigned 32-bit integer (for a "flag Vells"). 
+A Vells (for **v**alue **el**ements) represents a sampling (or integration) of a function on some grid in N-space (as given by a [[Cells]] somewhere). A Vells is an array of _N1*N2*...*Nk_ elements. Each axis of the array represents variability over that axis in N-space. The type of the array can be double or complex double (for a regular "value Vells"), or an unsigned 32-bit integer (for a "flag Vells"). 
 
 
 ## Vells Shapes

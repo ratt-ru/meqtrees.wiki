@@ -110,7 +110,7 @@ The results should be the same as at step 1 -- but due to different option setti
 
 Now load the calico-wsrt.py script. This is main calibration script. You will want to setup compile-time options as follows: 
 
-* MS selection is documented in ["MSSelectionMenu"]. Pick your MS, select None (i.e. all) for the antenna subset. Select "2x2, diagonal terms only" for the correlation type. 
+* MS selection is documented in [[MSSelectionMenu]]. Pick your MS, select None (i.e. all) for the antenna subset. Select "2x2, diagonal terms only" for the correlation type. 
 * In the "What do we want to do" submenu, enable 'Calibrate', 'Subtract', 'Correct', 'Invert phases in input'. Under the 'Calibrate' submenu, select 'Calibrate on: visibilities'. Set the baseline selection to None -- we want to use all baselines for now. 
 * Under "Measurement Equation options", enable "Include time & bandwidth smearing", and set it to apply to the 100 brightest sources (which may be overkill...) 
 * Under "Sky model", select "MeowLSM". Pick BAND1.MDL as the model file, set it to NEWSTAR format. Under "Use subset of LSM sources" enter "0:19". This will use only the 20 brightest sources for calibration. Uncheck all the other options, but enter something sensible for "Export LSM as Karma annotations file", e.g. 3C147.ann. 

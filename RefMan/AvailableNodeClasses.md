@@ -147,7 +147,7 @@ These are based on the AIPS++ Measures, written by Wim Brouw.
  MeqLST  |  3  |  calculate Local Sidereal Time from Earth position xyz=tensor, or observatory='VLA'  |  ["MeqLST.py"]
  [[MeqCoordTransform|MeqCoordTransform]]  |  2  |  transforms coordinates 
  MeqLMN  |  .  |  Calculate L, M, N from RA and DEC  |  ["MeqLMRaDec.py"] 
- ["MeqLMRaDec"]  |  2  |  calculate RA, DEC from L and M  | ["MeqLMRaDec.py"]
+ [[MeqLMRaDec]]  |  2  |  calculate RA, DEC from L and M  | ["MeqLMRaDec.py"]
  [wiki:MeqObjectRADec MeqObjectRADec]  |  0  |  Give RA,Dec of standard objects like SUN,MOON 
  [[MeqParAngle|MeqParAngle]]  |  2  |  calculate Parallactic Angle from RA and DEC  | ["[[MeqParAngle|MeqParAngle]].py"]
  MeqRADec  |  2  |  Calculates the RA,Dec given Az, El coordinates 

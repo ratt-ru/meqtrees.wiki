@@ -4,19 +4,19 @@
 
 The **version numbers** given here are those in use at time of writing. Later versions should work as well, unless otherwise indicated. Older versions may work, but are not tested. 
 
-Our development machines (lofar9/10/cedar/birch) run an up-to-date version of  Debian/stable or testing, and most of these packages (with the exception of the ones marked with _***_ below) are available in Debian and can be installed in a snap with apt-get. Some specific (or patched) versions of packages are available in the Oxford repositories (see ["Downloading"]).  
+Our development machines (lofar9/10/cedar/birch) run an up-to-date version of  Debian/stable or testing, and most of these packages (with the exception of the ones marked with _***_ below) are available in Debian and can be installed in a snap with apt-get. Some specific (or patched) versions of packages are available in the Oxford repositories (see [[Downloading]]).  
 
 As of revision 7155 (15/09/2009), we have completely switched to a Qt4, and a cmake build environment (cmake was actually introduced somewhat earlier, at r6972). The prerequisites have therefore been simplified somewhat.  The old dependencies are listed on a separate page: .[[/OlderVersions|BuildingTimba/RequiredSoftware/OlderVersions]]. 
 
 
 ## Prerequisites
 
-* A Linux system. Our development machines run Debian/stable or testing with a 2.6.x kernel. Ubuntu will work as well. Generally, any distro listed on the ["Downloading"] page should be trouble-free. 
+* A Linux system. Our development machines run Debian/stable or testing with a 2.6.x kernel. Ubuntu will work as well. Generally, any distro listed on the [[Downloading]] page should be trouble-free. 
 * Access to our subversion server, lofar9.astron.nl. See [[../ActualBuild|BuildingTimba/ActualBuild]] for details. 
 * gcc 4.3 or higher. We no longer build or test with older versions of gcc. 
 * cmake 2.6 or higher. 
 * casacore, pyrap and either casarest or lwcasaimager. 
-      * If you can, install packages from the Oxford repository (see ["Downloading"]). This will save you a world of trouble. 
+      * If you can, install packages from the Oxford repository (see [[Downloading]]). This will save you a world of trouble. 
       * Otherwise see build instructions on [[LinkingWithCasaCore|LinkingWithCasaCore]].  
       * LAPACK3 and BLAS libraries and headers (Debian packages: either lapack3-dev blas-dev, or atlas3-base atlas3-base-dev atlas3-headers atlas3-sse2-dev) will be required by casacore, but the installer should pull them in for you. 
 * CFITSIO 2.x or 3.x (Debian packages libcfitsio-dev libcfitsio2/3) is required both by casacore and AIPS++ and by Timba. 3.x is preferred. 

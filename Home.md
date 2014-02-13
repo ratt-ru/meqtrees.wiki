@@ -4,14 +4,14 @@
 
 MeqTrees is a software package for implementing [[Measurement Equations|RadioAstronomyMeasurementEquations]]. This makes it uniquely suited for simulation and calibration of radioastronomical data, especially that involving new radiotelescopes and observational regimes. For more information, read our [[reference papers|ReferencePapers]]. Check out the [[Projects Page|MeqTreeProjects]] for some past and ongoing success stories. You can also take a look at the [[old front page of this wiki|OldFrontPage]], which is quite confusing but informative. 
 
-MeqTrees includes a highly capable FITS viewer and sky model manager called ["Tigger"], which can also work as a standalone tool. 
+MeqTrees includes a highly capable FITS viewer and sky model manager called [[Tigger]], which can also work as a standalone tool. 
 
 To get involved, or simply to ask us a question, please visit the [[[https://great08.projects.phys.ucl.ac.uk/meqtrees/index.php|https://great08.projects.phys.ucl.ac.uk/meqtrees/index.php]] MeqTrees Forum] (you may see an "expired certificate" warning when you follow this link, please ignore it and click through.) Everybody's welcome, and no question is too silly! Note that we won't be answering technical questions by e-mail anymore -- we want all technical discussion on the forum, so everybody can benefit. 
 
 
 ## Downloading
 
-MeqTrees 1.2 (now including ["Tigger"]) was released on 17/09/2011. We currently ship binary packages for a number of Linux distros. See ["Downloading"] for details and instructions, or [[BuildingTimba|BuildingTimba]] if you build from source. 
+MeqTrees 1.2 (now including [[Tigger]]) was released on 17/09/2011. We currently ship binary packages for a number of Linux distros. See [[Downloading]] for details and instructions, or [[BuildingTimba|BuildingTimba]] if you build from source. 
 
 [[Include(Documentation)|Include(Documentation)]] 
 
@@ -22,7 +22,7 @@ MeqTrees 1.2 (now including ["Tigger"]) was released on 17/09/2011. We currently
 
 14/10/2011: MeqTrees 1.2.1 is released. This primarily a bugfix release that addresses a few issues with 1.2. 
 
-17/09/2011: Rejoice, MeqTrees 1.2 is finally released! This also includes packages for ["Tigger"]. 
+17/09/2011: Rejoice, MeqTrees 1.2 is finally released! This also includes packages for [[Tigger]]. 
 
 15/09/2011: The [[[http://www.astron.nl/3GC-II|http://www.astron.nl/3GC-II]] 3GC-II workshop] is about to begin. The ["3GCII-Workshop"] wiki page will have the final program, PDFs of the presentation, and any last-minute announcements. 
 

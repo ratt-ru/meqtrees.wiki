@@ -14,7 +14,7 @@ scons  prefix=/home/oms/casacore install casacoreroot=/home/oms/casacore
 scons: Reading SConscript files ...
 KeyError: 'linux2':
   File "/home/oms/casacore/casacore/casa/SConstruct", line 44:
-    env.Tool('casa', env["casashrdir"])
+    env.Tool('casa', env[[casashrdir]])
 """]]
 This is supposed to have been fixed as of 3/6/2008. 
 

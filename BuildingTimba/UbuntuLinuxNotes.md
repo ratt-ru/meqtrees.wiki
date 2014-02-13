@@ -28,7 +28,7 @@ Step 1a is to put a "hold" on the libqdbm14 and libqdbm-dev packages. The ones s
 
 {{{ echo libqdbm-dev hold | sudo dpkg --set-selections echo libqdbm14 hold | sudo dpkg --set-selections }}} 
 
-Step 2 is to install the 11.04 OeRC repository, as per the ["Downloading"] page. 
+Step 2 is to install the 11.04 OeRC repository, as per the [[Downloading]] page. 
 
 Step 3 is to install meqtrees & friends: 
 
@@ -169,7 +169,7 @@ To get Tigger to work you'll also need to install astLib: [[http://astlib.source
 
 # 8.10 and up
 
-Sep 2009: new cmake build system in place. To build from source, first install the `meqtrees` package from the Oxford repository (see ["Downloading"].) This automatically pulls in all runtime prerequisites, plus casacore and other goodies. For compiling, I further had to install: 
+Sep 2009: new cmake build system in place. To build from source, first install the `meqtrees` package from the Oxford repository (see [[Downloading]].) This automatically pulls in all runtime prerequisites, plus casacore and other goodies. For compiling, I further had to install: 
 
    * `sudo apt-get install g++ cmake make subversion libqdbm-dev libcfitsio3-dev libfftw3-dev liblapack-dev` 
 If you're building from source, you may now want to remove the `meqtrees` package pulled in from the repository, so as to avoid confusion with the built versions. 

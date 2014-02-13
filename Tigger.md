@@ -32,6 +32,6 @@ inline:tigger_screen4.png
 
 ## Installing Tigger
 
-If you run a supported distribution of Linux, the MeqTrees 1.2 binary release includes a `tigger` package which may be installed directly from our repositories, using your favourite package manager. See the MeqTrees ["Downloading"] page for details. 
+If you run a supported distribution of Linux, the MeqTrees 1.2 binary release includes a `tigger` package which may be installed directly from our repositories, using your favourite package manager. See the MeqTrees [[Downloading]] page for details. 
 
 For unsupported systems, it is fairly straightforward to install it as source code from our svn repository. It's pure Python -- thus no compilation is required -- but you will need to install a number of prerequisite packages first. See attachment:README for details. 

@@ -2,7 +2,7 @@
 
 ## Funklet
 
-A Funklet is a general parameterization for a meqparm. At this moment only the ["Polc"] and the [[PolcLog|PolcLog]] are available.  
+A Funklet is a general parameterization for a meqparm. At this moment only the [[Polc]] and the [[PolcLog|PolcLog]] are available.  
 
 For reference: the polc coeff have the following meaning: 
 

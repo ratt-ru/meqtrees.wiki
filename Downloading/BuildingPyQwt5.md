@@ -1,5 +1,5 @@
 
-You can bypass the 32 bit Ubuntu 9.10 bug for PyQwt5 mentioned on the ["Downloading"] page by building PyQwt5 from source as follows: 
+You can bypass the 32 bit Ubuntu 9.10 bug for PyQwt5 mentioned on the [[Downloading]] page by building PyQwt5 from source as follows: 
 
 
 [[!format txt """
