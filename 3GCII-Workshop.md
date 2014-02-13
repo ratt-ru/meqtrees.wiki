@@ -115,7 +115,7 @@ Link to memos mentioned by Tony in the discussion: [[http://astro.berkeley.edu/~
 
 ### Friday, Sep 30 (Wrapping Up Day)
 
-[[[BatchMode.pdf]] Oleg Smirnov: [[MeqTrees|Home]] Batch Mode: A Short Tutorial] 
+[[[BatchMode.pdf|BatchMode.pdf]] Oleg Smirnov: [[MeqTrees|Home]] Batch Mode: A Short Tutorial] 
 
 [[Stephen Bourke: Summary of beam measurement issues|Bourke_Summary_Measuring.pdf]] [[[Bourke_MeasSummaryNotes.txt]] Additional Information / Notes] 
 

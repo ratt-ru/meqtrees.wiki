@@ -79,4 +79,4 @@ Apply this Jones to your sources to introduce a conjugate w-term, which will mak
 
 ### Read a simple text file (Rense)
 
-If you have data in a text file that you want to use as input for your tree, you can use [[PyNode|PyNode]] to write your own import node. The file [[readspec.py]] contains such a [[PyNode|PyNode]]. It reads a file that contains one _x_ column and a number of _y_ columns 
+If you have data in a text file that you want to use as input for your tree, you can use [[PyNode|PyNode]] to write your own import node. The file [[readspec.py|readspec.py]] contains such a [[PyNode|PyNode]]. It reads a file that contains one _x_ column and a number of _y_ columns 

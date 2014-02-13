@@ -16,7 +16,7 @@
 * [[!format txt """
 # apt-get install joe nedit hdparm autofs
 """]]
-Use this `/etc/hdparm.conf`: [[hdparm.conf]] 
+Use this `/etc/hdparm.conf`: [[hdparm.conf|hdparm.conf]] 
 
 Put this in /etc/fstab: 
 

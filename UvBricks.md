@@ -5,4 +5,4 @@ A [[MeqTree|MeqTree]] containg the MeqUVBrick and the MeqUVInterpol: [[UVBrick_t
 
 Mapping the Request Cells onto the UVImage: [[UVBrick_interpolation.eps]] 
 
-The UVBrick is described in more detail in the following document: [[UVBrick.pdf]] 
+The UVBrick is described in more detail in the following document: [[UVBrick.pdf|UVBrick.pdf]] 

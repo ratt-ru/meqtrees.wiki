@@ -6,7 +6,7 @@ PDF presentation: [[[MCCTNancay-Alessio_20091009.pdf]] Plotting with [[PyPlotter
 
 Here is the basic package for [[PyPlotter|PyPlotter]] (provided by Alessio - README file inside) : [[[PyNodevisualizationsources.zip]] [[PyNode|PyNode]] Visualization Basic Package (zip file)] 
 
-Here is some documentation: [[[MCCTNancay-PyNodeDoc.pdf]] Brief introduction Note to [[PyNode|PyNode]] Visualization (Alessio)] 
+Here is some documentation: [[[MCCTNancay-PyNodeDoc.pdf|MCCTNancay-PyNodeDoc.pdf]] Brief introduction Note to [[PyNode|PyNode]] Visualization (Alessio)] 
 
 Here is some more documentation: [[[MCCTNancay-Alessio_20091009.pdf]] [[PyNode|PyNode]] Plotter Mark I.1 update (Alessio)] 
 

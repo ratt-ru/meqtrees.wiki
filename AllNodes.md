@@ -74,8 +74,8 @@ Below is a table of all node classes in the system. For each node the following 
  **[[CoordinateNodes|CoordinateNodes]]** ||||
  [[MeqAzEl|MeqAzEl]]  |  2+  |  calculate Azimuth and Elevation from RA and DEC  | ["[[MeqAzEl|MeqAzEl]].py"] 
  [[MeqCoordTransform|MeqCoordTransform]]  |  2  |  transforms coordinates 
- MeqLMN  |  .  |  Calculate L, M, N from RA and DEC  |  [[MeqLMRaDec.py]] 
- [[MeqLMRaDec]]  |  2  |  calculate RA, DEC from L and M  | [[MeqLMRaDec.py]]
+ MeqLMN  |  .  |  Calculate L, M, N from RA and DEC  |  [[MeqLMRaDec.py|MeqLMRaDec.py]] 
+ [[MeqLMRaDec]]  |  2  |  calculate RA, DEC from L and M  | [[MeqLMRaDec.py|MeqLMRaDec.py]]
  [wiki:MeqObjectRADec MeqObjectRADec]  |  0  |  Give RA,Dec of standard objects like SUN,MOON 
  [[MeqParAngle|MeqParAngle]]  |  2  |  calculate Parallactic Angle from RA and DEC  | ["[[MeqParAngle|MeqParAngle]].py"]
  MeqAzElRADec  |  2+  |  Calculates the RA,Dec given Az, El coordinates  |  ["[[MeqAzEl|MeqAzEl]]_to_[[RaDec|RaDec]].py"]

@@ -13,12 +13,12 @@
 
 **ADASS 2005** 
 
-   * _LOFAR Self-Calibration using a Local Sky Model_, R.J. Nijboer, J.E. Noordam, S.B. Yatawatta ([[Paper57.pdf]], [[Poster57.pdf]]) 
-   * _Meq Parm: Parameter handling in the Meq Tree system_, M. Mevius, O.M. Smirnov, J.E. Noordam ([[Paper78.pdf]]) 
-   * _Implementing arbitrary Measurement Equations with the Meq Tree module_, O.M. Smirnov, J.E. Noordam ([[Paper173.pdf]]) 
+   * _LOFAR Self-Calibration using a Local Sky Model_, R.J. Nijboer, J.E. Noordam, S.B. Yatawatta ([[Paper57.pdf|Paper57.pdf]], [[Poster57.pdf|Poster57.pdf]]) 
+   * _Meq Parm: Parameter handling in the Meq Tree system_, M. Mevius, O.M. Smirnov, J.E. Noordam ([[Paper78.pdf|Paper78.pdf]]) 
+   * _Implementing arbitrary Measurement Equations with the Meq Tree module_, O.M. Smirnov, J.E. Noordam ([[Paper173.pdf|Paper173.pdf]]) 
 **ADASS 2004** 
 
-   * _The LOFAR Global Sky Model: some design challenges_, O.M. Smirnov, J.E. Noordam ([[Paper018.pdf]]) 
+   * _The LOFAR Global Sky Model: some design challenges_, O.M. Smirnov, J.E. Noordam ([[Paper018.pdf|Paper018.pdf]]) 
 **SPIE 2004** 
 
    * _LOFAR Calibration Challenges_, J.E. Noordam ([[JEN_SPIE_2004.pdf]]) 

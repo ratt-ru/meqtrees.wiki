@@ -2,7 +2,7 @@
 
 ## Documentation & Tutorials
 
-New users should start with the animated [[Simulations Tutorial|http://www.astron.nl/meqwiki-data/doc/SiameseTutorial/meq.htm]]. A 2010 presentation ([[meqtrees-me.pdf]]) on MeqTrees and the Radio Interferometry Measurement Equation (RIME) can also provide a helpful introduction. 
+New users should start with the animated [[Simulations Tutorial|http://www.astron.nl/meqwiki-data/doc/SiameseTutorial/meq.htm]]. A 2010 presentation ([[meqtrees-me.pdf|meqtrees-me.pdf]]) on MeqTrees and the Radio Interferometry Measurement Equation (RIME) can also provide a helpful introduction. 
 
 Intermediate users can proceed to read our [wiki:[[ReferencePapers|ReferencePapers]] reference papers], and run the [wiki:OlegSmirnov/3C147CalibrationTutorial 3C147 Calibration Tutorial].  
 

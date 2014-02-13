@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The matrix-based Measurement Equation (ME) of a Generic Radio telescope (see Hamaker, Bregman and Sault 1996 [[HBS_one.pdf]]) grew out of design studies for the  aips++ data reduction package. A complete list of fundamental references is given on the [[RadioAstronomyMeasurementEquations|RadioAstronomyMeasurementEquations]] page. A slide presentation giving a summary of the Measurement Equation and its relationship to the MeqTrees software package is given here ([[meqs_overview.pdf]]). For those of you who suffer from insomnia, there is a multimedia audio/visual version of this presentation which is broken up into several parts. This part [[MeasurementEquation.mpeg]] describes the Measurement Equation and gives some historical context (see also the next section).  
+The matrix-based Measurement Equation (ME) of a Generic Radio telescope (see Hamaker, Bregman and Sault 1996 [[HBS_one.pdf]]) grew out of design studies for the  aips++ data reduction package. A complete list of fundamental references is given on the [[RadioAstronomyMeasurementEquations|RadioAstronomyMeasurementEquations]] page. A slide presentation giving a summary of the Measurement Equation and its relationship to the MeqTrees software package is given here ([[meqs_overview.pdf]]). For those of you who suffer from insomnia, there is a multimedia audio/visual version of this presentation which is broken up into several parts. This part [[MeasurementEquation.mpeg|MeasurementEquation.mpeg]] describes the Measurement Equation and gives some historical context (see also the next section).  
 
 
 ## Radio Telescope Calibration History According to JEN
@@ -38,7 +38,7 @@ Here is a mathematical expression  [[math_expression.png]]
 
 and here is the equivalent expression as a parsed mathematical tree. [[math_as_graph.png]] 
 
-Basically the numerical values and the methematical operatiors connecting them are converted into what is called a directed acyclic graph. The ideas behind this approach are discussed in the first section `Parse Trees' of this paper [[PARSETREES.pdf]] from which the two above diagrams are taken. 
+Basically the numerical values and the methematical operatiors connecting them are converted into what is called a directed acyclic graph. The ideas behind this approach are discussed in the first section `Parse Trees' of this paper [[PARSETREES.pdf|PARSETREES.pdf]] from which the two above diagrams are taken. 
 
 If the graph displayed in the above diagram was run in MeqTrees, a request would start at the root of the tree (the + operator at the top) and filter down to the leaves (the nodes with no children below them)  
 

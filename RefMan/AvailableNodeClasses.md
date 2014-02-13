@@ -144,10 +144,10 @@ These are based on the AIPS++ Measures, written by Wim Brouw.
 [[!table header="no" class="mointable" data="""
 **Node**  |  **nc**  |  **Description**  |  **Example Tree** 
  [[MeqAzEl|MeqAzEl]]  |  2+  |  calculate Azimuth and Elevation from RA and DEC  | ["[[MeqAzEl|MeqAzEl]].py"] 
- MeqLST  |  3  |  calculate Local Sidereal Time from Earth position xyz=tensor, or observatory='VLA'  |  [[MeqLST.py]]
+ MeqLST  |  3  |  calculate Local Sidereal Time from Earth position xyz=tensor, or observatory='VLA'  |  [[MeqLST.py|MeqLST.py]]
  [[MeqCoordTransform|MeqCoordTransform]]  |  2  |  transforms coordinates 
- MeqLMN  |  .  |  Calculate L, M, N from RA and DEC  |  [[MeqLMRaDec.py]] 
- [[MeqLMRaDec]]  |  2  |  calculate RA, DEC from L and M  | [[MeqLMRaDec.py]]
+ MeqLMN  |  .  |  Calculate L, M, N from RA and DEC  |  [[MeqLMRaDec.py|MeqLMRaDec.py]] 
+ [[MeqLMRaDec]]  |  2  |  calculate RA, DEC from L and M  | [[MeqLMRaDec.py|MeqLMRaDec.py]]
  [wiki:MeqObjectRADec MeqObjectRADec]  |  0  |  Give RA,Dec of standard objects like SUN,MOON 
  [[MeqParAngle|MeqParAngle]]  |  2  |  calculate Parallactic Angle from RA and DEC  | ["[[MeqParAngle|MeqParAngle]].py"]
  MeqRADec  |  2  |  Calculates the RA,Dec given Az, El coordinates 

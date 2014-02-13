@@ -9,4 +9,4 @@ observatory |  name of observatory
 
 The name of the observatory can presently be any one of ALMA ARECIBO ATCA BIMA CLRO DRAO DWL GB GBT GMRT IRAM PDB  IRAM_PDB JCMT MOPRA MOST NRAO12M NRAO_GBT PKS VLA VLBA WSRT.  
 
-See the [[MeqAzEl.py]] script for examples of using this node with either the `observatory' field or an ITRF (XYZ) equivalent. 
+See the [[MeqAzEl.py|MeqAzEl.py]] script for examples of using this node with either the `observatory' field or an ITRF (XYZ) equivalent. 
