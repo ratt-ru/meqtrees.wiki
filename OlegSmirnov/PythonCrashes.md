@@ -15,7 +15,7 @@ Well, it seems whenever a lot of publishing is going on, python eventually SEGVs
 
 ### 13/12/05: Rebuilding the toolchain
 
-As of 13/12/05: I'm going to rebuild the entire toolchain from scratch, with gcc-3.4. See .[[/RebuildingPythonNotes|OlegSmirnov/PythonCrashes/RebuildingPythonNotes]] for config/build details. 
+As of 13/12/05: I'm going to rebuild the entire toolchain from scratch, with gcc-3.4. See .[[RebuildingPythonNotes|RebuildingPythonNotes]] for config/build details. 
 
 13/12/05: didn't help. Will now rebuild Python with debugging support, and try to valgrind the problem. 
 
@@ -31,13 +31,13 @@ $ export PYTHONPATH=~/alt/LOFAR/installed/symlinked/libexec/python $ /usr/local/
             * ~/alt/LOFAR/installed/symlinked/bin/meqbrowser.py 
 }}} 
 
-This aborts when a kernel connects, see .[[/AbortLog|OlegSmirnov/PythonCrashes/AbortLog]]. QCustomEvent() is up in the stack somewhere, will look into it later. 
+This aborts when a kernel connects, see .[[AbortLog|AbortLog]]. QCustomEvent() is up in the stack somewhere, will look into it later. 
 
 Now, let's try a debug build with Qt-3.3.2, sip-4.1.1 and [[PyQt|PyQt]]-3.13. 
 
 * no more crashes on startup 
-* valgrind detects some errors in scintilla when loading document, and when finished compiling TDL script. see .[[/ScintillaError|OlegSmirnov/PythonCrashes/ScintillaError]], Error 1 and 2. Mostly mismatched new/new [] and delete/delete []. 
-* Further along, I finally see a SEGV in sip/![[PyQt|PyQt]]: .[[/PyQtErrors|OlegSmirnov/PythonCrashes/PyQtErrors]]. Unfortunately, being an older version of sip, this is not a bug I can report... 
+* valgrind detects some errors in scintilla when loading document, and when finished compiling TDL script. see .[[ScintillaError|ScintillaError]], Error 1 and 2. Mostly mismatched new/new [] and delete/delete []. 
+* Further along, I finally see a SEGV in sip/![[PyQt|PyQt]]: .[[PyQtErrors|PyQtErrors]]. Unfortunately, being an older version of sip, this is not a bug I can report... 
 Next step: trying the same with QScintilla-1.65 built from source: 
 
 * Run `/usr/local/qt-x.y.z/bin/qmake qscintilla.pro` to configure, then make && make install. 
@@ -71,7 +71,7 @@ Further steps: three things to explore.
 ### add library dir to /etc/ld.so.conf
 # echo /usr/share/qt3/lib >> /etc/ld.so.conf
 # ldconfig
-"""]]Stress test result: falls over quickly (after one or two minutes running a phase solution). Thing to do now: 2.1. Run browser with stock newer sip/qt against valgrind addrcheck with python-related suppressions enabled. Result: found error in python from within OCTOPython, see .[[/CreatePyObject|OlegSmirnov/PythonCrashes/CreatePyObject]]! Damn, this appears to look the same as the original crash, a corrupt python heap. So much for that, giving up on the newer Qts and sips for now. 2.2. Reinstall older sip/pyqt (Qt-3.3.2, sip-4.1.1, [[PyQt|PyQt]]-3.13, follow same procedure as above) and stress-test. Result: SEGV in hashtable again! See stack here: .[[/HashTableSegv|OlegSmirnov/PythonCrashes/HashTableSegv]]. May be a gcc-lib bug, but I think it's in CountedRef -- fixed now. Stress-test again, result: no, crashes in the same place again. On further consideration, there may be more subtle mt problems in ref -- see [[http://lofar9.astron.nl/bugzilla/show_bug.cgi?id=300|http://lofar9.astron.nl/bugzilla/show_bug.cgi?id=300]] -- but I just don't see these scenarios arising here. Next step: rebuild with the standard allocator and run with valgrind. Result: no errors, stress test successful. May indicate a bug in the g++ mt_alloc implementation. Will switch to standard allocator and try again, perhaps switch everything back to standard allocator full-time? 
+"""]]Stress test result: falls over quickly (after one or two minutes running a phase solution). Thing to do now: 2.1. Run browser with stock newer sip/qt against valgrind addrcheck with python-related suppressions enabled. Result: found error in python from within OCTOPython, see .[[CreatePyObject|CreatePyObject]]! Damn, this appears to look the same as the original crash, a corrupt python heap. So much for that, giving up on the newer Qts and sips for now. 2.2. Reinstall older sip/pyqt (Qt-3.3.2, sip-4.1.1, [[PyQt|PyQt]]-3.13, follow same procedure as above) and stress-test. Result: SEGV in hashtable again! See stack here: .[[HashTableSegv|HashTableSegv]]. May be a gcc-lib bug, but I think it's in CountedRef -- fixed now. Stress-test again, result: no, crashes in the same place again. On further consideration, there may be more subtle mt problems in ref -- see [[http://lofar9.astron.nl/bugzilla/show_bug.cgi?id=300|http://lofar9.astron.nl/bugzilla/show_bug.cgi?id=300]] -- but I just don't see these scenarios arising here. Next step: rebuild with the standard allocator and run with valgrind. Result: no errors, stress test successful. May indicate a bug in the g++ mt_alloc implementation. Will switch to standard allocator and try again, perhaps switch everything back to standard allocator full-time? 
 2: Run browser build against python-2.3.5-debug and older sip/pyqt with valgrind (addrcheck tool) and look where the heap is corrupted. Result: no crash yet but it runs too slow, if the bug in 2.2 is the cause, then valgrind may upset the thread timing so much it will never hit the bug... 
 
 3. Run browser build against python-2.3.5-debug and newer sip/pyqt with valgrind, and try to figure out what the pyqt problem is, because then we can report it at least. Check if maybe it is only present with Debian's qt-3.3.4 and not qt-3.3.5?? 

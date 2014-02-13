@@ -62,7 +62,7 @@ Thanks to Iniyan for posting the above error warning on his web site!
 The procedure is similar to (and even slightly simpler than) that outlined for 10.04 below. Install the (11.04) binaries as above. Then, you will only need to install the following packages: 
 
 * ` sudo apt-get install subversion g++ make cmake libblas-dev liblapack-dev libfftw3-dev libcfitsio3-dev python-scipy` 
-Once you have the sources checked out ([[BuildingTimba/CheckingOut|BuildingTimba/CheckingOut]]), simply do 
+Once you have the sources checked out ([[CheckingOut|CheckingOut]]), simply do 
 
 * ```
 $ cd Timba
@@ -93,7 +93,7 @@ This recipe assumes a fresh Ubuntu 10.04 (64-bit) installation of MeqTrees 1.2 o
 
 (If you don't have subversion then `sudo apt-get install subversion`). 
 
-Once that's done, check out the source code from the svn repository following this page: [[BuildingTimba/CheckingOut|BuildingTimba/CheckingOut]]. 
+Once that's done, check out the source code from the svn repository following this page: [[CheckingOut|CheckingOut]]. 
 
 Then install the following (NB: if the command below complains that `libboost-python1.40.0` is not found, try 1.42.0 instead): 
 
@@ -197,7 +197,7 @@ and put it, say, /usr/local/bin.
 
 (By the way, if your Timba/autoconf_share/variants script says that you will be using ccache make sure that you have it installed! Otherwise lofarconf will fail with entirely misleading errors that it can't make pthreads work properly!) 
 
-As above I still had to compile [[PyQwt4|PyQwt4]].2.2 and Blitz manually. Ubuntu V7.10 does come with a [[PyQwt4|PyQwt4]].2.3 package but we can't use it because it was compiled without numarray support, only Numeric and numpy. See the [[/RequiredSoftware|BuildingTimba/UbuntuLinuxNotes/RequiredSoftware]] page for notes about a fix you should put into [[PyQwt4|PyQwt4]].2.2. Unfortunately one can't directly compile the source code for [[PyQwt4|PyQwt4]].2.3 because it requires a later version of 'sip' than is provided by the package manager in this version of Ubuntu.   
+As above I still had to compile [[PyQwt4|PyQwt4]].2.2 and Blitz manually. Ubuntu V7.10 does come with a [[PyQwt4|PyQwt4]].2.3 package but we can't use it because it was compiled without numarray support, only Numeric and numpy. See the [[RequiredSoftware|RequiredSoftware]] page for notes about a fix you should put into [[PyQwt4|PyQwt4]].2.2. Unfortunately one can't directly compile the source code for [[PyQwt4|PyQwt4]].2.3 because it requires a later version of 'sip' than is provided by the package manager in this version of Ubuntu.   
 
 Recently I've also upgraded my aips++ on 32 bit Ubuntu to V 19.1980. Most things would compile but occasionally I would get errors when linking of the form: 
 ```
@@ -214,7 +214,7 @@ This turns out to be a g++ 3.4 bug. The way to get around it is to build and ins
 
 June 2007: I installed a 64-bit Ubuntu Linux V7.04 on my home machine (HP AMD-64 athlon dual 4200+ processors) after some serious head banging. This version comes with python 2.5.1 so I'm a bit ahead of the curve ... Note that since the Timba system makes extensive use of the Qt widget set you should install Kubuntu - this variant comes with the KDE desktop as the default; then most Qt related packages will be automagically installed for you. 
 
-The only packages I had to install manually were PyQwt4.2.2 and Blitz++ 0.9. The Ubuntu 'Synaptic' package manager was a big help in finding the packages I needed to get things  up and running. I end up with basically the same package configuration as is given in the [[/ScientificLinuxNotes|BuildingTimba/UbuntuLinuxNotes/ScientificLinuxNotes]] page. Of course, aips++ was the usual pain-in-the-butt; I could compile V19.1556 but glish would always hang at start up (glish is still needed for aips++ imaging etc) -  somehow it could not digest the tcl-tk libraries supplied with ubuntu. My final solution was just to tarball up the entire working aips++ that I had on my AMD opteron computer at work, after first putting the pgplot and tcl-tk shared libraries from the AMD opteron in /aips++/linux_gnu/lib. I then downloaded the whole thing into the local /aips++ directory, and amazingly the whole thing basically 'just worked'. 
+The only packages I had to install manually were PyQwt4.2.2 and Blitz++ 0.9. The Ubuntu 'Synaptic' package manager was a big help in finding the packages I needed to get things  up and running. I end up with basically the same package configuration as is given in the [[ScientificLinuxNotes|ScientificLinuxNotes]] page. Of course, aips++ was the usual pain-in-the-butt; I could compile V19.1556 but glish would always hang at start up (glish is still needed for aips++ imaging etc) -  somehow it could not digest the tcl-tk libraries supplied with ubuntu. My final solution was just to tarball up the entire working aips++ that I had on my AMD opteron computer at work, after first putting the pgplot and tcl-tk shared libraries from the AMD opteron in /aips++/linux_gnu/lib. I then downloaded the whole thing into the local /aips++ directory, and amazingly the whole thing basically 'just worked'. 
 
 Kumar Golap suggested that the glish tcl/tk `freezeup' could be solved by compiling these libraries with threading disabled, but that didn't seem to help. Of course Oleg has provided the answer - just start up glish without tk - e.g . glish -notk,  et. voila 
 

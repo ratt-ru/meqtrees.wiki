@@ -10,7 +10,7 @@ Since Python is no nicely extensible, a few cleverly-written classes would allow
 * LSM source models can be implemented as libraries of Python functions that define source trees. 
 * Simplifies node naming -- the tree generator can take care of most of the details. 
 * Information on high-level tree structure (concepts like "peeling units", "predict branches", etc.) is available in the script itself, and may be stored in the forest state as well. This simplifies the job of a tree visualizer. 
-Some code examples to focus the discussion follow. A more complete working example can be found here: [[TreeDefinitionLanguage/InitialWorkingExample|TreeDefinitionLanguage/InitialWorkingExample]]. A prototype can currently be found in cvs as `Timba/TreeGen/src/TreeGen.py`, this contains the python code needed to implement the language, plus the working example (after the `if __name_ == 'main':` statement.) 
+Some code examples to focus the discussion follow. A more complete working example can be found here: [[InitialWorkingExample|InitialWorkingExample]]. A prototype can currently be found in cvs as `Timba/TreeGen/src/TreeGen.py`, this contains the python code needed to implement the language, plus the working example (after the `if __name_ == 'main':` statement.) 
 
 Here's a "peeling unit" implementing  a shift/solve/subtract sequence: 
 

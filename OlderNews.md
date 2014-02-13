@@ -12,7 +12,7 @@
 
 01/05/2006 OMS: Started a page for a [[MeqParmWishlist|MeqParmWishlist]], to discuss improvements to [[MeqParm|MeqParm]]. 
 
-19/04/2006 MM: I installed parmdb, you need to install the package yourself. See [[BuildingTimba/ActualBuild|BuildingTimba/ActualBuild]] or ["BuildingTimba/Rebuilding"] for details how to do this. You will also need to reconfigure. After rebuilding your old [[ParmTables|ParmTables]] will not be valid anymore. 
+19/04/2006 MM: I installed parmdb, you need to install the package yourself. See [[ActualBuild|ActualBuild]] or ["BuildingTimba/Rebuilding"] for details how to do this. You will also need to reconfigure. After rebuilding your old [[ParmTables|ParmTables]] will not be valid anymore. 
 
 07/04/2006 OMS: I have started a page on [[ClarSimulations|ClarSimulations]]. 
 
@@ -24,7 +24,7 @@
 
 15/12/2005 OMS: I have settled on a more or less stable combination of libraries, browser should be ok on our machines. FYR, the following were downgraded: Qt-3.3.2, sip-4.1.1, PyQt-3.13 (these are interdependent so need to be downgraded and upgraded en masse). QScintilla upgraded to 1.65. PyQwt stays at 4.2. Will wait for bugfixes in newer PyQt. 
 
-05/12/2005 OMS: **Problems with recent versions of PyQt**. We've had some stability problems with the latest versions of python2.3 and PyQt, at least those in the Debian testing branch. I've implemented a workaround on lofar9/10/birch, but please report to me if your browser falls over spontaneously. For those of you setting up your own machines, see my comments here: [[OlegSmirnov/PythonCrashes|OlegSmirnov/PythonCrashes]]. 
+05/12/2005 OMS: **Problems with recent versions of PyQt**. We've had some stability problems with the latest versions of python2.3 and PyQt, at least those in the Debian testing branch. I've implemented a workaround on lofar9/10/birch, but please report to me if your browser falls over spontaneously. For those of you setting up your own machines, see my comments here: [[PythonCrashes|PythonCrashes]]. 
 
 01/12/2005 OMS: `cedar` is down for now, don't use it, and remove it from your `.distcc/hosts` files. 
 

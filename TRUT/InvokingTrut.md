@@ -49,7 +49,7 @@ By default, testing is non-persistent --- `trut` stops as soon as it encounters 
 * **-p2**: persist with top-level tests in each `TRUT` file regardless of error 
 * **-p3**: persist with sub-tests 
 * etc. 
-Since test specifications are hierarchical (see .[[/WritingTrutFiles|TRUT/InvokingTrut/WritingTrutFiles]]), so are persistence levels. 
+Since test specifications are hierarchical (see .[[WritingTrutFiles|WritingTrutFiles]]), so are persistence levels. 
 
 
 ## -dContext=level: Debugging messages

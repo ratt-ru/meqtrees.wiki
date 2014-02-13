@@ -25,7 +25,7 @@ This project was aimed at demonstrating the advantages of ME-based calibration, 
 
 A summary of the results was presented at the "Imaging and Calibration Algorithms for EVLA, e-MERLIN and ALMA" workshop ([[Oxford, Dec 2008|http://astrowiki.physics.ox.ac.uk/cgi-bin/twiki/view/Algorithms2008/WebHome]]), at the first LOFAR Data Processing School ([[Dwingeloo, Feb 2008|http://usg.lofar.org/workshop/]]), and at an ASTRON Astrolunch (Dec 2008). Here's a PDF of the [[presentation.|beat_newstar.pdf]] 
 
-Detailed logs of the project may be found here: [[OlegSmirnov/CalibrationEfforts|OlegSmirnov/CalibrationEfforts]]. 
+Detailed logs of the project may be found here: [[CalibrationEfforts|CalibrationEfforts]]. 
 
 
 # Focal Plane Array Simulations

@@ -2,7 +2,7 @@
 
 ## Day 1
 
-attachment:[[MeqTreeWorkshop2006/WorkshopPresentations/GettingStarted|MeqTreeWorkshop2006/WorkshopPresentations/GettingStarted]].pdf 
+attachment:[[GettingStarted|GettingStarted]].pdf 
 
 [[MeqTreeWorkshop2006/WorkshopPresentations/WorkingWithMSs.pdf]]  
 
@@ -43,13 +43,13 @@ Exercises only. The ionosphere exercise scripts are [[here|http://lofar9.astron.
 
 ## Day 6
 
-attachment:[[MeqTreeWorkshop2006/WorkshopPresentations/SolvingCalibrationAndCorrections|MeqTreeWorkshop2006/WorkshopPresentations/SolvingCalibrationAndCorrections]].pdf   
+attachment:[[SolvingCalibrationAndCorrections|SolvingCalibrationAndCorrections]].pdf   
 
 Maaijke's Parm demos are [[here|http://lofar9.astron.nl/websvn/listing.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2FWH%2Fcontrib%2FMXM%2Fdemo%2F&rev=0&sc=0]]. The phase calibration demos are [[here|http://lofar9.astron.nl/websvn/listing.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2FWH%2Fcontrib%2FOMS%2Ffringes%2F&rev=0&sc=0]]. 
 
 
 ## Day 7
 
-attachment:[[MeqTreeWorkshop2006/WorkshopPresentations/MixedBagDay|MeqTreeWorkshop2006/WorkshopPresentations/MixedBagDay]].pdf 
+attachment:[[MixedBagDay|MixedBagDay]].pdf 
 
 [[ Demo scripts, days 6/7|http://lofar9.astron.nl/websvn/listing.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2006%2FDay6%2F&rev=0&sc=0]] 

@@ -25,6 +25,6 @@ A Wiki is a collaborative site, anyone can contribute and share:
 * Create a link to another page with joined capitalized words (like [[WikiSandBox|WikiSandBox]]) or with `["quoted words in brackets"]` 
 * Search for page titles or text within pages using the search box at the top of any page 
 * See [[HelpForBeginners|HelpForBeginners]] to get you going, [[HelpContents|HelpContents]] for all help pages. 
-To learn more about what a [[WikiWikiWeb|WikiWikiWeb]] is, read about [[!MoinMoin WhyWikiWorks desc="WhyWikiWorks"]] and the [[!MoinMoin WikiNature desc="WikiNature"]]. Also, consult the [[HelpMiscellaneous/FrequentlyAskedQuestions|HelpMiscellaneous/FrequentlyAskedQuestions]] page.  
+To learn more about what a [[WikiWikiWeb|WikiWikiWeb]] is, read about [[!MoinMoin WhyWikiWorks desc="WhyWikiWorks"]] and the [[!MoinMoin WikiNature desc="WikiNature"]]. Also, consult the [[FrequentlyAskedQuestions|FrequentlyAskedQuestions]] page.  
 
 This wiki is powered by [[MoinMoin|MoinMoin]]. 

@@ -33,31 +33,31 @@ This page is a running log of my activities. I'm also breaking out specific proj
 
 **09/10/2009**: [[http://www.astron.nl/meqwiki-data/users/oms/purrlog-SkyJonesVis/|http://www.astron.nl/meqwiki-data/users/oms/purrlog-SkyJonesVis/]] 
 
-**16/06/2009**: [[OlegSmirnov/DependencyActionItems|OlegSmirnov/DependencyActionItems]] 
+**16/06/2009**: [[DependencyActionItems|DependencyActionItems]] 
 
-**08/06/2009**: [[OlegSmirnov/PurrInstallationNotes|OlegSmirnov/PurrInstallationNotes]] 
+**08/06/2009**: [[PurrInstallationNotes|PurrInstallationNotes]] 
 
-**30/03/2009**: [[OlegSmirnov/UvBrickValidation|OlegSmirnov/UvBrickValidation]]. 
+**30/03/2009**: [[UvBrickValidation|UvBrickValidation]]. 
 
-**12/03/2009**: [[OlegSmirnov/OxfordWorkshopNotes|OlegSmirnov/OxfordWorkshopNotes]]. 
+**12/03/2009**: [[OxfordWorkshopNotes|OxfordWorkshopNotes]]. 
 
-**16/12/2008**: [[OlegSmirnov/NewRepositoryLayout|OlegSmirnov/NewRepositoryLayout]], [[OlegSmirnov/DocumentationListForMarch|OlegSmirnov/DocumentationListForMarch]]. 
+**16/12/2008**: [[NewRepositoryLayout|NewRepositoryLayout]], [[DocumentationListForMarch|DocumentationListForMarch]]. 
 
 **25/11/2008**: Need a [[VellsLabelingScheme|VellsLabelingScheme]] for plotters. 
 
 **07/10/2008**: Beginning [[CalicoDocumentation|CalicoDocumentation]]. 
 
-**18/09/2008**: Renewed [[OlegSmirnov/CalibrationEfforts|OlegSmirnov/CalibrationEfforts]] 
+**18/09/2008**: Renewed [[CalibrationEfforts|CalibrationEfforts]] 
 
 **7/07/2008**: Added the makems tool, build instructions here: [[BuildingMakeMs|BuildingMakeMs]]. 
 
 **2/06/2008**: Moving to casacore: [[LinkingWithCasaCore|LinkingWithCasaCore]] 
 
-**21/06/2007**: Started a page on [[FrameWorks/StandardContracts|FrameWorks/StandardContracts]]. 
+**21/06/2007**: Started a page on [[StandardContracts|StandardContracts]]. 
 
 **07/06/2007**: Revised handling of [[TdlOptions|TdlOptions]]. 
 
-**16/03/2007**: Started [[FloptixProject/ResultsLog|FloptixProject/ResultsLog]]. 
+**16/03/2007**: Started [[ResultsLog|ResultsLog]]. 
 
 **11/02/2007**: Started [[LsmWishList|LsmWishList]]. 
 

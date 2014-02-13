@@ -20,7 +20,7 @@ From this point on, the global variables of your script will include `some_value
 
 # Declaring options
 
-This is a very brief description, more details about declaring options are here: [[TdlOptions/DeclaringOptions|TdlOptions/DeclaringOptions]]. 
+This is a very brief description, more details about declaring options are here: [[DeclaringOptions|DeclaringOptions]]. 
 
 The TDL![[CompileOption|CompileOption]]() and TDL![[RuntimeOption|RuntimeOption]]() functions require at least three arguments: 
 
@@ -34,7 +34,7 @@ At the moment there are basically only three types of options:
 * File or directory selector. Pass in a TDL![[DirSelect|DirSelect]]() or TDL![[FileSelect|FileSelect]]() object as the third value.  
 Note that all calls to TDL![[CompileOption|CompileOption]]()s must be invoked at the global level of your script. This is because all compile-time options must be set up as soon as the script is imported. TDL![[RuntimeOptions|RuntimeOptions]]() are usually  at the global level, but can also be called from within `_define_forest()`. This is handy when the available set of runtime options depends on what compile-time options are selected. 
 
-More details about declaring options: [[TdlOptions/DeclaringOptions|TdlOptions/DeclaringOptions]]. 
+More details about declaring options: [[DeclaringOptions|DeclaringOptions]]. 
 
 
 ## Mandatory vs. non-mandatory options
@@ -124,7 +124,7 @@ This approach --- returning lists of options, as opposed to declaring the option
 
 # Smart options
 
-You can have your options interact with each other. For example, it is possible to show and hide some options based on the values of other options. More details here: .[[/SmartOptions|TdlDocumentation/TdlOptions/SmartOptions]]. 
+You can have your options interact with each other. For example, it is possible to show and hide some options based on the values of other options. More details here: .[[SmartOptions|SmartOptions]]. 
 
 
 # The .tdl.conf file

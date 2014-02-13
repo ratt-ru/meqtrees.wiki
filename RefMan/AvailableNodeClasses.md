@@ -1,5 +1,5 @@
 
-This list of all available MeqTree node classes is a small Reference Manual on its own, perhaps in combination with the .[[/NodeBehaviour|RefMan/AvailableNodeClasses/NodeBehaviour]]. The main MeqTree functions may be gleaned from the node categories below, each of which has a terse summary of essential information. In addition, there are numerous links to pages with more detailed information per category and per node, and also to demonstration scripts.  
+This list of all available MeqTree node classes is a small Reference Manual on its own, perhaps in combination with the .[[NodeBehaviour|NodeBehaviour]]. The main MeqTree functions may be gleaned from the node categories below, each of which has a terse summary of essential information. In addition, there are numerous links to pages with more detailed information per category and per node, and also to demonstration scripts.  
 
 
 ## Leaf nodes (no children)
@@ -25,7 +25,7 @@ NB: The various interface nodes with FITS images (see [[MeqImage|MeqImage]]) are
 
 ## Unary math operations (one child).
 
-The operation is performed on each cell. An illegal operation (e.g. sqrt(-1)) produces a NaN (Not A Number) for that cell, which is then carried all the way downstream (i.e. towards the root of the tree). It does NOT produce a FAIL. See also [[RefMan/UnaryMathNodes|RefMan/UnaryMathNodes]].  
+The operation is performed on each cell. An illegal operation (e.g. sqrt(-1)) produces a NaN (Not A Number) for that cell, which is then carried all the way downstream (i.e. towards the root of the tree). It does NOT produce a FAIL. See also [[UnaryMathNodes|UnaryMathNodes]].  
 [[!table header="no" class="mointable" data="""
 **Node**  |  **nc**  |  **Description**  |  **Example Tree** 
  MeqAbs  |  1  |  abs(z) 

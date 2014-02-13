@@ -26,7 +26,7 @@ output mapping
 
 
 
-The inner mapping, i.e. between [[VisTiles|VisTiles]] and [[VellSets|VellSets]], is determined by the state records of [[MeqSink|MeqSink]] and [[MeqSpigot|MeqSpigot]] nodes. These can be configured to work with any column of the tile (DATA, PREDICT, RESIDUALS), and to treat correlations and flags in various interesting ways. See [[MeqSink/MeqSpigot|MeqSink/MeqSpigot]] for details. This page only deals with the outer mapping of [[VisTiles|VisTiles]] to/from MSs. 
+The inner mapping, i.e. between [[VisTiles|VisTiles]] and [[VellSets|VellSets]], is determined by the state records of [[MeqSink|MeqSink]] and [[MeqSpigot|MeqSpigot]] nodes. These can be configured to work with any column of the tile (DATA, PREDICT, RESIDUALS), and to treat correlations and flags in various interesting ways. See [[MeqSpigot|MeqSpigot]] for details. This page only deals with the outer mapping of [[VisTiles|VisTiles]] to/from MSs. 
 
 
 ## Event Channels

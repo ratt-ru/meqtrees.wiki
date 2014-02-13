@@ -2,7 +2,7 @@
 
 # Jones Matrix Repository
 
-This is a repository of Jones Matrices compatible with the Siamese simulations framework. All these modules obey the Siamese Standard Contracts: [[FrameWorks/StandardContracts|FrameWorks/StandardContracts]]. Any external module obeying the standard contracts can be straightforwardly plugged into Siamese to create a new simulator or extend an existing one. 
+This is a repository of Jones Matrices compatible with the Siamese simulations framework. All these modules obey the Siamese Standard Contracts: [[StandardContracts|StandardContracts]]. Any external module obeying the standard contracts can be straightforwardly plugged into Siamese to create a new simulator or extend an existing one. 
 
 
 

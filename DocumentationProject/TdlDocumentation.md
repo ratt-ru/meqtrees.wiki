@@ -6,4 +6,4 @@ In the meantime, miscellaneous documents are collected here:
 
 ## Searching for nodes in a tree
 
-.[[/SearchingForNodes|DocumentationProject/TdlDocumentation/SearchingForNodes]] 
+.[[SearchingForNodes|SearchingForNodes]] 

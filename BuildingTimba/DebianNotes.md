@@ -2,7 +2,7 @@
 
 # 2010: Debian Lenny, MeqTrees 1.1
 
-On Lenny, just proceed as per Ubuntu 8.10: [[BuildingTimba/UbuntuLinuxNotes|BuildingTimba/UbuntuLinuxNotes]]. 
+On Lenny, just proceed as per Ubuntu 8.10: [[UbuntuLinuxNotes|UbuntuLinuxNotes]]. 
 
 
 # Pre-2010 versions (Debian Etch, MeqTrees prior to 1.1)
@@ -16,7 +16,7 @@ This information is badly out of date, kept here for historical purposes only:
 Packages can come from sarge or etch as you prefer, though try not to mix them (e.g. I have found that "testing" autoconf is not compatible with "stable" m4, etc.). Since etch has been promoted to stable as of April 2007, I see no reason to use sarge anymore. Install the following packages. 
 
 * `make` `subversion` `g++-3.4` `m4` `autoconf` `automake1.9` `libtool` `libcfitsio3-dev` `fftw3-dev` `blitz++` `libqdbm-dev`. You can also try `g++-4.1` (as of revision 4338). 
-* if running under amd64, skip the installation of `blitz++` -- the Debian package is built without -fPIC, which makes it useless on amd64. Build your own blitz from source, it's easy: .[[/RequiredSoftware/BlitzBuildNotes|BuildingTimba/DebianNotes/RequiredSoftware/BlitzBuildNotes]].  
+* if running under amd64, skip the installation of `blitz++` -- the Debian package is built without -fPIC, which makes it useless on amd64. Build your own blitz from source, it's easy: .[[BlitzBuildNotes|BlitzBuildNotes]].  
 * `python2.3-dev` or `python2.4-dev`. Timba will work with either; if you're using Debian etch then I recommend 2.4. 
 * You need the lapack/blas libraries. These come in various flavours so things can get confusing, especially since both aips++ and python-numarray seem to require them. 
       * for starters, install `atlas3-base-dev atlas3-sse2-dev lapack3-dev` and try to build aips++/Timba. 

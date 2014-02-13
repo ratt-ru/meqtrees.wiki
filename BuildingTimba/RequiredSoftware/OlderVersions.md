@@ -16,7 +16,7 @@ This information only applies if you want to build Timba prior to svn revision 7
       * LAPACK3 and BLAS libraries and headers (Debian packages: either lapack3-dev blas-dev, or atlas3-base atlas3-base-dev atlas3-headers atlas3-sse2-dev) will be required by AIPS++ and casacore 
 * CFITSIO 2.x or 3.x (Debian packages libcfitsio-dev libcfitsio2/3) is required both by casacore and AIPS++ and by Timba. 3.x is preferred. 
 * fftw 3.x ([[http://www.fftw.org/|http://www.fftw.org/]]) (Debian packages: fftw3 fftw3-dev) 
-* Blitz++ 0.8 or higher ([[http://sourceforge.net/projects/blitz/|http://sourceforge.net/projects/blitz/]]) (Debian package blitz++). If you build blitz++ from source, please refer to .[[/BlitzBuildNotes|BuildingTimba/RequiredSoftware/OlderVersions/BlitzBuildNotes]]. Note that as of May 2007, the Debian amd64 version of  blitz++ (0.9-x) is **NOT** suitable for building Timba, as it was compiled without the -fPIC flag. You will have to build blitz++ from source if you're running amd64. 
+* Blitz++ 0.8 or higher ([[http://sourceforge.net/projects/blitz/|http://sourceforge.net/projects/blitz/]]) (Debian package blitz++). If you build blitz++ from source, please refer to .[[BlitzBuildNotes|BlitzBuildNotes]]. Note that as of May 2007, the Debian amd64 version of  blitz++ (0.9-x) is **NOT** suitable for building Timba, as it was compiled without the -fPIC flag. You will have to build blitz++ from source if you're running amd64. 
 * Qdbm ([[http://qdbm.sourceforge.net/|http://qdbm.sourceforge.net/]]) libraries and headers. (Debian packages: libqdbm-dev.) 
 
 ### Python and friends (only applicable to versions prior to r7155)
@@ -92,6 +92,6 @@ except:
 ```
 * VTK uses the GL graphics library to do the actual 3-D displays. Depending on your system you may need to make sure that your linux kernel is using the appropriate device drivers. 
 
-* Update for September 2008. I encountered some VTK 5.0 problems when I migrated the VTK code from using numarray to using numpy. Under VTK 5.0 if you select the option to show a 3-D display the VTK render window may try to overwrite the slider control window. This is annoying, but the problem goes away if you float the graphics display window from the meqbrowser. However if your version of linux comes with a VTK 5.2 package, you are in luck - things should work properly and its no longer necessary to do any of the above mentioned editing adjustments to python code. I've added instructions for building VTK5.2 from source to the [[BuildingTimba/InstallingVtk|BuildingTimba/InstallingVtk]] page. 
+* Update for September 2008. I encountered some VTK 5.0 problems when I migrated the VTK code from using numarray to using numpy. Under VTK 5.0 if you select the option to show a 3-D display the VTK render window may try to overwrite the slider control window. This is annoying, but the problem goes away if you float the graphics display window from the meqbrowser. However if your version of linux comes with a VTK 5.2 package, you are in luck - things should work properly and its no longer necessary to do any of the above mentioned editing adjustments to python code. I've added instructions for building VTK5.2 from source to the [[InstallingVtk|InstallingVtk]] page. 
 
-For more details (including building VTK from scratch), see [[BuildingTimba/InstallingVtk|BuildingTimba/InstallingVtk]]. 
+For more details (including building VTK from scratch), see [[InstallingVtk|InstallingVtk]]. 

@@ -13,7 +13,7 @@ In this example, we will reduce a 1.4GHz observation of 3C147. You can download 
 
    * [[ftp://ftp.astron.nl/pub/smirnov/3C147_spw0.MS.tgz|ftp://ftp.astron.nl/pub/smirnov/3C147_spw0.MS.tgz]]  
    * [[ftp://ftp.astron.nl/pub/smirnov/BAND0.MDL|ftp://ftp.astron.nl/pub/smirnov/BAND0.MDL]] 
-A complete log of my data reduction experiences can be found in [[OlegSmirnov/CalibrationEfforts|OlegSmirnov/CalibrationEfforts]] and ["OlegSmirnov/CalibrationEfforts/3C147_Band0"]. 
+A complete log of my data reduction experiences can be found in [[CalibrationEfforts|CalibrationEfforts]] and ["OlegSmirnov/CalibrationEfforts/3C147_Band0"]. 
 
 
 ## Prerequisites

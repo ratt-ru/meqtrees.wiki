@@ -6,7 +6,7 @@ The **version numbers** given here are those in use at time of writing. Later ve
 
 Our development machines (lofar9/10/cedar/birch) run an up-to-date version of  Debian/stable or testing, and most of these packages (with the exception of the ones marked with _***_ below) are available in Debian and can be installed in a snap with apt-get. Some specific (or patched) versions of packages are available in the Oxford repositories (see [[Downloading]]).  
 
-As of revision 7155 (15/09/2009), we have completely switched to a Qt4, and a cmake build environment (cmake was actually introduced somewhat earlier, at r6972). The prerequisites have therefore been simplified somewhat.  The old dependencies are listed on a separate page: .[[/OlderVersions|BuildingTimba/RequiredSoftware/OlderVersions]]. 
+As of revision 7155 (15/09/2009), we have completely switched to a Qt4, and a cmake build environment (cmake was actually introduced somewhat earlier, at r6972). The prerequisites have therefore been simplified somewhat.  The old dependencies are listed on a separate page: .[[OlderVersions|OlderVersions]]. 
 
 
 ## Prerequisites
@@ -21,7 +21,7 @@ As of revision 7155 (15/09/2009), we have completely switched to a Qt4, and a cm
       * LAPACK3 and BLAS libraries and headers (Debian packages: either lapack3-dev blas-dev, or atlas3-base atlas3-base-dev atlas3-headers atlas3-sse2-dev) will be required by casacore, but the installer should pull them in for you. 
 * CFITSIO 2.x or 3.x (Debian packages libcfitsio-dev libcfitsio2/3) is required both by casacore and AIPS++ and by Timba. 3.x is preferred. 
 * fftw 3.x ([[http://www.fftw.org/|http://www.fftw.org/]]) (Debian packages: fftw3 fftw3-dev) 
-* Blitz++ 0.8 or higher ([[http://sourceforge.net/projects/blitz/|http://sourceforge.net/projects/blitz/]]) (Debian package blitz++). If you build blitz++ from source, please refer to .[[/BlitzBuildNotes|BuildingTimba/RequiredSoftware/BlitzBuildNotes]]. Note that as of May 2007, the Debian amd64 version of  blitz++ (0.9-x) is **NOT** suitable for building Timba, as it was compiled without the -fPIC flag. You will have to build blitz++ from source if you're running amd64. 
+* Blitz++ 0.8 or higher ([[http://sourceforge.net/projects/blitz/|http://sourceforge.net/projects/blitz/]]) (Debian package blitz++). If you build blitz++ from source, please refer to .[[BlitzBuildNotes|BlitzBuildNotes]]. Note that as of May 2007, the Debian amd64 version of  blitz++ (0.9-x) is **NOT** suitable for building Timba, as it was compiled without the -fPIC flag. You will have to build blitz++ from source if you're running amd64. 
 * Qdbm ([[http://qdbm.sourceforge.net/|http://qdbm.sourceforge.net/]]) libraries and headers. (Debian packages: libqdbm-dev.) 
 * Python 2.5 or higher, plus its development headers/libraries (Debian package: python-dev.) NB: older versions (pre-r7155) were compatible with Python 2.4, the latest ones REQUIRE 2.5. 
 * numpy-1.0 (or higher) ([[http://sourceforge.net/projects/numpy|http://sourceforge.net/projects/numpy]]) (Debian package: python-numpy) 

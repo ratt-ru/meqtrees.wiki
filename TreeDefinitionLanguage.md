@@ -12,4 +12,4 @@ A number of example scripts are checked in under `PyApps/test`:
 * [[tdl_error.tdl|http://lofar0.nfra.nl/cgi-bin/cvsweb/~checkout~/LOFAR/Timba/PyApps/test/tdl_error.tdl?content-type=text/plain&only_with_tag=MAIN]] contains a number of deliberate errors, I use this to test the error reporting mechanisms. 
 * [[tdl_tutorial.tdl|http://lofar0.nfra.nl/cgi-bin/cvsweb/~checkout~/LOFAR/Timba/PyApps/test/tdl_tutorial.tdl?content-type=text/plain&only_with_tag=MAIN]] is a complete tutorial showing off most of the language features. See an annotated version here: [[TDLTutorial]]. 
 * [[m343.tdl|http://lofar0.nfra.nl/cgi-bin/cvsweb/~checkout~/LOFAR/Timba/PyApps/test/m343.tdl?content-type=text/plain&only_with_tag=MAIN]] is a real-life tree based on [some version of] Michiel's matrix343 calibration tree. 
-Our old discussion can be found over here: [[TreeDefinitionLanguage/InitialDiscussion|TreeDefinitionLanguage/InitialDiscussion]] 
+Our old discussion can be found over here: [[InitialDiscussion|InitialDiscussion]] 
