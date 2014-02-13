@@ -26,16 +26,16 @@ The meeting is being broadcast via [[[http://evo.caltech.edu|http://evo.caltech.
 
 ### Monday Sep 19 (Setup Day)
 
-[attachment:Noordam_[[SettingTheScene|SettingTheScene]].pdf Jan Noordam: Setting The Scene] 
+[[[Noordam_SettingTheScene.pdf]] Jan Noordam: Setting The Scene] 
 
-[attachment:Smirnov_[[MeasuringTheBeam|MeasuringTheBeam]].pdf Oleg Smirnov: Measuring The Beam] 
+[[[Smirnov_MeasuringTheBeam.pdf]] Oleg Smirnov: Measuring The Beam] 
 
 [[[http://www.ast.uct.ac.za/~bradley/home/Work/Entries/2011/9/13_MY_CASA_TUTORIAL.html|http://www.ast.uct.ac.za/~bradley/home/Work/Entries/2011/9/13_MY_CASA_TUTORIAL.html]] Bradley Frank: CASA Tutorial] [[[http://www.ast.uct.ac.za/~bradley/data/casatutorial/frank_casatutorial_UCT.pdf|http://www.ast.uct.ac.za/~bradley/data/casatutorial/frank_casatutorial_UCT.pdf]] (in PDF format)] 
 
 
 ### Tuesday Sep 20 (Software Tutorials Day)
 
-[attachment:Smirnov_[[MeqTrees|MeqTrees]].pdf Oleg Smirnov: [[MeqTrees|MeqTrees]] Tutorial] 
+[[[Smirnov_MeqTrees.pdf]] Oleg Smirnov: [[MeqTrees|MeqTrees]] Tutorial] 
 
 
 ### Wednesday Sep 21 (Aperture Array Day)
@@ -51,7 +51,7 @@ The meeting is being broadcast via [[[http://evo.caltech.edu|http://evo.caltech.
 
 ### Thursday Sep 22 (Modeling Day 1)
 
-[[Walter Brisken: Modeling Antenna Beams|Brisken_20110922_Portugal_Beams.pdf]], including [attachment:Brisken_[[SanjayImaging|SanjayImaging]].odp Sanjay Bhatnagar's slides on DDEs (ODP format, with animations)] [attachment:Brisken_[[SanjayImaging|SanjayImaging]].pdf (PDF format, no animation)], and [[Bruce Veidt's GRASP9 slides|Brisken_veidt_3GC_grasp.pdf]]. 
+[[Walter Brisken: Modeling Antenna Beams|Brisken_20110922_Portugal_Beams.pdf]], including [[[Brisken_SanjayImaging.odp]] Sanjay Bhatnagar's slides on DDEs (ODP format, with animations)] [[[Brisken_SanjayImaging.pdf]] (PDF format, no animation)], and [[Bruce Veidt's GRASP9 slides|Brisken_veidt_3GC_grasp.pdf]]. 
 
 [[Walter Brisken: Delay Model Expansion|Brisken_20110922_Portugal_Delay.pdf]] 
 
@@ -115,9 +115,9 @@ Link to memos mentioned by Tony in the discussion: [[http://astro.berkeley.edu/~
 
 ### Friday, Sep 30 (Wrapping Up Day)
 
-[attachment:[[BatchMode|BatchMode]].pdf Oleg Smirnov: [[MeqTrees|MeqTrees]] Batch Mode: A Short Tutorial] 
+[[[BatchMode.pdf]] Oleg Smirnov: [[MeqTrees|MeqTrees]] Batch Mode: A Short Tutorial] 
 
-[[Stephen Bourke: Summary of beam measurement issues|Bourke_Summary_Measuring.pdf]] [attachment:Bourke_[[MeasSummaryNotes|MeasSummaryNotes]].txt Additional Information / Notes] 
+[[Stephen Bourke: Summary of beam measurement issues|Bourke_Summary_Measuring.pdf]] [[[Bourke_MeasSummaryNotes.txt]] Additional Information / Notes] 
 
 [[Cyril Tasse: Summary of DDE application issues|Tasse_Summary_Application.pdf]] 
 

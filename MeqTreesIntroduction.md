@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The matrix-based Measurement Equation (ME) of a Generic Radio telescope (see Hamaker, Bregman and Sault 1996 attachment:HBS_one.pdf) grew out of design studies for the  aips++ data reduction package. A complete list of fundamental references is given on the [[RadioAstronomyMeasurementEquations|RadioAstronomyMeasurementEquations]] page. A slide presentation giving a summary of the Measurement Equation and its relationship to the MeqTrees software package is given here (attachment:meqs_overview.pdf). For those of you who suffer from insomnia, there is a multimedia audio/visual version of this presentation which is broken up into several parts. This part attachment:[[MeasurementEquation|MeasurementEquation]].mpeg describes the Measurement Equation and gives some historical context (see also the next section).  
+The matrix-based Measurement Equation (ME) of a Generic Radio telescope (see Hamaker, Bregman and Sault 1996 attachment:HBS_one.pdf) grew out of design studies for the  aips++ data reduction package. A complete list of fundamental references is given on the [[RadioAstronomyMeasurementEquations|RadioAstronomyMeasurementEquations]] page. A slide presentation giving a summary of the Measurement Equation and its relationship to the MeqTrees software package is given here (attachment:meqs_overview.pdf). For those of you who suffer from insomnia, there is a multimedia audio/visual version of this presentation which is broken up into several parts. This part [[MeasurementEquation.mpeg]] describes the Measurement Equation and gives some historical context (see also the next section).  
 
 
 ## Radio Telescope Calibration History According to JEN

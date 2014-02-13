@@ -2,5 +2,5 @@
 
 # MeqTrees Open Niches
 
-                  * attachment:[[TowerOfBabel|TowerOfBabel]].jpg 
+                  * [[TowerOfBabel.jpg]] 
                   * The way we see it 

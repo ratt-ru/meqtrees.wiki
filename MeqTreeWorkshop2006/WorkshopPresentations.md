@@ -13,7 +13,7 @@ attachment:MeqTreeWorkshop2006/WorkshopPresentations/WorkingWithMSs.pdf
 
 ## Day 2
 
-attachment:MeqTreeWorkshop2006/WorkshopPresentations/ME1-[[PointSource|PointSource]].pdf   
+[[MeqTreeWorkshop2006/WorkshopPresentations/ME1-PointSource.pdf]]   
 
 [[[http://lofar9.astron.nl/websvn/listing.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2006%2FDay2%2F&rev=0&sc=0|http://lofar9.astron.nl/websvn/listing.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2006%2FDay2%2F&rev=0&sc=0]] Demo scripts, day 2] 
 
@@ -22,7 +22,7 @@ attachment:MeqTreeWorkshop2006/WorkshopPresentations/ME1-[[PointSource|PointSour
 
 ## Day 3
 
-attachment:MeqTreeWorkshop2006/WorkshopPresentations/ME2-[[FullSky|FullSky]].pdf 
+[[MeqTreeWorkshop2006/WorkshopPresentations/ME2-FullSky.pdf]] 
 
 [[[http://lofar9.astron.nl/websvn/listing.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2006%2FDay3%2F&rev=0&sc=0|http://lofar9.astron.nl/websvn/listing.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2006%2FDay3%2F&rev=0&sc=0]]  Demo scripts, day 3] 
 
@@ -31,7 +31,7 @@ attachment:MeqTreeWorkshop2006/WorkshopPresentations/ME2-[[FullSky|FullSky]].pdf
 
 ## Day 4
 
-attachment:MeqTreeWorkshop2006/WorkshopPresentations/ME3-[[ImagePlaneEffects|ImagePlaneEffects]].pdf 
+[[MeqTreeWorkshop2006/WorkshopPresentations/ME3-ImagePlaneEffects.pdf]] 
 
 [[[http://lofar9.astron.nl/websvn/listing.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2006%2FDay4%2F&rev=0&sc=0|http://lofar9.astron.nl/websvn/listing.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2006%2FDay4%2F&rev=0&sc=0]] Demo scripts, day 4] 
 

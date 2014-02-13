@@ -78,7 +78,7 @@
 
 ## Operation 343
 
-   * Presentation the Self-Cal Open Dag of May 2005, M.A. Brentjes (attachment:MAB_343_[[OpenDag|OpenDag]].pdf) 
+   * Presentation the Self-Cal Open Dag of May 2005, M.A. Brentjes ([[MAB_343_OpenDag.pdf]]) 
    * Document describing the reduction steps, M.A. Brentjes (attachment:MAB_343_description.pdf) 
    * Document on the amount of processing, M.A. Brentjes (attachment:MAB_343_processing.pdf) 
 
