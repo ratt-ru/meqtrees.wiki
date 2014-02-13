@@ -2,7 +2,7 @@
 
 ## CS1 Calibration
 
-Step 1:  Read MS into aips++ imager and then close (e.g., myimg := imager('data.MS').  This creates columns in the MS needed by [[MeqTrees|MeqTrees]]. 
+Step 1:  Read MS into aips++ imager and then close (e.g., myimg := imager('data.MS').  This creates columns in the MS needed by [[MeqTrees|Home]]. 
 
 Step 2:  Flag data 
 
@@ -33,7 +33,7 @@ t.close()
 """]]
 Note that if using this code MODEL data is set equal to OBSERVED data. If using the imager code (see step 1) AIPS++ will set the MODEL data equal to unity; it is just a matter of conventions and should not influence your calibration. 
 
-4. There is nothing to see when you image the corrected data: [[BR|BR]] Make sure you are writing and reading from the same source. The script allows to write out a BOIO file instead of writing to the MS. Check that you set the output to a MS. The BOIO format can only be used internally to [[MeqTrees|MeqTrees]]. AIPS++ does not understand the BOIO format. 
+4. There is nothing to see when you image the corrected data: [[BR|BR]] Make sure you are writing and reading from the same source. The script allows to write out a BOIO file instead of writing to the MS. Check that you set the output to a MS. The BOIO format can only be used internally to [[MeqTrees|Home]]. AIPS++ does not understand the BOIO format. 
 
 5. The calibration screwed up the CORRECTED table and you want to reset it to be equal to the OBSERVED table again: [[BR|BR]] Repeat the steps mentioned at 3. 
 

@@ -5,8 +5,8 @@ These pages contain questions that I have asked over the years, and Oleg's respo
 
 ["Writing and Testing New Nodes"] 
 
-["[[MeqTrees|MeqTrees]] Scripting - general"] 
+["[[MeqTrees|Home]] Scripting - general"] 
 
-["[[MeqTrees|MeqTrees]] Scripting - [[MeqParms|MeqParms]] related"] 
+["[[MeqTrees|Home]] Scripting - [[MeqParms|MeqParms]] related"] 
 
 ["Errors of various kinds"] 

@@ -11,7 +11,7 @@
 
 * [[FrameWorks/StandardContracts|FrameWorks/StandardContracts]]: the Siamese and Calico frameworks make use of "pluggable" modules (for Jones terms and sky models) that follow a standard set of contracts. The linked page is meant to be a definitive reference for these contracts. 
 
-* [[BatchModeOperation|BatchModeOperation]]: running [[MeqTrees|MeqTrees]] in batch mode (aka pipeline, aka non-interactive, aka headless, aka without the browser.) 
+* [[BatchModeOperation|BatchModeOperation]]: running [[MeqTrees|Home]] in batch mode (aka pipeline, aka non-interactive, aka headless, aka without the browser.) 
 
 
 ## Nodes

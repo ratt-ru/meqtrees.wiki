@@ -47,9 +47,9 @@ GUIs are basically defined by a tree structure. In Qt ([[http://www.trolltech.co
 
 Then a processor program takes this design desciption in XML and generates the python or C++ code which will actually be used to implement the GUI.  
 
-Obviously a fair amount of work would be required to implement such an entire system for [[MeqTrees|MeqTrees]] and I'm not sure I'd give it a high priority, but ... 
+Obviously a fair amount of work would be required to implement such an entire system for [[MeqTrees|Home]] and I'm not sure I'd give it a high priority, but ... 
 
-If [[MeqTrees|MeqTrees]] provided such a system, we would be off to the races! 
+If [[MeqTrees|Home]] provided such a system, we would be off to the races! 
 
 
 ## Oleg's Responce

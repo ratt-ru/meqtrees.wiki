@@ -35,7 +35,7 @@ The meeting is being broadcast via [[[http://evo.caltech.edu|http://evo.caltech.
 
 ### Tuesday Sep 20 (Software Tutorials Day)
 
-[[[Smirnov_MeqTrees.pdf]] Oleg Smirnov: [[MeqTrees|MeqTrees]] Tutorial] 
+[[[Smirnov_MeqTrees.pdf]] Oleg Smirnov: [[MeqTrees|Home]] Tutorial] 
 
 
 ### Wednesday Sep 21 (Aperture Array Day)
@@ -115,7 +115,7 @@ Link to memos mentioned by Tony in the discussion: [[http://astro.berkeley.edu/~
 
 ### Friday, Sep 30 (Wrapping Up Day)
 
-[[[BatchMode.pdf]] Oleg Smirnov: [[MeqTrees|MeqTrees]] Batch Mode: A Short Tutorial] 
+[[[BatchMode.pdf]] Oleg Smirnov: [[MeqTrees|Home]] Batch Mode: A Short Tutorial] 
 
 [[Stephen Bourke: Summary of beam measurement issues|Bourke_Summary_Measuring.pdf]] [[[Bourke_MeasSummaryNotes.txt]] Additional Information / Notes] 
 

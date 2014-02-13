@@ -1,5 +1,5 @@
 
-This page lists a number of critical issues, in rough order of priority, which must be addressed before [[MeqTrees|MeqTrees]] can be offered as a regular data reduction package to average users. Since the [[MeqTrees|MeqTrees]] core team is too small, we rely heavily on the more talented user-developers in the CCC-network to help us in this.  
+This page lists a number of critical issues, in rough order of priority, which must be addressed before [[MeqTrees|Home]] can be offered as a regular data reduction package to average users. Since the [[MeqTrees|Home]] core team is too small, we rely heavily on the more talented user-developers in the CCC-network to help us in this.  
 
 
 # Short-term: Things we need before the summer (of 2009)

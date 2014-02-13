@@ -4,7 +4,7 @@
 
 Packages: 
 
-* [[MeqTrees|MeqTrees]] 
+* [[MeqTrees|Home]] 
 * CASA (used with KAT, EVLA, ALMA, ATCA) 
 * MIRIAD 
 * NEWSTAR (WSRT) 

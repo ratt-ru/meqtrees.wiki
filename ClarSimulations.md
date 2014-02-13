@@ -83,7 +83,7 @@ This map has a number of interesting features:
 
 ### Beam averaging
 
-Image-plane-based simulators such as the `newsimulator` of AIPS++ construct the entire model in the image plane. This makes it impossible (or at least very difficult) to simulate instrumental effects that vary both in direction and from station to station, which [[MeqTrees|MeqTrees]] can easily model in the uv domain. 
+Image-plane-based simulators such as the `newsimulator` of AIPS++ construct the entire model in the image plane. This makes it impossible (or at least very difficult) to simulate instrumental effects that vary both in direction and from station to station, which [[MeqTrees|Home]] can easily model in the uv domain. 
 
 Beam squishing is a good example of such an effect. Since each station sees the phase center at a slightly different elevation, each station's beam will be squished to a subtly different extent. In the image plane, however, we can only apply one beam pattern. To repeat our CLAR simulation, the AIPS++ simulator would have to use something that is effectively an "average" beam for all stations and for a given period of time. 
 

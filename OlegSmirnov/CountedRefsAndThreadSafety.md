@@ -9,7 +9,7 @@
 * On the other hand, ref targets ARE thread-safe. If each thread has its own ref to the same target, everything is safe including dereferencing (since deref-for-write would invoke COW). The same goes for hooks and container accesses -- as long as no threads use the same ref to the BOTTOMMOST container, COW ensures that the whole structure can never change under us. 
 Therefore, as long as threads take care to not access the same ref, everything is safe. OCTOPUSSY is fine, since messages are delivered by placing a new ref in each WPs queue, so a threaded WP always works with its own ref. 
 
-For multithreaded [[MeqTrees|MeqTrees]], the following considerations apply: 
+For multithreaded [[MeqTrees|Home]], the following considerations apply: 
 
 * The only data shared by nodes are Result::Refs. Since a parent gets its own ref to a child result, this is completely safe. 
 * During MT polling, worker threads deposit child results in the parent's child_results_ vector. Since no two workers ever deal with the same child, this is safe. 

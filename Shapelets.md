@@ -23,10 +23,10 @@ The image plane effects could be applied to the image in the l,m plain and then 
 
 Applications: Source extraction, Floptics 
 
-Implementation: I have already implelemted rectangular shapelet decomposition. I will develop this as an external library that could be used in [[MeqTrees|MeqTrees]] as well as in standalone applications. Here are my thoughts on implementing Shapelets in [[MeqTrees|MeqTrees]]. 
+Implementation: I have already implelemted rectangular shapelet decomposition. I will develop this as an external library that could be used in [[MeqTrees|Home]] as well as in standalone applications. Here are my thoughts on implementing Shapelets in [[MeqTrees|Home]]. 
 
 * Initially the shapelet decomposition of FITS images will be done offline. This will enable us to test different decomposition methods for speed and accuracy. 
-* After the decomposition, the coefficients and basis functions will be stored in a way so that they could be read into [[MeqTrees|MeqTrees]]. 
+* After the decomposition, the coefficients and basis functions will be stored in a way so that they could be read into [[MeqTrees|Home]]. 
 * There will be two nodes to predict flux in the image plane and uv plane 
 * There are different ways to find the shapelet decomposition. First, because we have an orthonormal basis, we can just solve the Linear Least squares (LLS) problem by multiplying with the Hermitian transpose of the basis matrix. However, the discrete basis vectors are not entirely orthonormal due to finite precision errors and non uniform grids. So the best way to find the decomposition is by treating the basis to be non orthonormal. There is a tradeoff in performace and accuracy. Moreover, there are several ways to solve the LLS problem. First, we can solve it by using the Moore-Penrose inverse or LU/QR decomposition. Secondly we can solve it by using the SVD of the matrix. Then again, there are different ways to find the SVD (divide and conquor, QR-RQ iteration etc. etc.)  
 * There is also the problem of finding the right linear transform for the decomposition. We need to minimize the number of modes as well as reconstruction error. Is this a non convex problem? (has a Pareto optimal solution?). So we should strive to find the solution by ways that can handle non convex optimization (genetic algoritms). 

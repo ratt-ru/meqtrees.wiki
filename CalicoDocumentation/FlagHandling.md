@@ -13,7 +13,7 @@ Aips++ made a nod towards multiple flagsets by providing a FLAG_CATEGORY column,
 
 ## Bitflags
 
-[[MeqTrees|MeqTrees]] works with "bitflags", a-la NEWSTAR. That is, flags are represented by a 32-bit "flagword". Each bit can in principle be treated as a separate flagset, and trees may be told to only honour specific bits in the flagword (via a "flagmask"). 
+[[MeqTrees|Home]] works with "bitflags", a-la NEWSTAR. That is, flags are represented by a 32-bit "flagword". Each bit can in principle be treated as a separate flagset, and trees may be told to only honour specific bits in the flagword (via a "flagmask"). 
 
 Bitflags may also be stored in an MS, in a column called BITFLAG (and BITFLAG_ROW). This is a non-standard extension: this column is not recognized by any aips++ tools, but neither does it get in their way. When processing an MS with Calico, you have the option of copying the existing FLAG column (called "legacy flags") into a bit of the flagword. This will initialize a BITFLAG column, if one doesn't already exist. When reading an MS, you have the option of using both legacy flags, and bitflags (if a BITFLAG column exists.) 
 

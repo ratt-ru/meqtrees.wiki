@@ -179,9 +179,9 @@ Of course you should be aware that the locations of the include files and the li
 
 ## Software Packages used in October 17, 2012 Build on Scientific Linux
 
-I recently built the whole [[MeqTrees|MeqTrees]] package and related software from scratch on some relatively ancient Scientific Linux machine that still has Python 2.4 installed. 
+I recently built the whole [[MeqTrees|Home]] package and related software from scratch on some relatively ancient Scientific Linux machine that still has Python 2.4 installed. 
 
-These are all the third party libraries that were needed to get [[MeqTrees|MeqTrees]] up and running. Note that getting pyrap to install can be a pain. 
+These are all the third party libraries that were needed to get [[MeqTrees|Home]] up and running. Note that getting pyrap to install can be a pain. 
 [[!format txt """
 *gz
 -rw-r--r-- 1 twillis games   2670893 Oct 18 14:25 PyQwt-5.2.0.tar.gz
@@ -223,6 +223,6 @@ rm ./libpyrap/tags/pyrap-0.3.2/options.cache
 # b - then build
 ./batchbuild.py --casacore-root=/u/twillis/local --cfitsio-root=/u/twillis/local --boost-root=/u/twillis/local --prefix=/u/twillis/local
 """]]
-Note that measures.tar.gz just contains all the CASA files - ephemeris etc needed to supply things like time corrections etc. Since I had no access to sys administration etc, I had to install everything under local in my home directory. Amazingly things seem to be working! The [[MeqTrees|MeqTrees]] packages (Timba, Cattery etc) were obtained via subversion checkout as described elsewhere on this wiki. 
+Note that measures.tar.gz just contains all the CASA files - ephemeris etc needed to supply things like time corrections etc. Since I had no access to sys administration etc, I had to install everything under local in my home directory. Amazingly things seem to be working! The [[MeqTrees|Home]] packages (Timba, Cattery etc) were obtained via subversion checkout as described elsewhere on this wiki. 
 
-You may end up having to build the casacore package twice. By default the casacore build system generates shared libraries, which are fine for python-based applications such as pyrap. However, my personal experence lately to build [[MeqTrees|MeqTrees]] itself, is that the linking step to build the meqserver may fail unless static libraries are available. So you may have to build casacore twice, once with shared libraries and once with static libraries.See line 37 or thereabouts of casacore/CMakeLists.txt, where you can change ENABLE_SHARED from YES to NO, or vice-versa. 
+You may end up having to build the casacore package twice. By default the casacore build system generates shared libraries, which are fine for python-based applications such as pyrap. However, my personal experence lately to build [[MeqTrees|Home]] itself, is that the linking step to build the meqserver may fail unless static libraries are available. So you may have to build casacore twice, once with shared libraries and once with static libraries.See line 37 or thereabouts of casacore/CMakeLists.txt, where you can change ENABLE_SHARED from YES to NO, or vice-versa. 

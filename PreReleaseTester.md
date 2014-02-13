@@ -2,7 +2,7 @@
 
 # Testing For The 1.1 Release
 
-A pre-release, no warranty, run-at-own risk set of packages for [[MeqTrees|MeqTrees]] 1.1 is available here: 
+A pre-release, no warranty, run-at-own risk set of packages for [[MeqTrees|Home]] 1.1 is available here: 
 
 [[http://www.oerc.ox.ac.uk/~meqtrees/repos/astro/pre-release/|http://www.oerc.ox.ac.uk/~meqtrees/repos/astro/pre-release/]] 
 

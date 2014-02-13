@@ -37,7 +37,7 @@ sudo apt-get install meqtrees owlcat makems
 """]]
 You're all set! 
 
-NOTE: If you encounter errors similar to the following while running the [[MeqTrees|MeqTrees]] GUI, make sure that the package qt-at-spi is NOT installed (during an update or by another software)! This package may cause the [[MeqTrees|MeqTrees]] browser to crash and/or generate errors similar to: 
+NOTE: If you encounter errors similar to the following while running the [[MeqTrees|Home]] GUI, make sure that the package qt-at-spi is NOT installed (during an update or by another software)! This package may cause the [[MeqTrees|Home]] browser to crash and/or generate errors similar to: 
 
 
 [[!format txt """
@@ -164,7 +164,7 @@ To get Tigger to work you'll also need to install astLib: [[http://astlib.source
 
 # 10.04 and up
 
-10.04 appears to ship and excruciatingly slow version of libblitz (probably because it was compiled with thread-safety enabled, which causes all array accesses to be really slow. MeqTrees is supposed to provide thread-safety at a higher level, and so can use a single-threaded version of blitz.) You will need to [[[../RequiredSoftware/BlitzBuildNotes|BuildingTimba/RequiredSoftware/BlitzBuildNotes]] rebuild blitz from source], or else (as of ~[[MeqTrees|MeqTrees]] 1.2) install the `blitz-mpp` package from the OeRC repositories. The latter will be done for you if you install the binary MeqTrees packages. 
+10.04 appears to ship and excruciatingly slow version of libblitz (probably because it was compiled with thread-safety enabled, which causes all array accesses to be really slow. MeqTrees is supposed to provide thread-safety at a higher level, and so can use a single-threaded version of blitz.) You will need to [[[../RequiredSoftware/BlitzBuildNotes|BuildingTimba/RequiredSoftware/BlitzBuildNotes]] rebuild blitz from source], or else (as of ~[[MeqTrees|Home]] 1.2) install the `blitz-mpp` package from the OeRC repositories. The latter will be done for you if you install the binary MeqTrees packages. 
 
 
 # 8.10 and up

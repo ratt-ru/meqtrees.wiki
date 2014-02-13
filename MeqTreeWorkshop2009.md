@@ -13,7 +13,7 @@ SKADS Standard Set of Challenge (SSSC) : [[http://www-astro.physics.ox.ac.uk/~ia
 ### Program of Talks, Demos and Exercices
 [[!table header="no" class="mointable" data="""
 **Week 1** ||||
- Mon  | 28/09  | Meqtree installation and building  |  Oleg Smirnov: attachment:[[MeqTrees|MeqTrees]]-Installation.pdf 
+ Mon  | 28/09  | Meqtree installation and building  |  Oleg Smirnov: attachment:[[MeqTrees|Home]]-Installation.pdf 
  Tue  | 29/09  | Meqtree introduction  | Oleg Smirnov: [[pdf|MCCTnancay-Oleg_20090928.pdf]] (Exercise: E-Jones) 
   |   |   The principles of RA data reduction  | Anna Scaife: [[pdf|MCCTnancay-Anna_20090928.pdf]] 
  Wed  |  30/09  | The perils of the ionosphere  | Oleg Smirnov: [[pdf|MCCTnancay-Oleg_20090930.pdf]] (Exercise: Z-Jones and F-Jones) 

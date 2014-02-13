@@ -17,4 +17,4 @@ Then build with:
 
 You may want to then set `CC=/usr/local/gcc-3.4.3/bin/gcc` and `CXX=/usr/local/gcc-3.4.3/bin/g++` in your environment, so that everything else is built with this compiler (this does matter for some of the packages!)  
 
-Specifically, if any two packages use the STL (libstdc++), and are then linked together, they **must** be built with the same gcc-3.x version. AIPS++ uses STL, so do [[MeqTrees|MeqTrees]], and so does [[HippoDraw|HippoDraw]] (I think). 
+Specifically, if any two packages use the STL (libstdc++), and are then linked together, they **must** be built with the same gcc-3.x version. AIPS++ uses STL, so do [[MeqTrees|Home]], and so does [[HippoDraw|HippoDraw]] (I think). 

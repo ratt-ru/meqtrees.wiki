@@ -40,7 +40,7 @@ Download from [[http://code.google.com/p/pyrap|http://code.google.com/p/pyrap]].
 * ` $ ./batchbuild.py --casacoreroot=/usr/local ` 
 Note that this requires root privileges, as it installs Python modules into /usr and such. If you want to install locally instead, use the `prefix` option to install them elsewhere. 
 
-* **NB:** a major gotcha is that you MUST build pyrap against numpy, not numarray. Pyrap will cheerfully build against either, but since [[MeqTrees|MeqTrees]] uses numpy, using it with a numarray-built pyrap will cause all sorts of strange failures. Remove numarray from your system if you can (it's obsolete anyway), or if you can't do that, then carefully check your pyrap build messages to make sure that numpy is being used and not numarray. 
+* **NB:** a major gotcha is that you MUST build pyrap against numpy, not numarray. Pyrap will cheerfully build against either, but since [[MeqTrees|Home]] uses numpy, using it with a numarray-built pyrap will cause all sorts of strange failures. Remove numarray from your system if you can (it's obsolete anyway), or if you can't do that, then carefully check your pyrap build messages to make sure that numpy is being used and not numarray. 
 
 * For recent numpy versions (certainly as of 1.2.1), the build may fail with `checking for numpy/config.h: no.` This is because numpy changed the name of `config.h` to `numpyconfig.h`. Until pyrap fixes this, the only way to work around it is to (as root) make a symlink in the numpy include directory from `config.h` to `numpyconfig.h`. 
 

@@ -2,7 +2,7 @@
 
 # Linux Package Repositories
 
-[[MeqTrees|MeqTrees]] binaries are distributed through our own repositories especially configured to be used by your platforms native package manager. The packages below will set up your package manager to use these repositories. See the specific instructions for each platform. 
+[[MeqTrees|Home]] binaries are distributed through our own repositories especially configured to be used by your platforms native package manager. The packages below will set up your package manager to use these repositories. See the specific instructions for each platform. 
 [[!table header="no" class="mointable" data="""
 **Platform**  |  **Package**   |  **Status** 
 ubuntu 8.04 |  [[oxford-apt-ubuntu-8-04-release.deb]]  |  stable & supported 

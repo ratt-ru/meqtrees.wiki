@@ -51,7 +51,7 @@ To look at your raw data, select the DATA column under "Data selection". Now, ma
 
 ## Preliminary flagging
 
-For starters, read [[../FlagHandling|CalicoDocumentation/OutOfDate/FlagHandling]]. This provides an overview of how [[MeqTrees|MeqTrees]] and Calico handle flags. 
+For starters, read [[../FlagHandling|CalicoDocumentation/OutOfDate/FlagHandling]]. This provides an overview of how [[MeqTrees|Home]] and Calico handle flags. 
 
 Following the explanation in ["OlegSmirnov/CalibrationEfforts/3C147_Band0"], we want to start by flagging the even channels (0,2,4,...), plus channels 5,7,53,55. This can be done by running the calico-flagger.py script. In compile-time options, select  
 

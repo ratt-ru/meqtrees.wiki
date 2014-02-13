@@ -4,7 +4,7 @@
 
 (Please have an up-to-date system. This info is current as of r7379.) 
 
-To run [[MeqTrees|MeqTrees]] in batch mode, you need to have three things: 
+To run [[MeqTrees|Home]] in batch mode, you need to have three things: 
 Main script
 : 
 a TDL script that you actually want to run non-interactively. Normally this is exactly the same script that you would load into the browser (e.g. `Timba/PyApps/test/pipeline_test.py`, `Siamese/example-sim.py`, `Calico/calico-wsrt.py`, etc.) No changes are required. 
@@ -44,7 +44,7 @@ a = 2 b = 1 t0 = 1 t1 = 2
 
 This is a typical config file. You can have multiple section for different scripts, or for different operations with the same script -- the naming of sections is up to you anyway. Each section must contain a **complete** script configuration, listing **all** the options. 
 
-To get a complete starting configuration for your main script, run it in the browser and look at `.tdl.conf`. This will contain a complete configuration section under "[your script name]", which you can simply cut-and-paste into your batch config file. Alternatively, you can cut-and-paste from the `meqtree.log` file. Every time you run a script in the browser, an entry is added to `meqtree.log` (in that script's directory) containing the complete active configuration. (NB: due to a bug in pre-r7379 [[MeqTrees|MeqTrees]], the contents of `meqtree.log` were not entirely compatible with config files. This has now been fixed. If you must use the config from an older log file, replace "= False" with "= 0", and "= True" with "= 1".) 
+To get a complete starting configuration for your main script, run it in the browser and look at `.tdl.conf`. This will contain a complete configuration section under "[your script name]", which you can simply cut-and-paste into your batch config file. Alternatively, you can cut-and-paste from the `meqtree.log` file. Every time you run a script in the browser, an entry is added to `meqtree.log` (in that script's directory) containing the complete active configuration. (NB: due to a bug in pre-r7379 [[MeqTrees|Home]], the contents of `meqtree.log` were not entirely compatible with config files. This has now been fixed. If you must use the config from an older log file, replace "= False" with "= 0", and "= True" with "= 1".) 
 
 
 ## The control script

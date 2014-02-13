@@ -2,7 +2,7 @@
 
 # MeqTrees on the Mac
 
-After a lot of blood, sweat and tears, Mike Sipior has managed to get [[MeqTrees|MeqTrees]] to build and run on OS X. The necessary patches currently  (01/03/2009) reside on a branch of the repository, which you can check out as follows: 
+After a lot of blood, sweat and tears, Mike Sipior has managed to get [[MeqTrees|Home]] to build and run on OS X. The necessary patches currently  (01/03/2009) reside on a branch of the repository, which you can check out as follows: 
 
 * `svn co svn://lofar9.astron.nl/var/svn/repos/branches/macport/Timba` 
 Then, you will enter the sheer hell of getting together the dependency chain on the Mac. Mike's summary of his travails follows: 
