@@ -1,12 +1,11 @@
 
-
 # Linux Package Repositories
 
 [[MeqTrees|Home]] binaries are distributed through our own repositories especially configured to be used by your platforms native package manager. The packages below will set up your package manager to use these repositories. See the specific instructions for each platform. 
 [[!table header="no" class="mointable" data="""
 **Platform**  |  **Package**   |  **Status** 
 ubuntu 8.04 |  [[oxford-apt-ubuntu-8-04-release.deb|oxford-apt-ubuntu-8-04-release.deb]]  |  stable & supported 
-ubuntu 8.10 |  [[oxford-apt-ubuntu-8-10-release.deb|oxford-apt-ubuntu-8-10-release.deb]]  |  untested, provided as is. See [wiki:[[/Ubuntu810ReleaseNotes|Downloading-1.0/Ubuntu810ReleaseNotes]] release notes]. 
+ubuntu 8.10 |  [[oxford-apt-ubuntu-8-10-release.deb|oxford-apt-ubuntu-8-10-release.deb]]  |  untested, provided as is. See [[release notes|Ubuntu810ReleaseNotes]]. 
 ubuntu 9.04 |  coming soon  |  
 openSuse 11.1 |  coming soon  |  
 ```
