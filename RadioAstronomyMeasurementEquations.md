@@ -1,4 +1,3 @@
-
 This page contains some useful notes and presentations relating to the Radio Interferometry Measurement Equation (RIME). 
 
 
@@ -25,4 +24,4 @@ Here are the three original papers by Hamaker, Bregman and Sault. These used the
 
 In paper IV ([[Hamaker_four.pdf|Hamaker_four.pdf]]), Johan Hamaker reinterpreted everything using 2x2 matrices. This is the approach used in MeqTrees, and in Oleg's papers above. 
 
-A discussion which tackles a lot of practical issues relating to telescope calibration is given in JEN's famous AIPS++ Note 185. [[aips++_note185.pdf.]] Most of this has been assimilated by (and reinterpreted in) the MeqTrees [[ReferencePapers|ReferencePapers]], and in Oleg's papers.  
+A discussion which tackles a lot of practical issues relating to telescope calibration is given in JEN's famous AIPS++ Note 185. [[aips++_note185.pdf|aips++_note185.pdf]] Most of this has been assimilated by (and reinterpreted in) the MeqTrees [[ReferencePapers|ReferencePapers]], and in Oleg's papers.  
