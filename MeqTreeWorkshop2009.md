@@ -1,5 +1,4 @@
 
-
 # Towards third generation calibration in radio astronomy
 
 
@@ -11,8 +10,7 @@ SKADS Standard Set of Challenge (SSSC) : [[http://www-astro.physics.ox.ac.uk/~ia
 
 
 ### Program of Talks, Demos and Exercices
-[[!table header="no" class="mointable" data="""
-**Week 1** ||||
+**Week 1**
  Mon  | 28/09  | Meqtree installation and building  |  Oleg Smirnov: attachment:[[MeqTrees|Home]]-Installation.pdf 
  Tue  | 29/09  | Meqtree introduction  | Oleg Smirnov: [[pdf|MCCTnancay-Oleg_20090928.pdf]] (Exercise: E-Jones) 
   |   |   The principles of RA data reduction  | Anna Scaife: [[pdf|MCCTnancay-Anna_20090928.pdf]] 
@@ -29,13 +27,16 @@ Fri  | 02/10  | Student talk: Visualization with Pyplot  |  Alessio: [[pdf|MCCTn
   |   | LOFAR beamshapes and their use in calibration and imaging  | Sarod Yatawatta [[Paper|droopydipoles.pdf]] 
   Wed  |  07/10  | Image simulations and the UVBrick  | Filipe Abdalla: [[ppt|MCCTnancay-Filipe_20091007.ppt]] [[pdf|MCCTnancay-Filipe_20091007.pdf]] 
   |   | Student talk: [[MakeAnt|MakeAnt]] & fringe fitting (correct if wrong)  | Stephen Bourke: Purr log? 
-Thu  | 08/10  | Student talk: VLA Beam squint simulation  | Shannon & Fred: [[[MCCTnancay-]][[ShannonFred|ShannonFred]]_20091008.ppt ppt] [[[MCCTnancay-]][[ShannonFred|ShannonFred]]_20091008.pdf pdf] 
-  |   | Student talk: Fitting for LBA beams  | Julien & Laurent: [[[MCCTnancay-]][[JulienLaurent|JulienLaurent]]_20091008.pdf pdf] 
+Thu  | 08/10  | Student talk: VLA Beam squint simulation  | Shannon & Fred: [[ppt|MCCTnancay-ShannonFred_20091008.ppt]] [[pdf|MCCTnancay-ShannonFred_20091008.pdf]] 
+  |   | Student talk: Fitting for LBA beams  | Julien & Laurent: [[pdf|MCCTnancay-JulienLaurent_20091008.pdf]]
 Fri  | 09/10  | LOFAR Calibration  | Sarod: [[pdf|MCCTnancay-Sarod_20091009.pdf]] 
   |   | Student talk: [[PyPlot|PyPlot]] Mark 1.1  | Alessio:  [[pdf|MCCTnancay-Alessio_20091009.pdf]] 
   |   | Student talk: MWA Beam simulation  | Stewart : [[Purr log (tar.gz)|MCCTnancay-StewartMWAPL.tar.gz]] SSSC's link 
   |   | Closure talk  | Jan: [[pdf|MCCTnancay-Jan_20091009.pdf]] 
+<<<<<<< HEAD
 ```
+=======
+>>>>>>> 30124b44996bd599fc0476c47a9dde2f22b4c962
 
 
 ### Open Niches
