@@ -23,6 +23,7 @@ For now I put this here, until it will find its own natural place.
  * [[The github markdown wiki syntax|https://github.com/gollum/gollum/wiki]]
  * [[Creating Ubuntu Packages|Packaging]]
  * [[The SKA-SA Launchpad PPA|Launchad]]
+ * [[Vagrant & Docker|https://github.com/ska-sa/papino/tree/master]]
  
 
 ## News & Announcements
