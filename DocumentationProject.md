@@ -27,9 +27,9 @@
 
 ## Miscellaneous
 
-* ["Purr/Introduction"]: "PURR is Useful for Remembering Reductions": a tool for automatically maintaining logs of your data reductions. 
+* [[Purr-Introduction]]: "PURR is Useful for Remembering Reductions": a tool for automatically maintaining logs of your data reductions. 
 
-* ["TRUT/Introduction"]: the Timba Reduction & Unit Testing system. 
+* [[TRUT-Introduction]]: the Timba Reduction & Unit Testing system. 
 
 
 ## Retirement home: old and out-of-date documents
