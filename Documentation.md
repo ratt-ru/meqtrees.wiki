@@ -1,10 +1,9 @@
 
-
 ## Documentation & Tutorials
 
-New users should start with the animated [[Simulations Tutorial|http://www.astron.nl/meqwiki-data/doc/SiameseTutorial/meq.htm]]. A 2010 presentation ([[meqtrees-me.pdf|meqtrees-me.pdf]]) on MeqTrees and the Radio Interferometry Measurement Equation (RIME) can also provide a helpful introduction. 
+New users should start with the animated [[Simulations Tutorial|http://www.astron.nl/meqwiki-data/doc/SiameseTutorial/meq.htm]]. A 2010 presentation ([[meqtrees-me (pdf)|meqtrees-me.pdf]]) on MeqTrees and the Radio Interferometry Measurement Equation (RIME) can also provide a helpful introduction. 
 
-Intermediate users can proceed to read our [wiki:[[ReferencePapers|ReferencePapers]] reference papers], and run the [wiki:OlegSmirnov/3C147CalibrationTutorial 3C147 Calibration Tutorial].  
+Intermediate users can proceed to read our [[reference papers|ReferencePapers]], and run the [3C147 Calibration Tutorial|3C147CalibrationTutorial]].  
 
 The [[TDL Bedside Companion|tdl-companion.pdf]] is as yet unfinished, but will help the advanced user/developer. For hardcore developers, the old documentation pages are available [wiki:[[DocumentationProject|DocumentationProject]] here]. 
 
