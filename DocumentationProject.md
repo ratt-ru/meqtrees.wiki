@@ -1,4 +1,3 @@
-
 # MeqTrees Documentation & How-tos
 
 
@@ -51,6 +50,6 @@ Most of this is probably incorrect and/or out of date.
 
 * [[PyDoc|PyDoc]] documentation: [[Timba|http://lofar9.astron.nl/~sarod/Timba.html]],  [[Meow|http://lofar9.astron.nl/~sarod/Meow.html]] 
 
-* An old version of the kernel design document is available here: [[MeqDesignOverview.pdf.]] This is currently out of date, so in case of conflicting information, trust the wiki. 
+* An old version of the kernel design document is available here: [[MeqDesignOverview (pdf)|MeqDesignOverview.pdf]] This is currently out of date, so in case of conflicting information, trust the wiki. 
 
 * A repository of [[JonesMatrices|JonesMatrices]] compatible with the Siamese simulation framework 
