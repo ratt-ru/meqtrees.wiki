@@ -2,7 +2,7 @@
 
 ## Introduction
 
-MeqTrees is a software package for implementing [[RadioAstronomyMeasurementEquations|Measurement Equations]]. This makes it uniquely suited for simulation and calibration of radioastronomical data, especially that involving new radiotelescopes and observational regimes. For more information, read our [[ReferencePapers|reference papers]]. Check out the [[MeqTreeProjects|Projects Page]] for some past and ongoing success stories. You can also take a look at the [[OldFrontPage|old front page of this wiki]], which is quite confusing but informative. 
+MeqTrees is a software package for implementing [:RadioAstronomyMeasurementEquations:Measurement Equations]. This makes it uniquely suited for simulation and calibration of radioastronomical data, especially that involving new radiotelescopes and observational regimes. For more information, read our [:ReferencePapers:reference papers]. Check out the [:MeqTreeProjects:Projects Page] for some past and ongoing success stories. You can also take a look at the [:OldFrontPage:old front page of this wiki], which is quite confusing but informative. 
 
 MeqTrees includes a highly capable FITS viewer and sky model manager called ["Tigger"], which can also work as a standalone tool. 
 
@@ -26,7 +26,7 @@ MeqTrees 1.2 (now including ["Tigger"]) was released on 17/09/2011. We currently
 
 15/09/2011: The [[[http://www.astron.nl/3GC-II|http://www.astron.nl/3GC-II]] 3GC-II workshop] is about to begin. The ["3GCII-Workshop"] wiki page will have the final program, PDFs of the presentation, and any last-minute announcements. 
 
-11/01/2011: A new series of Measurement Equation papers has been accepted by A&A, see [[RadioAstronomyMeasurementEquations|Measurement Equations]] 
+11/01/2011: A new series of Measurement Equation papers has been accepted by A&A, see [:RadioAstronomyMeasurementEquations:Measurement Equations] 
 
 23/11/2010: The MeqTrees "Reference Paper" has been [[[http://www.aanda.org/index.php?option=com_article&access=doi&doi=10.1051/0004-6361/201015013&Itemid=129|http://www.aanda.org/index.php?option=com_article&access=doi&doi=10.1051/0004-6361/201015013&Itemid=129]] published by A&A]. 
 
@@ -39,4 +39,4 @@ MeqTrees 1.2 (now including ["Tigger"]) was released on 17/09/2011. We currently
 
 ## Contact & Feedback
 
-Please email us at [[MailTo(meqtrees DASH support AT astron DOT nl)|MailTo(meqtrees DASH support AT astron DOT nl)]]. You may also [[CreatingAccounts|sign up]] for this wiki. 
+Please email us at [[MailTo(meqtrees DASH support AT astron DOT nl)|MailTo(meqtrees DASH support AT astron DOT nl)]]. You may also [:CreatingAccounts:sign up] for this wiki. 
