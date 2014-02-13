@@ -52,11 +52,11 @@ I have added some classes to model elliptical gaussian sources. These can be act
 
 The very large fractional bandwidth we're using means that extended sources fade away sharply as we go from 800MHz to 1408Mhz, due to the effective baselines (in wavelengths) getting longer. To compensate for this (so that we still see something at the high frequencies), I have assigned them large positive spectral indices so that their intrinsic fluxes go up with frequency. 
 
-inline:clar_ext_sources_E.jpg 
+[[clar_ext_sources_E.jpg]] 
 
 For comparison, here's a dirty image of a point source-only model. 
 
-inline:clar_point_sources.jpg 
+[[clar_point_sources.jpg]] 
 
 
 ## Investigating effects of model errors
@@ -68,7 +68,7 @@ Our CLAR model incorporates the beam squishing effect, which makes the station b
 
 The consequence of this is that each source will have a time-variable gain, in principle different for every station (due to the source being seen at different elevations by stations far enough apart). The `clar_predict_diff.py` scripts lets us see how this affect our data. We use it to compute the difference between a "true" model of 10 point sources  (see dirty map above) that takes beam squishing into account, and a "simplified" model which ues the same circular beam regardless of elevation. Here's a dirty map of the difference at 800MHz: 
 
-inline:residual_Etrue-Eunstretched_800MHz.jpg 
+[[residual_Etrue-Eunstretched_800MHz.jpg]] 
 
 This map has a number of interesting features: 
 
@@ -76,7 +76,7 @@ This map has a number of interesting features:
 * As the sky rotates, the beam "squishes" and rotates w.r.t. to the sky. This means that different sources experience the above "gain distortion" at different times during the 8 hours of observation. This is visible if you compare the spoke pattern of the lower-left and lower-right group of sources: they are not parallel. 
 * The observation takes 8 hours, so the beam rotates through only part of the sky. The three top-center sources experience relatively little distortion. 
 * Since the beam becomes smaller at higher frequency, we would expect the distortion to be more pronounced. Indeed, here's a dirty map at 1408MHz. Now the top source has also acquired spokes: 
-inline:residual_Etrue-Eunstretched_1408MHz.jpg 
+[[residual_Etrue-Eunstretched_1408MHz.jpg]] 
 
 * The peak residual flux is about 0.02Jy (all sources are 1Jy); the spokes are about 0.01Jy.  
 * I'm still at a loss to explain some other features of this map, so feel free to enlighten me. 
@@ -89,7 +89,7 @@ Beam squishing is a good example of such an effect. Since each station sees the 
 
 Since our longest baseline is only ~30km, the difference is very subtle, but it should be there. I've used `clar_predict_diff.py` to calculate the difference between a "true" model with individual per-station beams, and an "averaged" model using the same beam for all station (no avergaing in time though). Here's a map of the results at 1408MHz: 
 
-inline:residual_Etrue-Eavg_1408MHz.jpg 
+[[residual_Etrue-Eavg_1408MHz.jpg]] 
 
 * The error level is 10<sup>-5</sup> Jy, which doesn't sound like much, but remember the target dynamic range for SKA! 
 * A histogram of the differences shows a symmetrical distribution between -10<sup>-5</sup> and 10<sup>-5</sup> Jy 

@@ -35,11 +35,11 @@ I used TEST.MS for my experiments.
 
 3. Observe dirty image, we can see nothing except that there are obviously two sources, and phases are all over the place. 
 
-inline:ff-observed.jpg 
+[[ff-observed.jpg]] 
 
 Here's the same image clipped at 99%: 
 
-inline:ff-observed1.jpg 
+[[ff-observed1.jpg]] 
 
 4. Now run solve.py with the following options: 
 
@@ -57,11 +57,11 @@ The solution for the first interval is the hardest, since all the phases are com
 
 Now make the corrected image and enjoy! This is clipped at 99% to bring out the faint sources. 
 
-inline:ff-corrected.jpg 
+[[ff-corrected.jpg]] 
 
 It is also interesting to make a  residual image, and observe remaining errors. This image is clipped at 99%: 
 
-inline:ff-residuals.jpg 
+[[ff-residuals.jpg]] 
 
 The artifacts around the bright sources range from -28mJy to +7.5mJy. Mean residual is about -20uJy. Of course some systematic errors remain, since there are 25 sources in the field that are not part of the fitted model. Despite that, this demonstrates that we can fit fringes even in extremely low-SNR situations. 
 

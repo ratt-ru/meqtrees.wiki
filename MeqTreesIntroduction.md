@@ -34,9 +34,9 @@ Why another radio telescope data processing package? Firstly current packages ma
 
 The `Trees' part of the MeqTrees name comes from the fact that a mathematical expression can be described by means of a tree-like structure. 
 
-Here is a mathematical expression  inline:math_expression.png 
+Here is a mathematical expression  [[math_expression.png]] 
 
-and here is the equivalent expression as a parsed mathematical tree. inline:math_as_graph.png 
+and here is the equivalent expression as a parsed mathematical tree. [[math_as_graph.png]] 
 
 Basically the numerical values and the methematical operatiors connecting them are converted into what is called a directed acyclic graph. The ideas behind this approach are discussed in the first section `Parse Trees' of this paper attachment:PARSETREES.pdf from which the two above diagrams are taken. 
 

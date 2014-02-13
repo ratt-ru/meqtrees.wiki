@@ -9,7 +9,7 @@ The final program can be accessed as a [[[https://www.google.com/calendar/embed?
 
 (Also available in hi-res [attachment:3GC-photo-pg.pdf PDF]):  
 
-inline:3GC-photo-pg.png 
+[[3GC-photo-pg.png]] 
 
 For inclusion in reports and other documents where swimming pools may not be appreciated, we have the [attachment:3GC-photo-fas.png boring version] (also in hi-res [attachment:3GC-photo-fas.pdf PDF]). 
 

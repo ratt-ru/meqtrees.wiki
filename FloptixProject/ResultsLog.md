@@ -4,7 +4,7 @@
 
 DC lamp installed, animation here. Still 3-5% variation. 
 
-inline:cube-dc-80ms.gif.  
+[[cube-dc-80ms.gif.]]  
 
 
 ### 16/03/2007

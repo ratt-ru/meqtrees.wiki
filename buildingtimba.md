@@ -1,5 +1,5 @@
 
-inline:build.jpg  
+[[build.jpg]]  
 
 
 # Building MeqTrees

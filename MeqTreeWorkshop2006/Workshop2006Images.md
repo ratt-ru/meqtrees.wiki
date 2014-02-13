@@ -5,7 +5,7 @@
 
 ### Ionospheric patch imaging
 
-inline:lofar-ionospheric-patch.jpg                 
+[[lofar-ionospheric-patch.jpg]]                 
 
 This illustrates the problems faced by LOFAR imaging. Here we have simulated a simple thin ionospheric shell, with a one-dimensional sine wave travelling through it. The direction of the wave is fixed w.r.t. the sky. This represents a Travelling Ionopsheric Disturbance (TID). 
 
@@ -15,26 +15,26 @@ Since the waves propagate in one direction in this simulation, the error is also
 
 Some different insights may be obtained by simulating just one source -- in this case the upper-right one -- and subtracting a simulation where the ionospheric correction was "perfectly" applied. This produces a "differential" map showing the errors indtroduced into the image by one single source: 
 
-inline:lofar-ionospheric-patch-error-1source.jpg   
+[[lofar-ionospheric-patch-error-1source.jpg]]   
 
 
 ### UFOs over Westerbork
 
-inline:moving-source-wsrt-.25arcmin.jpg 
+[[moving-source-wsrt-.25arcmin.jpg]] 
 
 This simulates a 12-hour WSRT observation of a single point source that was moving at the quite rapid rate of 0.25 arcmin/hour (i.e. 3 arcmin over the observation time). The unusual patterns are created by the shifting and rotating PSF of the WSRT. 
 
 
 ### Time/bandwidth smearing
 
-inline:smearing.jpg 
+[[smearing.jpg]] 
 
 An "educational" simulation showing the effects of time and bandwidth smearing. This is another example of a "differential" simulation. It is produced by making one simulation where the visibilities are properly averaged over their respective time/frequency bins, and a second simulation where only the visiiblities for the center points are computed. We then image the difference. The model sky here contains 9 point sources of unit flux, arranged in a cross pattern. Not surprisingly, smearing gets worse as sources get further out from the phase center. 
 
 
 ### More patch imaging
 
-inline:beam-patches.jpg     
+[[beam-patches.jpg]]     
 
 This is another "differential" simulation showing patch imaging in the presence of a very narrow primary beam. The model sky here contains 3 9-source "crosses" of unit flux. The center cross corresponds to the tracking center, the second cross is on the flank of the primary beam, and the lower-right cross is even further out in the primary beam. 
 
@@ -49,4 +49,4 @@ Here, we arranged 10 point sources in a "fan" pattern. We then made a "different
 
 The relative error is on the order of 10^-5, which would be considered "low" for today's telescopes, but unacceptable for something like the SKA.  
 
-inline:averaged-beams.jpg   
+[[averaged-beams.jpg]]   
