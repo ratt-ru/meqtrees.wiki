@@ -50,7 +50,7 @@ Most of this is probably incorrect and/or out of date.
 
 * Visualization [[PlottingRules|PlottingRules]] 
 
-* [[PyDoc|PyDoc]] documentation: [[[http://lofar9.astron.nl/~sarod/Timba.html|http://lofar9.astron.nl/~sarod/Timba.html]] Timba],  [[[http://lofar9.astron.nl/~sarod/Meow.html|http://lofar9.astron.nl/~sarod/Meow.html]] Meow] 
+* [[PyDoc|PyDoc]] documentation: [[Timba|http://lofar9.astron.nl/~sarod/Timba.html]],  [[Meow|http://lofar9.astron.nl/~sarod/Meow.html]] 
 
 * An old version of the kernel design document is available here: [[MeqDesignOverview.pdf.]] This is currently out of date, so in case of conflicting information, trust the wiki. 
 

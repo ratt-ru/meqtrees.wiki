@@ -15,7 +15,7 @@ The **ns.Search()** function is at the bottom of all searches. It has the follow
 
 The **name** and **class_name** arguments allow you to search by node name and node class.  
 
-* Strings are interpreted as regular expressions using Python's **re** module. (See [[[http://lofar9.astron.nl/python2.3-doc/lib/re-syntax.html|http://lofar9.astron.nl/python2.3-doc/lib/re-syntax.html]] regex reference] or [[[http://www.amk.ca/python/howto/regex/|http://www.amk.ca/python/howto/regex/]] regex how-to] for documentation.) Note that regex matching, not searching is used, and a '$' character is always added on automatically: 
+* Strings are interpreted as regular expressions using Python's **re** module. (See [[regex reference|http://lofar9.astron.nl/python2.3-doc/lib/re-syntax.html]] or [[regex how-to|http://www.amk.ca/python/howto/regex/]] for documentation.) Note that regex matching, not searching is used, and a '$' character is always added on automatically: 
    * `ns.Search(name='Z.*')` finds all nodes whose names begin with "Z" 
    * `ns.Search(name='Z')` finds the exact name "Z" 
 * Specifying both **name** and **class_name** is a logical-AND: 

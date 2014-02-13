@@ -35,4 +35,4 @@ Also, download a sky model from here:
 
 * [[http://www.astron.nl/meqwiki-data/users/oms/3C147-Calibration-Tutorial/3C147.MDL|http://www.astron.nl/meqwiki-data/users/oms/3C147-Calibration-Tutorial/3C147.MDL]]. 
 
-Then, start reading the [[[http://www.astron.nl/meqwiki-data/users/oms/3C147-Calibration-Tutorial/purrlog|http://www.astron.nl/meqwiki-data/users/oms/3C147-Calibration-Tutorial/purrlog]] tutorial itself]. (Note that the tutorial was produced within a day by using PURR. You should learn to use PURR yourself as you calibrate!)  
+Then, start reading the [[tutorial itself|http://www.astron.nl/meqwiki-data/users/oms/3C147-Calibration-Tutorial/purrlog]]. (Note that the tutorial was produced within a day by using PURR. You should learn to use PURR yourself as you calibrate!)  

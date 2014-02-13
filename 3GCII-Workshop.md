@@ -18,7 +18,7 @@ Finally, there is a completely unofficial but PG-rated [[animated version|3GCII-
 
 ## Remote Access
 
-The meeting is being broadcast via [[[http://evo.caltech.edu|http://evo.caltech.edu]] EVO]. If you do not have an account on EVO, please register yourself, it's free. Click on "Start" to start up the EVO client, which is called Koala. Our meeting name is "3GC-II" (use Meetings: Search if you don't see it in the list), and the meeting password is "beams". 
+The meeting is being broadcast via [[EVO|http://evo.caltech.edu]]. If you do not have an account on EVO, please register yourself, it's free. Click on "Start" to start up the EVO client, which is called Koala. Our meeting name is "3GC-II" (use Meetings: Search if you don't see it in the list), and the meeting password is "beams". 
 
 
 ## Presentations
@@ -68,7 +68,7 @@ The meeting is being broadcast via [[[http://evo.caltech.edu|http://evo.caltech.
 
 [[Tobia Carozzi: Radio interferometer calibratability and its limits|Carozzi_3GCII.pdf]] 
 
-[[[http://www.astron.nl/meqwiki-data/users/oms/PointingErrorSimulations.purrlog/|http://www.astron.nl/meqwiki-data/users/oms/PointingErrorSimulations.purrlog/]] Where not to stick a phase calibrator]: a purrlog of our simulation effort prompted by Ian Heywood's talk of Thursday. 
+[[Where not to stick a phase calibrator|http://www.astron.nl/meqwiki-data/users/oms/PointingErrorSimulations.purrlog/]]: a purrlog of our simulation effort prompted by Ian Heywood's talk of Thursday. 
 
 
 ### Monday, Sep 26 (Modeling Day 2)

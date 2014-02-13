@@ -8,7 +8,7 @@ Shapelet decomposition is a compression mechanism: The number of coefficients or
 
 For a source with freq(and time) varying flux, the coefficients will also be freq and time dependent. However, the basis functions will not change, provided there is no significant change in the source. 
 
-For a complete introduction please visit [[[http://www.astro.caltech.edu/~rjm/shapelets/|http://www.astro.caltech.edu/~rjm/shapelets/]] this web page]. Here are some diagrams on how shapelets could be used for [[prediction|shapeletpredict.pdf]]. Here are some [[slides|shapeletslides.pdf]] of my shapelet reconstruction of the A Team sources. 
+For a complete introduction please visit [[this web page|http://www.astro.caltech.edu/~rjm/shapelets/]]. Here are some diagrams on how shapelets could be used for [[prediction|shapeletpredict.pdf]]. Here are some [[slides|shapeletslides.pdf]] of my shapelet reconstruction of the A Team sources. 
 
 Shapelet coefficients can be stored in a 2D n_1 by n_2 'shapelet_funklet' with time-freq dependence. However, we cannot use a 4D funklet because the coefficients are independent in n_1 and n_2. 
 

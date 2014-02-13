@@ -3,15 +3,15 @@
 ### Handouts, Demos, Exercises
 [[!table header="no" class="mointable" data="""
 **Week 1: Simulation**||||
- Tue  |  30/01  |  MeqTree Introduction  |  [[Handouts1|Intro1.pdf]] [[Handouts2|Intro2.pdf]] [[[http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/Intro1/|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/Intro1/]] Demos1] [[[http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/Intro2/|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/Intro2/]] Demos2] [[[http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/Intro1/|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/Intro1/]] Exercise solutions1] [[[http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/Intro2/|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/Intro2/]] Solutions2] 
- Wed  |  31/01  |  Measurement Equation 1: Point Source  |  [[Handouts|ME1.pdf]] [[[http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/ME1/|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/ME1/]] Demos] [[[http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/ME1/|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/ME1/]] Solutions] 
- Thu  |  01/02  |  ME2: Full Sky  |  [[Handouts|ME2.pdf]] [[[http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/ME2/|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/ME2/]] Demos] [[[http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/ME2/|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/ME2/]] Solutions] 
+ Tue  |  30/01  |  MeqTree Introduction  |  [[Handouts1|Intro1.pdf]] [[Handouts2|Intro2.pdf]] [[Demos1|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/Intro1/]] [[Demos2|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/Intro2/]] [[Exercise solutions1|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/Intro1/]] [[Solutions2|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/Intro2/]] 
+ Wed  |  31/01  |  Measurement Equation 1: Point Source  |  [[Handouts|ME1.pdf]] [[Demos|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/ME1/]] [[Solutions|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/ME1/]] 
+ Thu  |  01/02  |  ME2: Full Sky  |  [[Handouts|ME2.pdf]] [[Demos|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/ME2/]] [[Solutions|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/ME2/]] 
  Fri  |  02/02  |  ME2 cont'd  | 
 **Week 2: Calibration**||||
- Mon  |  05/02  |  ME3: Calibration & Correction  |  [[Handouts|ME3.pdf]] [[Handouts-Solving|Solving.pdf]] [[[http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/ME3/|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/ME3/]] Demos] [[[http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/Solving/|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/Solving/]] Demos-Solving] [[[http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/ME3/|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/ME3/]] Solutions] 
+ Mon  |  05/02  |  ME3: Calibration & Correction  |  [[Handouts|ME3.pdf]] [[Handouts-Solving|Solving.pdf]] [[Demos|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/ME3/]] [[Demos-Solving|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/Solving/]] [[Solutions|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007-Presentations/.ex/ME3/]] 
  Tue  |  06/02  |  ME3 cont'd 
- Wed  |  07/02  |  ME3 cont'd, LSM, Housekeeping  |   [[Handouts|Adv1.pdf]] [[[http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/Adv1/|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/Adv1/]] Demos] 
- Thu  |  08/02  |  ME4: advanced topics, exercises  |  [[Handouts|ME4.pdf]] [[[http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/ME4/|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/ME4/]] Demos] 
+ Wed  |  07/02  |  ME3 cont'd, LSM, Housekeeping  |   [[Handouts|Adv1.pdf]] [[Demos|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/Adv1/]] 
+ Thu  |  08/02  |  ME4: advanced topics, exercises  |  [[Handouts|ME4.pdf]] [[Demos|http://lofar9.astron.nl/timba/doc/Courses/Workshop2007/ME4/]] 
  Fri  |  09/02  |  TBA + exercises (Hooghoudt room)
 """]]
 

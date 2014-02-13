@@ -44,7 +44,7 @@ $ sudo yum install meqtrees tigger owlcat makems
 
 The **makems** package is very useful for simulations, since it can create Measurement Sets for arbitrarily-defined telescopes.  
 
-The **tigger** package (not working on 10.04 32-bit, see below) is a FITS image viewer and sky model manager developed specifically for MeqTrees. Other FITS viewers out there include [[[http://hea-www.harvard.edu/RD/ds9/|http://hea-www.harvard.edu/RD/ds9/]] DS9 from SAO], [[[http://www.atnf.csiro.au/computing/software/karma/|http://www.atnf.csiro.au/computing/software/karma/]] Karma] by Richard Gooch, and the casaviewer tool in [[[http://casa.nrao.edu/|http://casa.nrao.edu/]] CASA]. 
+The **tigger** package (not working on 10.04 32-bit, see below) is a FITS image viewer and sky model manager developed specifically for MeqTrees. Other FITS viewers out there include [[DS9 from SAO|http://hea-www.harvard.edu/RD/ds9/]], [[Karma|http://www.atnf.csiro.au/computing/software/karma/]] by Richard Gooch, and the casaviewer tool in [[CASA|http://casa.nrao.edu/]]. 
 
 The **owlcat** package is a set of simple command-line scripts for manipulating MSs, flagging, making simple plots, etc. Install it and see `owlcat -h` for details. 
 

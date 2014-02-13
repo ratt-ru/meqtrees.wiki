@@ -24,7 +24,7 @@ MeqTrees 1.2 (now including [[Tigger]]) was released on 17/09/2011. We currently
 
 17/09/2011: Rejoice, MeqTrees 1.2 is finally released! This also includes packages for [[Tigger]]. 
 
-15/09/2011: The [[[http://www.astron.nl/3GC-II|http://www.astron.nl/3GC-II]] 3GC-II workshop] is about to begin. The ["3GCII-Workshop"] wiki page will have the final program, PDFs of the presentation, and any last-minute announcements. 
+15/09/2011: The [[3GC-II workshop|http://www.astron.nl/3GC-II]] is about to begin. The ["3GCII-Workshop"] wiki page will have the final program, PDFs of the presentation, and any last-minute announcements. 
 
 11/01/2011: A new series of Measurement Equation papers has been accepted by A&A, see [[Measurement Equations|RadioAstronomyMeasurementEquations]] 
 

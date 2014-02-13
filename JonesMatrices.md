@@ -19,7 +19,7 @@ A simple cos^3 approximation to the WSRT beam: [[[http://timba.svn.sourceforge.n
 
 ### LOFAR CS1 LBA beams (Sarod)
 
-[[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/sarod_cs1_beams.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/sarod_cs1_beams.py]] sarod_cs1_beams.py]. Checked in under `Timba/WH/contrib/OMS/Siamese`. Also requires this directory to be downloaded and built (with a simple `make`):  [[[http://timba.svn.sourceforge.net/viewvc/timba/trunk/Timba/WH/contrib/OMS/Siamese/cs1beams/|http://timba.svn.sourceforge.net/viewvc/timba/trunk/Timba/WH/contrib/OMS/Siamese/cs1beams/]] cs1beams], so it's probably easier to directly check out and build `Timba/WH/contrib/OMS/Siamese/cs1beams`. 
+[[[http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/sarod_cs1_beams.py|http://timba.svn.sourceforge.net/viewvc/*checkout*/timba/trunk/Timba/WH/contrib/OMS/Siamese/sarod_cs1_beams.py]] sarod_cs1_beams.py]. Checked in under `Timba/WH/contrib/OMS/Siamese`. Also requires this directory to be downloaded and built (with a simple `make`):  [[cs1beams|http://timba.svn.sourceforge.net/viewvc/timba/trunk/Timba/WH/contrib/OMS/Siamese/cs1beams/]], so it's probably easier to directly check out and build `Timba/WH/contrib/OMS/Siamese/cs1beams`. 
 
 
 ### Simple Aperture Array beam (Sundaram)

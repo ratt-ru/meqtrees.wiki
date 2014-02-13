@@ -9,7 +9,7 @@ Stand-alone scripts can be loaded into the [[MeqBrowser|MeqBrowser]] with the TD
 
 ## MS data inspection
 
-This [[[http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2007%2FME3%2Fdemo2-view343.py&rev=0&sc=0|http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2007%2FME3%2Fdemo2-view343.py&rev=0&sc=0]] workshop script] is a very simple MS inspector. You will need to adjust it to a particular MS: 
+This [[workshop script|http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2007%2FME3%2Fdemo2-view343.py&rev=0&sc=0]] is a very simple MS inspector. You will need to adjust it to a particular MS: 
 
 * The `channels` argument to `include_ms_options()` may need to be changed (or deleted, if you just want to read all channels) 
 * Image sizes in `imaging_options()` may need adjustment 
@@ -18,7 +18,7 @@ This [[[http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2
 
 ## Flagging
 
-This [[[http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2007%2FME3%2Fdemo4-flag343.py&rev=0&sc=0|http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2007%2FME3%2Fdemo4-flag343.py&rev=0&sc=0]] workshop script] is a simple flagger. It may need to be adapted to your MS just like the script above. 
+This [[workshop script|http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2007%2FME3%2Fdemo4-flag343.py&rev=0&sc=0]] is a simple flagger. It may need to be adapted to your MS just like the script above. 
 
 Make sure you leave "Write flags to MS" unchecked at first, until you're happy with the flags. Then run it again with this option checked to commit the flags to the MS.  
 
@@ -40,4 +40,4 @@ Plug-in scripts can be imported into other scripts with minimum fuss. Obviously,
 
 ## Flagging subtrees
 
-Two simple flaggers (absolute value clipping and rms-clipping) may be imported from the [[[http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2007%2FME3%2Fdemo4-flag343.py&rev=0&sc=0|http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2007%2FME3%2Fdemo4-flag343.py&rev=0&sc=0]] flagger script] discussed above.  
+Two simple flaggers (absolute value clipping and rms-clipping) may be imported from the [[flagger script|http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2007%2FME3%2Fdemo4-flag343.py&rev=0&sc=0]] discussed above.  

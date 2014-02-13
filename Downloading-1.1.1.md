@@ -45,7 +45,7 @@ $ sudo yum install meqtrees
 
 The **makems** package (available from the same repository) is very useful for simulations, since it can create Measurement Sets for arbitrarily-defined telescopes.  
 
-You will probably need a FITS image viewer. We can recommend [[[http://hea-www.harvard.edu/RD/ds9/|http://hea-www.harvard.edu/RD/ds9/]] DS9 from SAO] (Ubuntu provides it as package **saods9**), or [[[http://www.atnf.csiro.au/computing/software/karma/|http://www.atnf.csiro.au/computing/software/karma/]] Karma] by Richard Gooch (binary tarballs available via the supplied link.) Karma's GUI is dated and quirky compared to DS9, but it is extremely fast and feature-rich, so some people swear by it. 
+You will probably need a FITS image viewer. We can recommend [[DS9 from SAO|http://hea-www.harvard.edu/RD/ds9/]] (Ubuntu provides it as package **saods9**), or [[Karma|http://www.atnf.csiro.au/computing/software/karma/]] by Richard Gooch (binary tarballs available via the supplied link.) Karma's GUI is dated and quirky compared to DS9, but it is extremely fast and feature-rich, so some people swear by it. 
 
 
 # Known issues and gotchas

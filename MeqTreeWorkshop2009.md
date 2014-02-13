@@ -24,7 +24,7 @@ Fri  | 02/10  | Student talk: Visualization with Pyplot  |  Alessio: [[pdf|MCCTn
   |   | What we are trying to achieve  | Jan Noordam:  [[pdf|MCCTnancay-Jan_20091002.pdf]] 
   |   | A network of Vanguard groups  | Mario Santos: [[pdf|MCCTnancay-Mario20091002.pdf]] 
 **Week 2** ||||
- Mon  |  05/10  |  Squint, pointing, peeling and all that jazz  | Juan Uson: [[ppt|MCCTnancay-Juan_20091005.ppt]] [[pdf|MCCTnancay-Juan_20091005.pdf]]  [[[http://astrowiki.physics.ox.ac.uk/pub/Algorithms2008/WebHome/ic2233ngc2537movie.gif.bz2|http://astrowiki.physics.ox.ac.uk/pub/Algorithms2008/WebHome/ic2233ngc2537movie.gif.bz2]] video] [[Instructions|Juanvideoinstructions.txt]] 
+ Mon  |  05/10  |  Squint, pointing, peeling and all that jazz  | Juan Uson: [[ppt|MCCTnancay-Juan_20091005.ppt]] [[pdf|MCCTnancay-Juan_20091005.pdf]]  [[video|http://astrowiki.physics.ox.ac.uk/pub/Algorithms2008/WebHome/ic2233ngc2537movie.gif.bz2]] [[Instructions|Juanvideoinstructions.txt]] 
  Tue  |  06/10  | What's all this "Creative Commons" about?  | Duncan Hall: [[pdf|MCCTnancay-Duncan_20091006.pdf]] 
   |   | LOFAR beamshapes and their use in calibration and imaging  | Sarod Yatawatta [[Paper|droopydipoles.pdf]] 
   Wed  |  07/10  | Image simulations and the UVBrick  | Filipe Abdalla: [[ppt|MCCTnancay-Filipe_20091007.ppt]] [[pdf|MCCTnancay-Filipe_20091007.pdf]] 

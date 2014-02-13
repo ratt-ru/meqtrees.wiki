@@ -2,7 +2,7 @@
 
 ## The new way
 
-Use `meq.gen_domain()` and `meq.gen_cells()` (the "gen" stands for generalized). Example from [[[http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2007%2FIntro1%2Fexample7-iono3.py&rev=0&sc=0|http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2007%2FIntro1%2Fexample7-iono3.py&rev=0&sc=0]] this workshop script]. 
+Use `meq.gen_domain()` and `meq.gen_cells()` (the "gen" stands for generalized). Example from [[this workshop script|http://lofar9.astron.nl/websvn/filedetails.php?repname=Timba+svn&path=%2Ftrunk%2FTimba%2Fdoc%2FCourses%2FWorkshop2007%2FIntro1%2Fexample7-iono3.py&rev=0&sc=0]]. 
 
 * <div>[[!format python """
   domain = meq.gen_domain(time=[0,7200],l=[-.05,.05],m=[-.05,.05]);  cells = meq.gen_cells(domain,num_time=100,num_l=100,num_m=100);"""]]</div>

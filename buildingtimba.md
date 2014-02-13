@@ -15,5 +15,5 @@ Other information:
 
 * attachment:[[MeqTrees|Home]]-Installation.pdf is a small presentation (from the Nancay MCCT Workshop, 2009) about building and installing  [[MeqTrees|Home]] from source. 
 * See [[CommonProblems]] for solutions to common problems. 
-* See [[[http://lofar9.astron.nl/~brentjens|http://lofar9.astron.nl/~brentjens]] Daily Build Results]  for a summary of last night's daily build. 
-* See [[[http://svnbook.red-bean.com/|http://svnbook.red-bean.com/]] The Subversion Book] for details on using Subversion. 
+* See [[Daily Build Results|http://lofar9.astron.nl/~brentjens]]  for a summary of last night's daily build. 
+* See [[The Subversion Book|http://svnbook.red-bean.com/]] for details on using Subversion. 

@@ -1,5 +1,5 @@
 
-NB: This text may be out-of-date. The latest version is always avalable in CVS as `PyApps/test/tdl_tutorial.tdl` (or use  [[[http://lofar0.nfra.nl/cgi-bin/cvsweb/~checkout~/LOFAR/Timba/PyApps/test/tdl_tutorial.tdl?content-type=text/plain&only_with_tag=MAIN|http://lofar0.nfra.nl/cgi-bin/cvsweb/~checkout~/LOFAR/Timba/PyApps/test/tdl_tutorial.tdl?content-type=text/plain&only_with_tag=MAIN]] this link]). 
+NB: This text may be out-of-date. The latest version is always avalable in CVS as `PyApps/test/tdl_tutorial.tdl` (or use  [[this link|http://lofar0.nfra.nl/cgi-bin/cvsweb/~checkout~/LOFAR/Timba/PyApps/test/tdl_tutorial.tdl?content-type=text/plain&only_with_tag=MAIN]]). 
 
 
 <div>[[!format python """
