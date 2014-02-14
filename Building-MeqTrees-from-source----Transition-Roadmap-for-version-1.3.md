@@ -4,7 +4,7 @@ As of Feb 2014, we've moved the MeqTrees repositories to github, and made some c
 
 ## Git vs. Subversion
 
-We're now using `git` as the version control mechanism rather than svn. There are many good reasons to make the transition. This page is a crash course in git for svn users: http://git.or.cz/course/svn.html
+We're now using `git` as the version control mechanism rather than `svn`. There are many good reasons to make the transition. This page is a crash course in git for svn users: http://git.or.cz/course/svn.html
 
 In a nutshell, these are the main changes:
 
@@ -18,6 +18,6 @@ In a nutshell, these are the main changes:
 
 ## Updated repository structure
 
-The repository paths are of course completely different, and we have split out some packages into separate repositories. 
+The repository paths are of course completely different, and we have split out some packages into separate repositories. See BuildFromSource 
 
 git@github.com:ska-sa/meqtrees-timba.git
