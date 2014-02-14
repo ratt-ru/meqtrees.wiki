@@ -34,7 +34,7 @@ Obtaining the code
 
 First, decide where you want to keep all the MeqTrees-related source stuff. It could be `$HOME/meqtrees`, it could just be `$HOME`, etc. We'll refer to this directory as `$BUILD` from now on.
 
-Then decide from what sources you want to build. You have two options: the latest development tree straight from the git repository (useful if you update often), or a more stable release tarball. Old hands will be more familiar with the first option.
+Then decide from what sources you want to build. You have two options: the latest development tree straight from the git repository (useful if want to update to the bleeding edge often), or a more stable release tarball. Old hands will be more familiar with the first option.
 
 (Option 1, for old hands) Checkout latest git repository
 ------------------------------
@@ -77,29 +77,35 @@ Only `meqtrees-timba` requires compilation:
 where `N` is the number of cores you want to use for compilation.
 
 
-Using the software
+Running the software
 ==================
 
-To use the software you need to OR install it OR adjust various python/library paths.
+To run the software, again you have two option. Option 1 (old hands, more suitable if you track the repository version) is to adjust your PATH, PYTHONPATH, etc. settings to run MeqTrees "live" from your `$BUILD` directory. This requires no installation. Option 2 (newbies) is to install the software "properly" -- go for this if you don't plan to update often (or at all).
+.
+Option `1: Running "live" from the build folder
+--------------------------------------
 
-Installating the software
+You will probably want to add this to your `.bashrc`:
+
+```shell
+ $ export MQT=$BUILD   # or whatever your build directory is, perhaps $HOME
+ $ export PATH=$BUILD/tigger/Tigger/bin:$BUILD/purr/Purr/bin:$BUILD/owlcat/Owlcat/bin:$BUILD/pyxis/Pyxis/bin:$PATH
+ $ export PYTHONPATH=$BUILD/owlcat:$BUILD/pyxis:$BUILD/kittens:$BUILD/purr:$BUILD/tigger:$PYTHONPATH
+ $ source $BUILD/Timba/install/timba-init.sh
+ $ timba-setup release
+```
+
+Option 2: Properly installing the software
 -------------------------
 
 To install the software to your system run:
 ```shell
- $ cd ${MEQTREES_BUILD}/meqtrees-timba/build && && make install
- $ cd ${MEQTREES_BUILD}/kittens && python setup.py install
- $ cd ${MEQTREES_BUILD}/purr && python setup.py install
- $ cd ${MEQTREES_BUILD}/pyxis && python setup.py install
- $ cd ${MEQTREES_BUILD}/tigger && python setup.py install
- $ cd ${MEQTREES_BUILD}/meqtrees-cattery && python setup.py install
- $ cd ${MEQTREES_BUILD}/owlcat && python setup.py install
+ $ cd ${BUILD}/meqtrees-timba/build && && make install
+ $ cd ${BUILD}/kittens && python setup.py install
+ $ cd ${BUILD}/purr && python setup.py install
+ $ cd ${BUILD}/pyxis && python setup.py install
+ $ cd ${BUILD}/tigger && python setup.py install
+ $ cd ${BUILD}/meqtrees-cattery && python setup.py install
+ $ cd ${BUILD}/owlcat && python setup.py install
 ```
 
-Running software from the build folder
---------------------------------------
-
-```shell
- $ export M=${MEQTREES_BUILD}
- $ export PYTHONPATH=${PYTHONPATH}:${M}/kittens:${M}/purr:${M}/pyxis:${M}/tigger:${M}/meqtrees-cattery:${M}/owlcat:${M}/meqtrees-timba/PyApps
-```
