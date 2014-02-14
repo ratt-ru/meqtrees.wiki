@@ -38,7 +38,7 @@ First, decide where you want to build all the stuff:
  $ mkdir ${MEQTREES_BUILD}
 ````
 
-Then decide what you want to build, the latest development tree or a more stable release tarball.
+Then decide what you want to build. You have two options: the latest development tree, or a more stable release tarball. Old hands will be more familiar with the first option.
 
 (Option 1, for old hands) Checkout latest git repository
 ------------------------------
