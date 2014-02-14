@@ -1,6 +1,6 @@
 # Transition Notes For MeqTrees 1.3
 
-As of Feb 2014, we've moved the MeqTrees repositories to github, and made some changes to the build system. These notes are meant to summarize the major differences for those used to the old way of doing things. See BuildFromSource for full details.
+As of Feb 2014, we've moved the MeqTrees repositories to github, and made some changes to the build system. These notes are meant to summarize the major differences for those used to the old way of doing things. See [[BuildFromSource]] for full details.
 
 ## Git vs. Subversion
 
