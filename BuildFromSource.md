@@ -37,7 +37,7 @@ First, decide where you want to keep all the MeqTrees-related source stuff. It c
 
 Then decide from what sources you want to build. You have two options: the latest development tree straight from the git repository (useful if want to update to the bleeding edge often), or a more stable release tarball. Old hands will be more familiar with the first option.
 
-(Option 1, for old hands) Checkout latest git repository
+(Option 1, for old hands) Checkout latest git repositories
 ------------------------------
 
 ```shell
