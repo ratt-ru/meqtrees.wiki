@@ -28,6 +28,7 @@ For now I put this here, until it will find its own natural place.
 
 ## News & Announcements
 
+14/02/2014: Moved all code to github, new 1.3 release for all packages, Ubuntu 12.04 packages available.
 06/06/2012: Tigger User's Guide released: [[http://www.astron.nl/meqwiki-data/users/oms/TiggerUsersGuide.purrlog/|http://www.astron.nl/meqwiki-data/users/oms/TiggerUsersGuide.purrlog/]] 
 
 14/10/2011: MeqTrees 1.2.1 is released. This primarily a bugfix release that addresses a few issues with 1.2. 
