@@ -18,7 +18,7 @@ In a nutshell, these are the main changes:
 
 ## Updated repository structure
 
-The repository URLs are of course completely different, and we have split out some packages into separate repositories. See [''BuildFromSource''] for a complete list of the new repositories. 
+The repository URLs are of course completely different, and we have split out some packages into separate repositories. See [[BuildFromSource]] for a complete list of the new repositories. 
 
 In particular, some pathnames have changed, for example:
 
