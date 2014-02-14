@@ -1,8 +1,10 @@
-Primary target for questions
-----------------------------
+Mailinglist
+-----------
 
+We have a mailinglist/forum/google group:
 
-Please email Oleg Smirnov <osmirnov@gmail.com> for questions.
+https://groups.google.com/d/forum/meqtrees
+
 
 Forum
 -----
