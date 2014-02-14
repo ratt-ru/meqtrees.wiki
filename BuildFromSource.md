@@ -17,7 +17,7 @@ need to add the SKA-SA Launchpad PPA:
  $ sudo apt-get update
 ```
 
-now you can use `apt-get build-dep` to fetch the various build dependencies for hte packages:
+now you can use `apt-get build-dep` to fetch the various build dependencies for the MeqTrees-related packages:
 ```shell
  $ sudo apt-get build-dep -y kittens purr pyxis tigger meqtrees-timba meqtrees-cattery owlcat
 ```
