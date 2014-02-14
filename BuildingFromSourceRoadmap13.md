@@ -16,6 +16,8 @@ In a nutshell, these are the main changes:
 
 * `git add FILENAME` adds new files to the repository, just like `svn add`
 
+* `git status` instead of `svn stat`, to check the status of any local modifications, etc.
+
 ## Updated repository structure
 
 The repository URLs are of course completely different, and we have split out some packages into separate repositories. See [[BuildFromSource]] for a complete list of the new repositories. 
