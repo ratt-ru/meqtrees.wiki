@@ -46,7 +46,7 @@ The upshot is that if you assiduously followed the svn trunk in the old days, yo
 
   Do this for any other repositories where you want to follow devel (meqtrees-cattery and pyxis are likely   candidates). And any time you want to switch back to the master, just do `git checkout master`.
 
-
+If you want to commit a fix to the code, but are afraid of "breaking the system" for others, then you definitely want to follow the devel branch. Commit your fixes to this branch, and you can be at least sure the master version is not broken if you overlooked something.
 
 
 
