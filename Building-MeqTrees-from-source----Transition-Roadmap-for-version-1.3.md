@@ -18,6 +18,13 @@ In a nutshell, these are the main changes:
 
 ## Updated repository structure
 
-The repository paths are of course completely different, and we have split out some packages into separate repositories. See BuildFromSource 
+The repository URLs are of course completely different, and we have split out some packages into separate repositories. See [[BuildFromSource]] for a complete list of the new repositories. 
 
-git@github.com:ska-sa/meqtrees-timba.git
+In particular, some pathnames have changed, for example:
+
+* Timba -> meqtrees-timba
+* Cattery -> meqtrees-cattery/Cattery
+
+etc.
+
+
