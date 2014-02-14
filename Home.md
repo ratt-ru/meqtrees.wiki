@@ -4,12 +4,9 @@ MeqTrees is a software package for implementing [[Measurement Equations|RadioAst
 
 MeqTrees includes a highly capable FITS viewer and sky model manager called [[Tigger]], which can also work as a standalone tool. 
 
-## Downloading & installation
+## Installation
 
 [[Installation]]
-
-MeqTrees 1.2 (now including [[Tigger]]) was released on 17/09/2011. We currently ship binary packages for a number of Linux distros. See [[Downloading]] for details and instructions, or [[BuildingTimba|BuildingTimba]] if you build from source. 
-
 
 ## Documentation
 
@@ -17,7 +14,12 @@ MeqTrees 1.2 (now including [[Tigger]]) was released on 17/09/2011. We currently
 
 ## Development
 
-If you want to get involved in development go to the [[Development]] section.
+[[Development]]
+
+## Contact & Feedback
+
+Please email Oleg Smirnov <osmirnov@gmail.com> for questions.
+
 ## News & Announcements
 
  * 14/02/2014: Moved all code to github, new 1.3 release for all packages, Ubuntu 12.04 packages available.
@@ -40,7 +42,3 @@ If you want to get involved in development go to the [[Development]] section.
 
  * 01/09/2009: The SKADS Set Of Standard Challenges site is up. See [[http://www-astro.physics.ox.ac.uk/~ianh/SSSC/|http://www-astro.physics.ox.ac.uk/~ianh/SSSC/]] 
 
-
-## Contact & Feedback
-
-Please email Oleg Smirnov <osmirnov@gmail.com> for questions..
