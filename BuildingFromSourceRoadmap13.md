@@ -27,4 +27,27 @@ In particular, some pathnames have changed, for example:
 
 etc.
 
+## Repository branches
+
+In the old svn repositories, we had a "trunk" on which all development took place, and every now and then a release was made, with a corresponding release branch created (there were also some experimental branches maintained by Oleg). If you lived on the bleeding edge, you probably tracked updates to the trunk with `svn up`.
+
+Git makes maintaining branches very easy, so we're incorporating this feature heavily into our development. For now, we plan having two branches by default: `master` and `devel`. Master is meant to be stable(-ish), while devel is where all the latest fixes and features are checked-in. Every now and then we'll sync the devel changes into the master branch (after they have -- presumably -- been somewhat tested).
+
+The upshot is that if you assiduously followed the svn trunk in the old days, you probably want to follow the devel branch now. Changing between branches is very easy:
+
+* When you `git clone` a repository initially, you're following the master branch
+
+* To start tracking the devel branch for e.g. Timba (assuming you haven't made any changes of your own), do
+
+ ```
+ $ cd meqtrees-timba
+ $ git checkout devel
+```
+
+  Do this for any other repositories where you want to follow devel (meqtrees-cattery and pyxis are likely   candidates). And any time you want to switch back to the master, just do `git checkout master`.
+
+
+
+
+
 
