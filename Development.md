@@ -43,6 +43,13 @@ Travis
 
 Every commit to every branch and even pull requests of all related software packages will trigger a [[Travis test build|https://travis-ci.org/ska-sa/]]. The repository is downloaded, optionally compiled and installed, and the test suite is run. This integrates really nicely into Github, and if a test suite will fail you will be notified. Every repository has a `.travis.yml` file which contain the setup & testing procedure. You can read more about this on the [[travis documentation page|http://docs.travis-ci.com/]].
 
+
+Hipchat
+-------
+
+[[https://ska-sa.hipchat.com/chat]]
+
+
 Documentation & Wiki
 --------------------
 
