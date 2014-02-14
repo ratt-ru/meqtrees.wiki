@@ -8,7 +8,7 @@ Preparations
 ============
 
 MeqTrees and related packages depend on various 3rd party radio astronomy packages like
-[[casacore|https://code.google.com/p/casacore/]]. If you want to can build these from source, but it can save you a lot
+[[casacore|https://code.google.com/p/casacore/]]. If you're masochistically inclined, you can build these from source, but it can save you a lot
 of time and effort by just using our pre-packaged binaries. Similarly to the binary package installation procedure, you
 need to add the SKA-SA Launchpad PPA:
 ```shell
