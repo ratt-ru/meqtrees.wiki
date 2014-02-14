@@ -40,7 +40,21 @@ First, decide where you want to build all the stuff:
 
 Then decide what you want to build, the latest development tree or a more stable release tarball.
 
-Download stable tarball release
+(Option 1, for old hands) Checkout latest git repository
+------------------------------
+
+```shell
+ $ cd ${MEQTREES_BUILD}
+ $ git clone https://github.com/ska-sa/kittens /build/kittens
+ $ git clone https://github.com/ska-sa/purr /build/purr
+ $ git clone https://github.com/ska-sa/pyxis /build/pyxis
+ $ git clone https://github.com/ska-sa/tigger /build/tigger
+ $ git clone https://github.com/ska-sa/meqtrees-timba /build/meqtrees-timba
+ $ git clone https://github.com/ska-sa/meqtrees-cattery /build/meqtrees-cattery
+ $ git clone https://github.com/ska-sa/owlcat /build/owlcat
+```
+
+(Option 2, for newbies) Download stable tarball release
 -------------------------------
 
 Download the latest version of all subpackages from:
@@ -55,19 +69,7 @@ Download the latest version of all subpackages from:
 and extract these with `tar zxvf` into `${MEQTREES_BUILD}`.
 
 
-Checkout latest git repository
-------------------------------
 
-```shell
- $ cd ${MEQTREES_BUILD}
- $ git clone https://github.com/ska-sa/kittens /build/kittens
- $ git clone https://github.com/ska-sa/purr /build/purr
- $ git clone https://github.com/ska-sa/pyxis /build/pyxis
- $ git clone https://github.com/ska-sa/tigger /build/tigger
- $ git clone https://github.com/ska-sa/meqtrees-timba /build/meqtrees-timba
- $ git clone https://github.com/ska-sa/meqtrees-cattery /build/meqtrees-cattery
- $ git clone https://github.com/ska-sa/owlcat /build/owlcat
-```
 
 Building the software
 =====================
