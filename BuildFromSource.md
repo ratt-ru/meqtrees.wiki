@@ -99,6 +99,22 @@ You will probably want to add this to your `.bashrc`:
  $ timba-setup release
 ```
 
+Furthermore, you need to make sure MeqTrees loads your "live" version of the Cattery. Either explicitly set 
+
+```shell
+ $ export MEQTREES_CATTERY_PATH=$BUILD/meqtrees-cattery/Cattery 
+```
+
+or make a symlink to it in your home directory:
+
+```shell
+ $ cd ~ 
+ $ ln -s $BUILD/meqtrees-cattery/Cattery 
+```
+
+Run the meqbrowser and check Help|About to make sure it's picking up the Cattery you expect.
+
+
 Option 2: Properly installing the software
 -------------------------
 
