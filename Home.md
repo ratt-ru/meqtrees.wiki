@@ -15,17 +15,6 @@ MeqTrees 1.2 (now including [[Tigger]]) was released on 17/09/2011. We currently
 
 [[Documentation]] 
 
-## Gijs stuff
-
-For now I put this here, until it will find its own natural place.
-
- * [[The github markdown wiki syntax|https://github.com/gollum/gollum/wiki]]
- * [[Creating Ubuntu Packages|Packaging]]
- * [[The SKA-SA Launchpad PPA|Launchad]]
- * [[Vagrant & Docker|https://github.com/ska-sa/papino/tree/master]]
- * [[List of repositories related to Meqtrees|Repositories]]
-
-
 ## Development
 
 If you want to get involved in development go to the [[Development]] section.
