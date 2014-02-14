@@ -48,8 +48,3 @@ Documentation & Wiki
 
 The central documentation repository for MeqTrees is [[this github wiki|https://github.com/ska-sa/meqtrees/wiki]]. It supports various documentation formats, but we prefer [[MarkDown|http://github.github.com/github-flavored-markdown/]]. More about the [[wiki syntax|https://github.com/gollum/gollum/wiki]].
 
-
-Forum
------
-
-There is also a [[MeqTrees Forum|https://great08.projects.phys.ucl.ac.uk/meqtrees/index.php]], but it is not really used anymore. You can still access it for historical documentation purposes. When accessing the page you may see an "expired certificate" warning when you follow this link, please ignore it and click through.
