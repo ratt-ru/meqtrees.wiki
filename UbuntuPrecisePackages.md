@@ -8,6 +8,12 @@ To enable the SKA-SA PPA run:
  $ sudo apt-get update
 ```
 
+Or if you don't mind running a downloaded script as root the one-liner:
+
+```shell
+ $ curl -s https://github.com/ska-sa/meqtrees/raw/master/ubuntu.sh | sudo sh
+```
+
 Now to install Meqtrees run:
 ```shell
  $ sudo apt-get python-meqtrees-cattery
