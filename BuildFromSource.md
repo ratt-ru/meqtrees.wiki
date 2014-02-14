@@ -32,7 +32,8 @@ More packages that are required for building and running the code:
 Obtaining the code
 ==================
 
-First, decide where you want to build all the stuff:
+First, decide where you want to build all the stuff. 
+
 ```shell
  $ export MEQTREES_BUILD=${HOME}/meqtrees-build
  $ mkdir ${MEQTREES_BUILD}
