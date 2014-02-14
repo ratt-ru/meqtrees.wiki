@@ -14,7 +14,7 @@ Or if you don't mind running a downloaded script as root the one-liner:
  $ curl -s https://github.com/ska-sa/meqtrees/raw/master/ubuntu.sh | sudo sh
 ```
 
-Now to install Meqtrees run:
+Now to install MeqTrees run:
 ```shell
  $ sudo apt-get python-meqtrees-cattery
 ```

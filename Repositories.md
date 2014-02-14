@@ -1,4 +1,4 @@
-Meqtrees related software
+MeqTrees related software
 -------------------------
 
  * https://github.com/ska-sa/meqtrees
@@ -13,7 +13,7 @@ Meqtrees related software
  * https://github.com/ska-sa/owlcat
  * https://github.com/ska-sa/purr
 
-Debian package files for Meqtrees related software
+Debian package files for MeqTrees related software
 --------------------------------------------------
 
  * https://github.com/ska-sa/meqtrees-timba-debian

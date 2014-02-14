@@ -21,7 +21,7 @@ The usage of feature branches that implement a specific feature which are merged
 Releases
 --------
 
-Every release for every Meqtrees related software package is a tag of the *master* repository. Before a release is made you should make sure the package:
+Every release for every MeqTrees related software package is a tag of the *master* repository. Before a release is made you should make sure the package:
 
  * Actually works, the test suite runs
  * All version numbers in the repository are set the the to-be-released version
@@ -36,7 +36,7 @@ When a release is made the packages in the Launchpad PPA should be updated. Pack
 Test suite
 ----------
 
-At the moment most software packages have no proper test suite, apart from the [[Meqtrees-cattery batch test|https://github.com/ska-sa/meqtrees-cattery/tree/master/test/Batchtest]]. From now on developers are encouraged to start writing unit tests that cover the changes made to the code base. [[Python has really good support for unittesting|http://docs.python.org/2/library/unittest.html]].
+At the moment most software packages have no proper test suite, apart from the [[meqtrees-cattery batch test|https://github.com/ska-sa/meqtrees-cattery/tree/master/test/Batchtest]]. From now on developers are encouraged to start writing unit tests that cover the changes made to the code base. [[Python has really good support for unittesting|http://docs.python.org/2/library/unittest.html]].
 
 Travis
 ------
