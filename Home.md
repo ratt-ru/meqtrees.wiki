@@ -16,9 +16,9 @@ MeqTrees includes a highly capable FITS viewer and sky model manager called [[Ti
 
 [[Development]]
 
-## Contact & Feedback
+## Contact
 
-Please email Oleg Smirnov <osmirnov@gmail.com> for questions.
+[[Contact]]
 
 ## News & Announcements
 
