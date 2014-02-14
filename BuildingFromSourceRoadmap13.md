@@ -6,7 +6,7 @@ As of Feb 2014, we've moved the MeqTrees repositories to github, and made some c
 
 We're now using `git` as the version control mechanism rather than `svn`. There are many good reasons to make the transition. This page is a crash course in git for svn users: http://git.or.cz/course/svn.html
 
-In a nutshell, these are the main changes:
+In a nutshell, these are the changes to the most common operations:
 
 * `git clone URL` instead of `svn co URL` to download a remote repository to your local disk
 
