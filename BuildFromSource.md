@@ -85,7 +85,7 @@ Running the software
 
 To run the software, again you have two option. Option 1 (old hands, more suitable if you track the repository version) is to adjust your PATH, PYTHONPATH, etc. settings to run MeqTrees "live" from your `$BUILD` directory. This requires no installation. Option 2 (newbies) is to install the software "properly" -- go for this if you don't really plan to update often (or at all).
 .
-Option `1: Running "live" from the build folder
+Option 1: Running "live" from the build folder
 --------------------------------------
 
 You will probably want to add this to your `.bashrc`:
