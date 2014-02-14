@@ -70,8 +70,11 @@ Building the software
 Only `meqtrees-timba` requires compilation:
 
 ```shell
- $ mkdir $BUILD/meqtrees-timba/build
- $ cd $BUILD/meqtrees-timba/build && cmake .. && make -jN
+ $ cd $BUILD/meqtrees-timba
+ $ mkdir build
+ $ Tools/Build/bootstrap_cmake release
+ $ cd build/release 
+ $ make -jN
 ```
 
 where `N` is the number of cores you want to use for compilation.
@@ -80,7 +83,7 @@ where `N` is the number of cores you want to use for compilation.
 Running the software
 ==================
 
-To run the software, again you have two option. Option 1 (old hands, more suitable if you track the repository version) is to adjust your PATH, PYTHONPATH, etc. settings to run MeqTrees "live" from your `$BUILD` directory. This requires no installation. Option 2 (newbies) is to install the software "properly" -- go for this if you don't plan to update often (or at all).
+To run the software, again you have two option. Option 1 (old hands, more suitable if you track the repository version) is to adjust your PATH, PYTHONPATH, etc. settings to run MeqTrees "live" from your `$BUILD` directory. This requires no installation. Option 2 (newbies) is to install the software "properly" -- go for this if you don't really plan to update often (or at all).
 .
 Option `1: Running "live" from the build folder
 --------------------------------------
@@ -100,7 +103,7 @@ Option 2: Properly installing the software
 
 To install the software to your system run:
 ```shell
- $ cd ${BUILD}/meqtrees-timba/build && && make install
+ $ cd ${BUILD}/meqtrees-timba/build/release && && make install
  $ cd ${BUILD}/kittens && python setup.py install
  $ cd ${BUILD}/purr && python setup.py install
  $ cd ${BUILD}/pyxis && python setup.py install
