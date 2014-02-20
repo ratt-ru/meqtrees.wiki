@@ -55,6 +55,11 @@ Documentation & Wiki
 
 The central documentation repository for MeqTrees is [[this github wiki|https://github.com/ska-sa/meqtrees/wiki]]. It supports various documentation formats, but we prefer [[MarkDown|http://github.github.com/github-flavored-markdown/]]. More about the [[wiki syntax|https://github.com/gollum/gollum/wiki]].
 
+Website
+-------
+
+the MeqTrees website is http://meqtrees.net and the source is maintained in the [[gh-pages branch of the Meqtrees github tree|https://github.com/ska-sa/meqtrees/tree/gh-pages]].
+
 Legacy
 ------
 
