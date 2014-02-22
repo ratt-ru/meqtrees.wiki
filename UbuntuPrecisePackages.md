@@ -16,7 +16,7 @@ Or if you don't mind running a downloaded script as root the one-liner:
 
 Now to install MeqTrees run:
 ```shell
- $ sudo apt-get python-meqtrees-cattery
+ $ sudo apt-get install python-meqtrees-cattery
 ```
 
 The repository contains much more radio astronomy packages which you can use:
