@@ -59,3 +59,17 @@ More
 You can read more about it on the website:
 
 http://docs.vagrantup.com/v2/getting-started/index.html
+
+Post-installation apt-get notes from Ian:
+```
+vagrant@precise64:~$ history | grep apt-get
+    8  sudo apt-get install curl
+   10  sudo apt-get install python-software-properties
+   12  sudo apt-get python-meqtrees-cattery
+   13  sudo apt-get update
+   14  sudo apt-get python-meqtrees-cattery
+   15  sudo apt-get install python-meqtrees-cattery
+   30  sudo apt-get install lofar
+   32  sudo apt-get install python-meqtrees-cattery
+   36  sudo apt-get install python-meqtrees-cattery
+```
