@@ -19,7 +19,7 @@ Ubuntu
 $ sudo apt-get install virtualbox vagrant git
 ```
 
-
+`note:` Ubuntu 12.04 ships with vagrant 1.0.1, which is too old to understand our config file - You need 1.1+. You can retrieve an up-to-date version from their [[download page|http://www.vagrantup.com/downloads]].
 
 Get the Vagrantfile
 ===================
