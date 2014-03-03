@@ -74,7 +74,7 @@ vagrant@precise64:~$ sudo apt-get install lofar
 If your MeqTrees can't find a Cattery, make a symlink in your home directory:
 
 ```
-ln -s /usr/lib/python2.7/dist-packages/Cattery/
+vagrant@precise64:~$ ln -s /usr/lib/python2.7/dist-packages/Cattery/
 ```
 
 
