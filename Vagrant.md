@@ -68,7 +68,7 @@ Post-installation apt-get notes from Ian:
 Other stuff
 ===========
 
-For pybdsm & stuff, you need to install the ```lofar``` package:
+For pybdsm & stuff, you need to install the `lofar` package:
 
 ```
 vagrant@precise64:~$ sudo apt-get install lofar
