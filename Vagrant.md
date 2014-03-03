@@ -16,7 +16,7 @@ Ubuntu
 ------
 
 ```shell
-$ install apt-get install virtualbox vagrant git
+$ sudo apt-get install virtualbox vagrant git
 ```
 
 
@@ -36,7 +36,7 @@ Run the vagrant image
 $ vagrant up
 ```
 
-~note:~ You need to be in the papino folder, vagrant gets the configuration from the Vagrantfile in the current folder.
+**NB:** You need to be in the papino folder when you run vagrant up, vagrant gets the configuration from the Vagrantfile in the current folder.
 
 
 Using it
