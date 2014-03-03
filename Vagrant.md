@@ -62,9 +62,6 @@ You can read more about it on the website:
 
 http://docs.vagrantup.com/v2/getting-started/index.html
 
-Post-installation apt-get notes from Ian:
-```
-
 Other stuff
 ===========
 
