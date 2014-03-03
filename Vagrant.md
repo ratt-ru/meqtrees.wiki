@@ -36,7 +36,9 @@ Run the vagrant image
 $ vagrant up
 ```
 
-**NB:** You need to be in the papino folder when you run vagrant up, vagrant gets the configuration from the Vagrantfile in the current folder.
+**NB:** This will take a while, but only the first time you run it.
+
+**NB2:** You need to be in the papino folder when you run vagrant up, vagrant gets the configuration from the Vagrantfile in the current folder.
 
 
 Using it
@@ -62,14 +64,20 @@ http://docs.vagrantup.com/v2/getting-started/index.html
 
 Post-installation apt-get notes from Ian:
 ```
-vagrant@precise64:~$ history | grep apt-get
-    8  sudo apt-get install curl
-   10  sudo apt-get install python-software-properties
-   12  sudo apt-get python-meqtrees-cattery
-   13  sudo apt-get update
-   14  sudo apt-get python-meqtrees-cattery
-   15  sudo apt-get install python-meqtrees-cattery
-   30  sudo apt-get install lofar
-   32  sudo apt-get install python-meqtrees-cattery
-   36  sudo apt-get install python-meqtrees-cattery
+
+Other stuff
+===========
+
+For pybdsm & stuff, you need to install the ```lofar``` package:
+
 ```
+vagrant@precise64:~$ sudo apt-get install lofar
+```
+
+If your MeqTrees can't find a Cattery, make a symlink in your home directory:
+
+```
+ln -s /usr/lib/python2.7/dist-packages/Cattery/
+```
+
+
