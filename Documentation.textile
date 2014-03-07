@@ -1,12 +1,12 @@
-## Under reconstruction
+## Under reconstruction!
 
-NB: This wiki is in transition so quite a few of the documentation links are still broken. Please bear with us while we clean things up...
+This wiki is in transition so quite a few of the documentation links below are still broken. Please bear with us while we clean things up...
 
-## 3GC3 Simulations
+## 3GC3 Simulation Tutorials
 
-Ian Heywood has put together a great set of MeqTrees tutorials for the 3GC3 workshop. Check them out here:
+Ian Heywood has put together a great set of [[MeqTrees tutorials|http://www-astro.physics.ox.ac.uk/~ianh/3GC3_sims/]] for the [[3GC3 workshop|https://sites.google.com/a/ska.ac.za/3gc3/home]]. 
 
-http://www-astro.physics.ox.ac.uk/~ianh/3GC3_sims/
+
 
 ## Documentation & Tutorials
 
