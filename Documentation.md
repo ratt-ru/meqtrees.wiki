@@ -6,7 +6,7 @@ MeqTrees for dummies! Ian Heywood has put together a great set of [[MeqTrees tut
 
 **This wiki is in transition so quite a few of the documentation links below are still broken. Please bear with us while we clean things up...**
 
-<!--- New users should start with the animated [[Simulations Tutorial|http://www.astron.nl/meqwiki-data/doc/SiameseTutorial/meq.htm]] (link broken). ---!>
+<!-- New users should start with the animated [[Simulations Tutorial|http://www.astron.nl/meqwiki-data/doc/SiameseTutorial/meq.htm]] (link broken). -->
 
 A 2010 presentation ([[meqtrees-me (pdf)|meqtrees-me.pdf]]) on MeqTrees and the Radio Interferometry Measurement Equation (RIME) can also provide a helpful introduction. 
 
