@@ -1,14 +1,14 @@
-## 3GC3 Simulation Tutorials
+## For Beginners: The Heywood Simulation Tutorials
 
-Ian Heywood has put together a great set of [[MeqTrees tutorials|http://www-astro.physics.ox.ac.uk/~ianh/3GC3_sims/]] for the [[3GC3 workshop|https://sites.google.com/a/ska.ac.za/3gc3/home]]. 
-
-
+MeqTrees for dummies! Ian Heywood has put together a great set of [[MeqTrees tutorials|http://www-astro.physics.ox.ac.uk/~ianh/3GC3_sims/]]. This was originally aimed for the [[3GC3 workshop|https://sites.google.com/a/ska.ac.za/3gc3/home]], and makes a great intro for the MeqTrees newbie. Definitely start here.
 
 ## Documentation & Tutorials (under reconstruction)
 
 **This wiki is in transition so quite a few of the documentation links below are still broken. Please bear with us while we clean things up...**
 
-New users should start with the animated [[Simulations Tutorial|http://www.astron.nl/meqwiki-data/doc/SiameseTutorial/meq.htm]]. A 2010 presentation ([[meqtrees-me (pdf)|meqtrees-me.pdf]]) on MeqTrees and the Radio Interferometry Measurement Equation (RIME) can also provide a helpful introduction. 
+<!--- New users should start with the animated [[Simulations Tutorial|http://www.astron.nl/meqwiki-data/doc/SiameseTutorial/meq.htm]] (link broken). ---!>
+
+A 2010 presentation ([[meqtrees-me (pdf)|meqtrees-me.pdf]]) on MeqTrees and the Radio Interferometry Measurement Equation (RIME) can also provide a helpful introduction. 
 
 Intermediate users can proceed to read our [[reference papers|ReferencePapers]], and run the [[3C147 Calibration Tutorial|3C147CalibrationTutorial]].  
 
