@@ -18,16 +18,10 @@ To download and run the trusted build image:
 ```shell
 $ git clone https://github.com/ska-sa/papino
 $ cd papino
-$ sudo ./rundocker.sh
+$ sudo ./docker.sh
 ```
 
-or check out the content. The script is quite basic.
-
-
-Alternatively you can build your own image:
-```shell
-$ sudo ./builddocker.sh
-```
+or check out the content of the `docker.sh` script. The script is quite basic. But first start reading the docker manual. The script is just an example on how to use docker, probably you want to use it in a different way.
 
 If you don't want to `sudo` all the time you should add yourself to the **docker** group:
 
