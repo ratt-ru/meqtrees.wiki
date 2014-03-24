@@ -77,4 +77,8 @@ If your MeqTrees can't find a Cattery, make a symlink in your home directory:
 vagrant@precise64:~$ ln -s /usr/lib/python2.7/dist-packages/Cattery/
 ```
 
+Development or stable?
+======================
+
+Note that by default an image containing the latest stable meqtrees packages and related software is installed. If you want to build the bleeding edge from source, you should edit the `provision.sh` file - comment out the package install statement and uncomment `/vagrant/scripts/build.sh`.
 
