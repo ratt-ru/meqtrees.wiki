@@ -32,3 +32,8 @@ Don't forget to relogin after adding yourself to the group. Members of the **doc
 
 Now you can point your browser to http://localhost:8888 to start
 using an IPython environment.
+
+Development or stable?
+----------------------
+
+Note that by default an image containing the latest stable meqtrees packages and related software is installed. If you want to build the bleeding edge from source, you should edit the `Dockerfile` - comment out the package install statement in uncomment `RUN /scripts/build.sh`.
