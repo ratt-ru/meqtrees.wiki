@@ -9,7 +9,7 @@ tarball
    Give it a proper tag name, like v1.3.0
 
 PGP key and launchpad
-—————————
+---------------------
 
 Set up a php key for signing the packages and uploading to launchpad. you only need to do this once.
 
