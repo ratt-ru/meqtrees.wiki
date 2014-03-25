@@ -92,3 +92,5 @@ to build and upload a package:
 ```shell
    $ dput ppa:ska-sa/main ../PACKAGE_VERSION_source.changes
 ```
+
+If all goes well you'll receive an email from launchpad that the new package has been accepted. Then, go to  https://launchpad.net/~ska-sa/+archive/main/+packages to check the package build status.
