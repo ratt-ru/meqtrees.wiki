@@ -14,6 +14,7 @@ package
 You need a Ubuntu or debian system. Also you need to have your
 launchpad PPA developer enviroment configured. Read more about that here:
 
+ * http://packaging.ubuntu.com/html/getting-set-up.html
  * https://help.launchpad.net/Packaging/PPA
  * https://help.launchpad.net/Packaging/PPA/Uploading
 
