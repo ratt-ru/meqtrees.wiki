@@ -36,7 +36,7 @@ to build and upload a package:
 
 ```shell 
    $ cd PACKAGE-VERSION
-   $ git clone https://github.com/ska-sa/PACKAGE-debian debian  # PACKAGE is e.g. meqtrees-cattery
+   $ git clone git@github.com:ska-sa/PACKAGE-debian debian  # PACKAGE is e.g. meqtrees-cattery
 ```
 
  * make sure you are in the right branch. Idea is that every Ubuntu/Debian
