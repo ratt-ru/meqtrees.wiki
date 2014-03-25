@@ -1,5 +1,4 @@
 
-
 # Ubuntu 10.04 ssh DISPLAY problems
 
 See this thread: [[https://bugs.launchpad.net/ubuntu/+source/openssh/+bug/434799|https://bugs.launchpad.net/ubuntu/+source/openssh/+bug/434799]] 
@@ -11,7 +10,7 @@ Getting sshd to run with -4 solved this problem, at last.
 
 The following: 
 
-* ```
+```
 $ imagecalc in=foo.fits out=foo.img
 $ lwimager ms=bar.ms model=foo.img operation=csclean niter=0 fixed=1 wprojplanes=128 mode=channel chanstart=0 nchan=8
 ```
