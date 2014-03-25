@@ -24,7 +24,7 @@ Releases
 Every release for every MeqTrees related software package is a tag of the *master* repository. Before a release is made you should make sure the package:
 
  * Actually works, the test suite runs
- * All version numbers in the repository are set the the to-be-released version
+ * All version numbers (i.e. strings printed such as "version XYZ") are set the the to-be-released version
 
 The release can be made on the github repository page.
 
