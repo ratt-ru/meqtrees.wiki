@@ -26,7 +26,7 @@ Every release for every MeqTrees related software package is a tag of the *maste
  * Actually works, the test suite runs
  * All version numbers (i.e. strings printed such as "version XYZ") are set the the to-be-released version
 
-The release can be made on the github repository page.
+The release can be made on the github repository pag (Releases | Draft new release ...)
 
 Packaging
 ---------
