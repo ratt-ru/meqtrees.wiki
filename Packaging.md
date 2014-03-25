@@ -8,15 +8,19 @@ tarball
  * go to https://github.com/ska-sa/PACKAGE/releases/new and make new release.
    Give it a proper tag name, like v1.3.0
 
-package
--------
+PGP key and launchpad
+—————————
 
-You need a Ubuntu or debian system. Also you need to have your
-launchpad PPA developer enviroment configured. Read more about that here:
+Set up a php key for signing the packages and uploading to launchpad. you only need to do this once.
 
- * http://packaging.ubuntu.com/html/getting-set-up.html
- * https://help.launchpad.net/Packaging/PPA
- * https://help.launchpad.net/Packaging/PPA/Uploading
+Follow these steps:
+ * http://packaging.ubuntu.com/html/getting-set-up.html#create-your-gpg-key
+ * http://packaging.ubuntu.com/html/getting-set-up.html#get-a-launchpad-account
+ * http://packaging.ubuntu.com/html/getting-set-up.html#upload-your-gpg-key-to-launchpad
+ * http://packaging.ubuntu.com/html/getting-set-up.html#configure-your-shell
+
+making the package
+------------------
 
 to build and upload a package:
 
