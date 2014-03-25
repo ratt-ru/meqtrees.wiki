@@ -36,31 +36,35 @@ to build and upload a package:
 
 ```shell 
    $ cd PACKAGE-VERSION
-   $ git clone https://github.com/ska-sa/PACKAGE-debian
+   $ git clone https://github.com/ska-sa/PACKAGE-debian debian  # PACKAGE is e.g. meqtrees-cattery
 ```
 
  * make sure you are in the right branch. Idea is that every Ubuntu/Debian
-   release has it own branch in the repo.
+   release has it own branch in the repo. At the moment only precise (12.04) is supported
 
 ```shell
+   $ cd debian
    $ git branch
+   * precise
 ```
 
  * increase the debian version number:
 
 ```shell
+   $ cd .. # now back in the PACKAGE-VERSION folder
    $ dch 
 ```
 
    You can also manually update debian/changelog. Make sure the
-   email adres is your valid PPA maintainer address and if the Ubuntu release
+   email address is your valid PPA maintainer address and if the Ubuntu release
    is correct. Version number should be
    \<version\>-\<packageversion\>\<ubunturelease\>\<packageversion\>
-   for example
-   1.3.0-1precise1
-   We add the ubuntu release specific version to the package version,
+   for example ```1.3.0-1precise1``` (NB: packageversion is always "1" for now). 
+
+   I.e. each new source release starts at "x.y.z-1precise1", then goes to "x.y.z-2precise1" if a new 
+   debian package is released. (NB: we add the ubuntu release specific version to the package version,
    otherwise launchpad won't accept the package. You can't upload the
-   same package version combination for multiple releases.
+   same package version combination for multiple releases.)
    
  * commit your changes to the repository:
 
