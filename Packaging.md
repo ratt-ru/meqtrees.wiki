@@ -65,12 +65,15 @@ to build and upload a package:
    debian package is released. (NB: we add the ubuntu release specific version to the package version,
    otherwise launchpad won't accept the package. You can't upload the
    same package version combination for multiple releases.)
+
+   Typical changelog message is "new upstream release".
    
  * commit your changes to the repository:
 
 ```shell
-   $ pushd debian && git commit -a && popd
+   $ pushd debian && git commit -a && git push && popd
 ```
+   Typical commit message is "new upstream release".
 
  * check if the package is building:
 
