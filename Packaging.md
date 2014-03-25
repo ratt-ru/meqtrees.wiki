@@ -26,11 +26,11 @@ to build and upload a package:
    $ sudo apt-get install git devscripts dput
 ```
 
- * download the tarball, which is named TAG.tar.gz
+ * download the tarball, which is named TAG.tar.gz, e.g. v1.3.3.tar.gz
 
- * rename the tarball to PACKAGE_VERSION.orig.tar.gz
+ * rename the tarball to PACKAGE_VERSION.orig.tar.gz e.g. meqtrees-cattery_1.3.3.orig.tar.gz
 
- * extract the tarball (will be PACKAGE-VERSION)
+ * extract the tarball (subdirectory will be named PACKAGE-VERSION)
 
  * get the debian package files:
 
