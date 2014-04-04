@@ -1,5 +1,7 @@
 To install the precompiled packages on Ubuntu 12.04 or Ubuntu 14.04 you need to add the [[SKA-SA Launchpad PPA|https://launchpad.net/~ska-sa/+archive/main/]] to your system. This way you can easily *apt-get* the packages and updates will be automatically installed. If you want to know more about PPA's read about it [[here|https://help.launchpad.net/Packaging/PPA]].
 
+**NOTE:** Don't try to install the packages on something else than Ubuntu 12.04 or 14.04. You will probably run intro troubles and we won't give you support.
+
 To enable the SKA-SA PPA run:
 
 ```shell
