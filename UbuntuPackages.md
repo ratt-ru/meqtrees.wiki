@@ -14,7 +14,7 @@ To enable the SKA-SA PPA run:
 Or if you don't mind running a downloaded script as root the one-liner:
 
 ```shell
- $ curl -s https://github.com/ska-sa/meqtrees/raw/master/ubuntu.sh | sudo sh
+ $  curl -s http://meqtrees.net/ubuntu.sh | sudo sh
 ```
 
 Now to install MeqTrees run:
