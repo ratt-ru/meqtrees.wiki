@@ -1,10 +1,11 @@
-
 This page is a running log of my activities. I'm also breaking out specific projects into separate pages, beginning with the 3C147 reductions: ["OlegSmirnov/3C147"]. Here is a .[[TipsAndTricks]] page I keep for my own benefit. 
 
 
 ## Log
 
-**14/12/2012**: .[[BuildingCasaCoreAndAoFlaggerOnUbuntu1204]]. 
+**11/04/2014**: Got instructions all about [[Packaging]] from Gijs.
+
+**14/12/2012**: [[BuildingCasaCoreAndAoFlaggerOnUbuntu1204]]. 
 
 **04/06/2011**: More QMC2 curiosities. Processing the "8-way mispointed" observation of Mar 23, 2011. [[http://www.astron.nl/meqwiki-data/users/oms/QMC2/QMC2.Mar23-8way.purrlog/|http://www.astron.nl/meqwiki-data/users/oms/QMC2/QMC2.Mar23-8way.purrlog/]] 
 
