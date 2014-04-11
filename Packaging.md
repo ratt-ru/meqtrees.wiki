@@ -3,15 +3,15 @@ How to make a new release
 
 tarball
 -------
- * clean up the source tree, make sure it is compiling etc.
+ * Clean up the source tree, make sure it is compiling etc.
 
- * go to https://github.com/ska-sa/PACKAGE/releases/new and make new release.
+ * Go to https://github.com/ska-sa/PACKAGE/releases/new and make new release.
    Give it a proper tag name, like v1.3.0
 
 PGP key and launchpad
 ---------------------
 
-Set up a php key for signing the packages and uploading to launchpad. you only need to do this once.
+Set up a php key for signing the packages and uploading to launchpad. You only need to do this once.
 
 Follow these steps:
  * http://packaging.ubuntu.com/html/getting-set-up.html#create-your-gpg-key
