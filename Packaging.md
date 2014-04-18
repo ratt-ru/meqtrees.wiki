@@ -72,18 +72,20 @@ to build and upload a package:
 
    Typical changelog message is "new upstream release".
    
- * commit your changes to the repository:
-
-```shell
-   $ pushd debian && git commit -a && git push && popd
-```
-   Typical commit message is "new upstream release".
-
  * check if the package is building:
 
 ```shell
    $ dpkg-buildpackage
 ```
+
+ * fix problems -- patches under debian may need fiddling with if the upstream package has changed considerably
+
+ * commit changes to PACKAGE-debian to the repository (as a minimum, this is the new version number):
+
+```shell
+   $ pushd debian && git commit -a && git push && popd
+```
+   Typical commit message is "new upstream release".
 
  * make a signed source package: 
 
