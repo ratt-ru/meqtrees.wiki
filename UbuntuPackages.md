@@ -17,7 +17,7 @@ Or if you don't mind running a downloaded script as root the one-liner:
  $  curl -s http://meqtrees.net/ubuntu.sh | sudo sh
 ```
 
-Now to install MeqTrees run:
+Now to install MeqTrees (and other useful packages) run:
 ```shell
- $ sudo apt-get install meqtrees
+ $ sudo apt-get install meqtrees lwimager lofar
 ```
