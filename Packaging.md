@@ -78,9 +78,11 @@ to build and upload a package:
    $ dpkg-buildpackage
 ```
 
- * fix problems -- patches under debian may need fiddling with if the upstream package has changed considerably
+ * fix problems -- patches under ./debian may need fiddling with if the upstream package has changed considerably. Running ```dpkg-source --commit``` will generate new patch files under ./debian based on
+any changes made to the source tree.
 
- * commit changes to PACKAGE-debian to the repository (as a minimum, this is the new version number):
+ * commit changes to PACKAGE-debian to the repository (as a minimum, this is the new version number).
+Might need to ```git add``` any new patch files generated at the previous step:
 
 ```shell
    $ pushd debian && git commit -a && git push && popd
