@@ -1,10 +1,14 @@
-Mailinglist
+Mailing list
 -----------
 
-We have a mailinglist/forum/google group:
+We have a mailing list/forum/google group:
 
 https://groups.google.com/d/forum/meqtrees
 
+Bug Reports
+-----------
+
+Please report bugs via the issue tracker: https://github.com/ska-sa/meqtrees/issues
 
 Forum
 -----
