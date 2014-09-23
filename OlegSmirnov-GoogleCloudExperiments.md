@@ -29,7 +29,7 @@ gcloud compute instances describe oms-1| grep natIP
 # natIP: 130.211.55.16
 ```
 
-''Problem:'' Doing ```gcloud compute ssh``` straight off the bat will sometimes come back with "ssh: Connection refused". Need a way to know the machine has come up and is ready for ssh connections!
+**Problem:** Doing ```gcloud compute ssh``` straight off the bat will sometimes come back with "ssh: Connection refused". Need a way to know the machine has come up and is ready for ssh connections!
 
 ## Mount disks
 
