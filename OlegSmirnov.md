@@ -3,6 +3,8 @@ This page is a running log of my activities. I'm also breaking out specific proj
 
 ## Log
 
+**23/09/2014**: ["OlegSmirnov/GoogleCloudExperiments"].
+
 **11/04/2014**: Got instructions all about [[Packaging]] from Gijs.
 
 **14/12/2012**: [[BuildingCasaCoreAndAoFlaggerOnUbuntu1204]]. 
