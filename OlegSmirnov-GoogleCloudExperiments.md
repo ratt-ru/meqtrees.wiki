@@ -19,5 +19,14 @@ gcloud compute disks create oms-3c147-data --size 200
  ```
 gcloud compute disks create oms-1 --source-snapshot oms-papino-3
 gcloud compute disks create oms-1-data --size 200 
-gcloud compute instances create oms-1 --machine-type n1-standard-1 --disk name=oms-1 mode=rw boot=yes auto-delete=yes --disk oms-3c147-data mode=ro --disk oms-1-data mode=rw 
+gcloud compute instances create oms-1 --machine-type n1-standard-1 --disk name=oms-1 mode=rw boot=yes auto-delete=yes --disk name=oms-3c147-data mode=ro --disk name=oms-1-data mode=rw 
 ```
+
+## Log into instance
+Normally ```gcloud compute ssh oms-1```. Other option is ```ssh -o UserKnownHostsFile=/dev/null -o CheckHostIP=no -o StrictHostKeyChecking=no oms@130.211.55.16```, where the IP address may be looked up via 
+ ```
+gcloud compute instances describe oms-1| grep natIP
+# natIP: 130.211.55.16
+```
+
+##
