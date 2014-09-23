@@ -1,9 +1,9 @@
-This page is a running log of my activities. I'm also breaking out specific projects into separate pages, beginning with the 3C147 reductions: ["OlegSmirnov/3C147"]. Here is a .[[TipsAndTricks]] page I keep for my own benefit. 
+This page is a running log of my activities. I'm also breaking out specific projects into separate pages, beginning with the 3C147 reductions: [[OlegSmirnov/3C147]]. Here is a .[[TipsAndTricks]] page I keep for my own benefit. 
 
 
 ## Log
 
-**23/09/2014**: ["OlegSmirnov/GoogleCloudExperiments"].
+**23/09/2014**: [[OlegSmirnov/GoogleCloudExperiments]].
 
 **11/04/2014**: Got instructions all about [[Packaging]] from Gijs.
 
