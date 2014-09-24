@@ -5,19 +5,19 @@ To install the precompiled packages on Ubuntu 12.04 or Ubuntu 14.04 you need to 
 To enable the SKA-SA PPA run:
 
 ```shell
- $ sudo apt-get update
- $ sudo apt-get install -y python-software-properties software-properties-common
- $ sudo add-apt-repository ppa:ska-sa/main
- $ sudo apt-get update
+ sudo apt-get update
+ sudo apt-get install -y python-software-properties software-properties-common
+ sudo add-apt-repository ppa:ska-sa/main
+ sudo apt-get update
 ```
 
 Or if you don't mind running a downloaded script as root the one-liner:
 
 ```shell
- $  curl -s http://meqtrees.net/ubuntu.sh | sudo sh
-```
+ curl -s http://meqtrees.net/ubuntu.sh | sudo sh
+``
 
 Now to install MeqTrees (and other useful packages) run:
 ```shell
- $ sudo apt-get install meqtrees lwimager lofar
+ sudo apt-get install meqtrees lwimager lofar
 ```
