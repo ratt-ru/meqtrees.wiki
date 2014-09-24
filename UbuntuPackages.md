@@ -15,7 +15,7 @@ Or if you don't mind running a downloaded script as root the one-liner:
 
 ```shell
  curl -s http://meqtrees.net/ubuntu.sh | sudo sh
-``
+```
 
 Now to install MeqTrees (and other useful packages) run:
 ```shell
