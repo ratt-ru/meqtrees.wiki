@@ -17,3 +17,5 @@ Usage
 The Papino project supplied Docker images that include Meqtrees.
 
 Find out more on the Papino website:
+
+https://github.com/ska-sa/papino
