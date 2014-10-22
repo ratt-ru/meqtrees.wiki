@@ -30,7 +30,7 @@ Then you need to checkout the **papino** repository to get the Vagrant configura
 
 ```shell
 $ git clone https://github.com/ska-sa/papino
-$ cd papino
+$ cd papino/vagrant
 ```
 
 Run the vagrant image
@@ -48,11 +48,6 @@ This will take a while, but only the first time you run it. It is important to n
 Using it
 ========
 
-By default an Ipython interpreter is started on port 8888.
-You can point your browser to http://localhost:8888 to start
-using an IPython environment with a lot of astro python packages 
-installed.
-
 You can access the virtual machine with ssh:
 
 ````
@@ -65,9 +60,7 @@ as root using `sudo`, no password is required.
 mapped folders
 --------------
 
-By default the `data` sub folder from the Papino git checkout
-on the host system is mounted as `/data` in the virtual machine.
-The root of the Papino checkout is mapped at `/vagrant`. All data
+The vagrant folder of the host is mapped to `/vagrant`. All data
 put here is shared between the host and the guest. 
 
 More
@@ -91,9 +84,3 @@ If your MeqTrees can't find a Cattery, make a symlink in your home directory:
 ```
 vagrant@precise64:~$ ln -s /usr/lib/python2.7/dist-packages/Cattery/
 ```
-
-Meqtrees - Development or stable?
-=================================
-
-Note that by default an image containing the latest stable meqtrees packages and related software is installed. If you want to build the bleeding edge from source, you should edit the `provision.sh` file - comment out the package install statement and uncomment `/vagrant/scripts/build.sh`.
-
