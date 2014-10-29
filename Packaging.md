@@ -1,3 +1,3 @@
 This page has been moved to the Papino wiki
 
-https://github.com/ska-sa/papino/wiki/package
+https://github.com/ska-sa/papino/wiki/packaging
