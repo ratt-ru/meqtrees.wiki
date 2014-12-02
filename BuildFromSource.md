@@ -14,7 +14,7 @@ of time and effort by just using our pre-packaged binaries. Similarly to the bin
 need to add the SKA-SA Launchpad PPA:
 ```shell
  $ sudo apt-get install -y software-properties-common python-software-properties
- $ sudo add-apt-repository ppa:ska-sa/main
+ $ sudo add-apt-repository -s ppa:ska-sa/main
  $ sudo apt-get update
 ```
 
