@@ -14,8 +14,8 @@ http://www.docker.io/gettingstarted/
 Usage
 -----
 
-The Papino project supplied Docker images that include Meqtrees.
+The radio astronomy docker images  project supplied Docker images that include Meqtrees.
 
-Find out more on the Papino website:
+Find out more on the website:
 
-https://github.com/ska-sa/papino
+https://github.com/radio-astro/docker-images
