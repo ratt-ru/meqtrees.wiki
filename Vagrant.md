@@ -29,8 +29,7 @@ Get the Vagrantfile
 Then you need to checkout the **papino** repository to get the Vagrant configuration.
 
 ```shell
-$ git clone https://github.com/ska-sa/papino
-$ cd papino/vagrant
+$ git clone https://github.com/radio-astro/packaging
 ```
 
 Run the vagrant image
