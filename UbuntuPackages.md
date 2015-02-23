@@ -1,13 +1,13 @@
-To install the precompiled packages on Ubuntu 12.04 or Ubuntu 14.04 you need to add the [[SKA-SA Launchpad PPA|https://launchpad.net/~ska-sa/+archive/main/]] to your system. This way you can easily *apt-get* the packages and updates will be automatically installed. If you want to know more about PPA's read about it [[here|https://help.launchpad.net/Packaging/PPA]].
+To install the precompiled packages for Ubuntu 14.04 you need to add the [[Radio astronomy Launchpad PPA|https://launchpad.net/~radio-astro/+archive/main/]] to your system. This way you can easily *apt-get* the packages and updates will be automatically installed. If you want to know more about PPA's read about it [[here|https://help.launchpad.net/Packaging/PPA]].
 
-**NOTE:** Don't try to install the packages on something else than Ubuntu 12.04 or 14.04. You will probably run intro troubles and we won't give you support.
+**NOTE:** Don't try to install the packages on something else than Ubuntu 14.04. You will probably run intro troubles and we won't give you support.
 
 To enable the SKA-SA PPA run:
 
 ```shell
  sudo apt-get update
  sudo apt-get install -y python-software-properties software-properties-common
- sudo add-apt-repository ppa:ska-sa/main
+ sudo add-apt-repository ppa:radio-astro/main
  sudo apt-get update
 ```
 
