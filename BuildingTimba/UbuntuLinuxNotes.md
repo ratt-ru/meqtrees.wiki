@@ -8,15 +8,13 @@ However, it seems that with a bit of hacking the 11.04 packages can be made to w
 
 Step 1 is to download and install these "legacy" packages: 
 
-* ```
+```
 sudo apt-get install libdb4.8
-
 wget http://XX.archive.ubuntu.com/ubuntu/pool/main/p/python2.6/{python2.6{,-minimal,-dev,-dbg},libpython2.6}_2.6.7-4ubuntu1_amd64.deb \
   http://xx.archive.ubuntu.com/ubuntu/pool/main/b/boost1.42/libboost-python1.42.0_1.42.0-4ubuntu2_amd64.deb \
   http://xx.archive.ubuntu.com/ubuntu/pool/main/b/boost1.42/libboost-program-options1.42.0_1.42.0-4ubuntu2_amd64.deb \
   http://launchpadlibrarian.net/19459573/libqdbm-dev_1.8.74-1.4_amd64.deb \
   http://launchpadlibrarian.net/19459572/libqdbm14_1.8.74-1.4_amd64.deb
-
 sudo dpkg -i *.deb
 
 ## if dpkg above reports errors, do
@@ -24,7 +22,8 @@ apt-get -f install
 ## ...and then once more:
 sudo dpkg -i *.deb
 ```
-Step 1a is to put a "hold" on the libqdbm14 and libqdbm-dev packages. The ones shipped with 12.04 are missing hovel.h for some very odd reason (see discussion here: [[http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=620550|http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=620550]]), and so MeqTrees can't use them. The commands above install older working versions, you now need to tell the package manager to NOT upgrade these older versions in the future: 
+
+Step 1a is to put a "hold" on the libqdbm14 and libqdbm-dev packages. The ones shipped with 12.04 are missing hovel.h for some very odd reason (see discussion here: http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=620550), and so MeqTrees can't use them. The commands above install older working versions, you now need to tell the package manager to NOT upgrade these older versions in the future: 
 
 {{{ echo libqdbm-dev hold | sudo dpkg --set-selections echo libqdbm14 hold | sudo dpkg --set-selections }}} 
 
