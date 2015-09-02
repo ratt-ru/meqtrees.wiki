@@ -2,7 +2,7 @@ To install the precompiled packages for Ubuntu 14.04 you need to add the [[Radio
 
 **NOTE:** Don't try to install the packages on something else than Ubuntu 14.04. You will probably run intro troubles and we won't give you support.
 
-To enable the SKA-SA PPA run:
+To enable the radio-astro PPA run:
 
 ```shell
  sudo apt-get update
