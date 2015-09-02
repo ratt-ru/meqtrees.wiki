@@ -95,7 +95,8 @@ You will probably want to add this to your `.bashrc`:
  $ export MQT=$BUILD   # or whatever your build directory is, perhaps $HOME
  $ export PATH=$MQT/tigger/Tigger/bin:$MQT/purr/Purr/bin:$MQT/owlcat/Owlcat/bin:$MQT/pyxis/Pyxis/bin:$PATH
  $ export PYTHONPATH=$MQT/owlcat:$MQT/pyxis:$MQT/kittens:$MQT/purr:$MQT/tigger:$PYTHONPATH
- $ source $MQT/Timba/install/timba-init.sh
+ $ export TIMBA_PATH=$MQT/meqtrees-timba
+ $ source $MQT/meqtrees-timba/install/timba-init.sh
  $ timba-setup release
 ```
 
