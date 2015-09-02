@@ -14,7 +14,7 @@ of time and effort by just using our pre-packaged binaries. Similarly to the bin
 need to add the SKA-SA Launchpad PPA:
 ```shell
  $ sudo apt-get install -y software-properties-common python-software-properties
- $ sudo add-apt-repository -s ppa:ska-sa/main
+ $ sudo add-apt-repository -s ppa:radio-astro/main
  $ sudo apt-get update
 ```
 
@@ -25,7 +25,7 @@ now you can use `apt-get build-dep` to fetch the various build dependencies for 
 
 More packages that are required for building and running the code:
 ```shell
- $ sudo apt-get install -y libcasacore-dev casacore-data python-astlib python-pyrap python-pip git build-essential make \
+ $ sudo apt-get install -y libcasacore2-dev casacore-data python-astlib python-casacore python-pip git build-essential make \
     python-matplotlib python-pyfits python-scipy python-qt4 python-qwt5-qt4 time
 ```
 
