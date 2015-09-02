@@ -7,7 +7,7 @@ To enable the radio-astro PPA run:
 ```shell
  sudo apt-get update
  sudo apt-get install -y python-software-properties software-properties-common
- sudo add-apt-repository ppa:radio-astro/main
+ sudo add-apt-repository -s ppa:radio-astro/main
  sudo apt-get update
 ```
 
