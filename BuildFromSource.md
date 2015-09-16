@@ -1,7 +1,7 @@
 Introduction
 ============
 
-This package describes how to compile MeqTrees and related projects. It is assumed you run Ubuntu, specifically 12.04. It may work on other versions or distributions, but then you are on your own!
+This package describes how to compile MeqTrees and related projects. It is assumed you run Ubuntu, specifically 14.04. It may work on other versions or distributions, but then you are on your own!
 
 For those used to building MeqTrees from source on the old (svn-based, pre-2014) system, see [[these notes|BuildingFromSourceRoadmap13]].
 
