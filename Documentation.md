@@ -15,3 +15,5 @@ Intermediate users can proceed to read our [[reference papers|ReferencePapers]],
 The [[TDL Bedside Companion|tdl-companion.pdf]] is as yet unfinished, but will help the advanced user/developer. For hardcore developers, the old documentation pages are available [[here|DocumentationProject]]. 
 
 For historical reasons, we preserve a [[Beginner's Guide|beginners_guide.pdf]] for the aspiring tree developer (including [[example_scripts (tgz)|example_scripts.tgz]], which are also shipped in the meqtrees-doc package), but this is quite a bit out of date and now only conveys the flavour of the package rather than the actual means to use it. 
+
+Documentation for the LIONS ionosphere simulations package that comes as part of the MeqTrees Cattery can be found here [[https://github.com/ska-sa/meqtrees/files/153125/vBemmel_iono_sim.pdf]]
