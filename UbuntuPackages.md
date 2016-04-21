@@ -2,7 +2,12 @@ To install the precompiled packages for Ubuntu 14.04 you need to add the [[Radio
 
 **NOTE:** Don't try to install the packages on something else than Ubuntu 14.04. You will probably run intro troubles and we won't give you support.
 
-To enable the radio-astro PPA run:
+First enable the multiverse repositories. Edit your sources.list file to uncomment all of the lines that have "multiverse" in them:
+
+```shell
+sudo nano /etc/apt/sources.list
+```
+Then enable the radio-astro PPA:
 
 ```shell
  sudo apt-get update
@@ -11,13 +16,13 @@ To enable the radio-astro PPA run:
  sudo apt-get update
 ```
 
+Now to install MeqTrees (and other useful packages) run:
+```shell
+ sudo apt-get install meqtrees lwimager lofar
+```
+
 Or if you don't mind running a downloaded script as root the one-liner:
 
 ```shell
  curl -s http://meqtrees.net/ubuntu.sh | sudo sh
-```
-
-Now to install MeqTrees (and other useful packages) run:
-```shell
- sudo apt-get install meqtrees lwimager lofar
 ```
