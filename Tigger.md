@@ -30,6 +30,12 @@ Where Tigger really shines is as a sky model manager. A sky model is essentially
 
 ## Installing Tigger
 
-If you run a supported distribution of Linux, the MeqTrees 1.2 binary release includes a `tigger` package which may be installed directly from our repositories, using your favourite package manager. See the MeqTrees [[Downloading]] page for details. 
+Tigger distributions are available via the KERN suite (http://kernsuite.info/) and PIP (``pip install tigger``).
 
-For unsupported systems, it is fairly straightforward to install it as source code from our svn repository. It's pure Python -- thus no compilation is required -- but you will need to install a number of prerequisite packages first. See [[README]] for details. 
+If your system supports neither, you can try your luck installing it by hand. Tigger is pure Python, so your only problem is getting the dependency packages together. Start by git cloning the following two repositories:
+
+https://github.com/ska-sa/tigger
+https://github.com/ska-sa/tigger-lsm
+
+...and add the two resulting directories to your ``PYTHONPATH``. The ``tigger`` executable lives under ``tigger/TigGUI/bin``. Then, check the ``setup.py`` files for required dependencies.
+
