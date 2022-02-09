@@ -70,6 +70,8 @@ distribution if the GUI is needed.
 ```
 
 a. Enabling Timba development
+-------------------------------
+
 Only `meqtrees-timba` requires compilation. To develop Timba you will need to preferably build it in place as follows:
 
 ```shell
@@ -85,6 +87,8 @@ where `N` is the number of cores you want to use for compilation.
 and then including ```$BUILD/meqtrees-timba/install/symlinked-release/libexec/python``` to your PYTHONPATH and ```$BUILD/meqtrees-timba/install/symlinked-release/bin``` to PATH after activation of your virtualenv.
 
 b. Installing Timba without development support
+-----------------------------------------------
+
 Here no additional modification of the PATH or PYTHONPATH is necessary. We will activate the virtualenv we created above and install into the
 virtualenv bin, lib and shared folders.
 ```shell
